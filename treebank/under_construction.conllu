@@ -5,7 +5,6 @@
 # text_en = Ode on Monthly Pleasures, in one scroll.
 # reference_zh = 月月乐诗一卷
 # text_ja = 月月楽詩一巻
-# nishida_page = 39
 1	𗼑	𗼑	NOUN	_	_	2	compound	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	3	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗫉	𗫉	NOUN	_	_	4	nmod	_	Gloss=amusement, happy|LTranslit=mbae̱¹|SpaceAfter=No
@@ -20,7 +19,6 @@
 # text_en = If one asks where the pleasures of the month begin—
 # reference_zh = 问月月快乐的源头，
 # text_ja = 月の楽しみの根源を問うならば
-# nishida_page = 39
 1	𘘞	𘘞	NOUN	_	_	2	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
 2	𗳝	𗳝	NOUN	_	_	4	obl	_	Gloss=month|LTranslit=wo̱¹|SpaceAfter=No
 3	𘛮	𘛮	ADJ	_	_	4	compound	_	Gloss=happy, cheerful|LTranslit=khe²|SpaceAfter=No
@@ -35,7 +33,6 @@
 # text_en = Where does the joy of each month take root?
 # reference_zh = 何去月月乐的根？
 # text_ja = 月々の楽しみの根はいずこに生る
-# nishida_page = 39
 1	𗼑	𗼑	NOUN	_	_	2	compound	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	3	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗫉	𗫉	NOUN	_	_	4	nmod	_	Gloss=amusement, happy|LTranslit=mbae̱¹|SpaceAfter=No
@@ -50,7 +47,6 @@
 # text_en = If one tells of the source of the month's pleasures—
 # reference_zh = 说月月快乐的源头。
 # text_ja = 月の楽しみの根源を述べるなら
-# nishida_page = 39
 1	𘘞	𘘞	NOUN	_	_	2	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
 2	𗳝	𗳝	NOUN	_	_	4	obl	_	Gloss=month|LTranslit=wo̱¹|SpaceAfter=No
 3	𘛮	𘛮	ADJ	_	_	4	compound	_	Gloss=happy, cheerful|LTranslit=khe²|SpaceAfter=No
@@ -65,7 +61,6 @@
 # text_en = If one proclaims the source of the joy of each month—
 # reference_zh = 宣月月乐的根。
 # text_ja = 月々の楽しみの根をもし述べるなら
-# nishida_page = 39
 1	𗼑	𗼑	NOUN	_	_	2	compound	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	3	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗫉	𗫉	NOUN	_	_	4	nmod	_	Gloss=amusement, happy|LTranslit=mbae̱¹|SpaceAfter=No
@@ -80,7 +75,6 @@
 # text_en = In the first month of the new year, the Black Heads and the Red Faces alike are at peace, and the realm holds a feast.
 # reference_zh = 新年月份，黑头赤面，新年齐乐国筵席。
 # text_ja = 新年の月は、黒頭も赤面も、年の始めは安楽にて、国は祝宴を開く
-# nishida_page = 39
 1	𗤒	𗤒	NOUN	_	_	4	nmod	_	Gloss=year|LTranslit=kiw¹|SpaceAfter=No
 2	𗆧	𗆧	ADJ	_	_	1	amod	_	Gloss=new, fresh|LTranslit=siw¹|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -104,7 +98,6 @@
 # text_en = In the wind shelter of the White Heights, the ewes give birth.
 # reference_zh = 白高避风羊生产，
 # text_ja = 白上の風よけでは、羊が子を生む
-# nishida_page = 40
 1	𘙮	𘙮	ADJ	_	_	2	compound	_	Gloss=white|LTranslit=li̱w²|SpaceAfter=No
 2	𗴀	𗴀	ADJ	_	_	4	nmod	_	Gloss=tall, high|LTranslit=so̱²|SpaceAfter=No
 3	𘚶	𘚶	NOUN	_	_	4	obj	_	Gloss=wind|LTranslit=lə¹|SpaceAfter=No
@@ -120,7 +113,6 @@
 # text_en = When the sun turns yellow, the lambs sleep in the wind shelter.
 # reference_zh = 避风黄日羊羔眠。
 # text_ja = 風よけで、日が黄くなれば、羊の子は睡る
-# nishida_page = 40
 1	𘚶	𘚶	NOUN	_	_	2	obj	_	Gloss=wind|LTranslit=lə¹|SpaceAfter=No
 2	𘐯	𘐯	VERB	_	_	7	obl	_	Gloss=check, containment, prohibit|LTranslit=rir²|SpaceAfter=No
 3	𗾔	𗾔	NOUN	_	_	4	nsubj	_	Gloss=sun|LTranslit=bi̱²|SpaceAfter=No
@@ -136,7 +128,6 @@
 # text_en = Once the third day of the month has passed, if a man has the mind to do so,
 # reference_zh = 月三日君子有计。
 # text_ja = 月の三日（をすぎ）、君子に意志があれば
-# nishida_page = 40
 1	𗼑	𗼑	NOUN	_	_	3	nmod	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 2	𘕕	𘕕	NUM	_	_	3	nummod	_	Gloss=three|LTranslit=so̱ṃh¹|SpaceAfter=No
 3	𗬥	𗬥	NOUN	_	_	7	obl	_	Gloss=sun, day|LTranslit=de¹|SpaceAfter=No
@@ -152,7 +143,6 @@
 # text_en = he feeds the oxen and the white sheep the tender leaves of the pasture.
 # reference_zh = 牛白羊，苑散细浅牧吃后。
 # text_ja = 牛と白羊に、牧草の薄い葉を与え飼う
-# nishida_page = 41
 # analysis_note = 牧草名与末尾动作的解释有分歧。
 1	𘁔	𘁔	NOUN	_	_	10	iobj	_	Gloss=big ox|LTranslit=re̱r²|SpaceAfter=No
 2	𘍂	𘍂	NOUN	_	_	1	conj	_	Gloss=sheep|LTranslit=mo²|SpaceAfter=No
@@ -172,7 +162,6 @@
 # text_en = The lambs walk home from pasture, calling as they go.
 # reference_zh = 羊羔正叫牧归来。
 # text_ja = 羊の子は、語りながら、牧（地）より歩いて帰る
-# nishida_page = 41
 1	𘍂	𘍂	NOUN	_	_	2	nmod	_	Gloss=sheep|LTranslit=mo²|SpaceAfter=No
 2	𗸱	𗸱	NOUN	_	_	7	nsubj	_	Gloss=son|LTranslit=no̱²|SpaceAfter=No
 3	𗑲	𗑲	VERB	_	_	7	advcl	_	Gloss=speak, say|LTranslit=ntśhiw¹|SpaceAfter=No
@@ -188,7 +177,6 @@
 # text_en = In the first month, the year opens peacefully for the Black Heads and the Red Faces alike, and the realm lays out a feast.
 # reference_zh = 一月里，黑头赤面，岁始静好做国宴。
 # text_ja = 正月の中は、黒頭も赤面も、年の初めは安楽にて、国は筵をなす
-# nishida_page = 39
 1	𗩭	𗩭	NUM	_	_	2	nummod	_	Gloss=the first moon|LTranslit=tśoṃ¹|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	14	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗅁	𗅁	ADP	_	_	2	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
@@ -211,7 +199,6 @@
 # text_en = In the warm fold of the White Heights, the ewes open up and give birth.
 # reference_zh = 白高暖舍羊下开，
 # text_ja = 白上の暖舎では、羊が開く（子を生む）
-# nishida_page = 40
 1	𗴂	𗴂	ADJ	_	_	2	compound	_	Gloss=white|LTranslit=phao̱ṃ¹|SpaceAfter=No
 2	𗹭	𗹭	ADJ	_	_	3	nmod	_	Gloss=tall|LTranslit=be²|SpaceAfter=No
 3	𗽷	𗽷	NOUN	_	_	7	obl	_	Gloss=room|LTranslit=ryawr²|SpaceAfter=No
@@ -227,7 +214,6 @@
 # text_en = When the sunshine turns yellow, the lambs fall asleep inside the little fold.
 # reference_zh = 舍内曛黄羔下眠。
 # text_ja = 小舎の中で、太陽が黄くなれば、小羊は眠りにつく
-# nishida_page = 40
 1	𗽷	𗽷	NOUN	_	_	7	obl	_	Gloss=room|LTranslit=ryawr²|SpaceAfter=No
 2	𗅁	𗅁	ADP	_	_	1	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
 3	𗬚	𗬚	VERB	_	_	4	nsubj	_	Gloss=bask, (of the sun) shine upon|LTranslit=nnə¹|SpaceAfter=No
@@ -243,7 +229,6 @@
 # text_en = As the wheel turns, if a man has the will,
 # reference_zh = 绕轮回而丈夫有意。
 # text_ja = 円輪が廻り、丈夫に意志があれば
-# nishida_page = 40
 1	𘍞	𘍞	ADJ	_	_	2	amod	_	Gloss=round, ring, courtyard, all|LTranslit=wo̱h¹|SpaceAfter=No
 2	𘆗	𘆗	VERB	_	_	3	nsubj	_	Gloss=samsara, transmigration|LTranslit=dẓaə̱²|SpaceAfter=No
 3	𘚢	𘚢	VERB	_	_	8	advcl	_	Gloss=wheel|LTranslit=dẓae̱²|SpaceAfter=No
@@ -260,7 +245,6 @@
 # text_en = he begins feeding the yaks and the white sheep the thin leaves of [an unidentified tree].
 # reference_zh = [牦]牛白羊，梫果细叶始做牧。
 # text_ja = 犛や白羊に、□□の薄葉を与え始める
-# nishida_page = 41
 1	𗗵	𗗵	NOUN	_	_	10	iobj	_	Gloss=yak|LTranslit=qhai̱²|SpaceAfter=No
 2	𗂽	𗂽	NOUN	_	_	1	conj	_	Gloss=sheep|LTranslit=ye²|SpaceAfter=No
 3	𗴂	𗴂	ADJ	_	_	2	amod	_	Gloss=white|LTranslit=phao̱ṃ¹|SpaceAfter=No
@@ -279,7 +263,6 @@
 # text_en = The black sheep bleat, the lambs ring their bells, and they come home from pasture.
 # reference_zh = 羊啼羔噪牧来归。
 # text_ja = 黒羊は鳴き、小羊は鈴を鳴らし、牧（地）より還り来る
-# nishida_page = 41
 1	𗂽	𗂽	NOUN	_	_	2	nsubj	_	Gloss=sheep|LTranslit=ye²|SpaceAfter=No
 2	𗠜	𗠜	VERB	_	_	7	advcl	_	Gloss=shout, cry|LTranslit=bi²|SpaceAfter=No
 3	𘄃	𘄃	NOUN	_	_	4	nsubj	_	Gloss=sheep, lamb|LTranslit=llih²|SpaceAfter=No
@@ -295,7 +278,6 @@
 # text_en = In the double month, the roadside is green and long life passes away.
 # reference_zh = 第二月份绿路畔长寿逝。
 # text_ja = 双重の月は、路辺は青く、長寿は逝く
-# nishida_page = 42
 1	𘙇	𘙇	ADV	_	_	2	advmod	_	Gloss=verb prefix directional marker - direction not found|LTranslit=rər²|SpaceAfter=No
 2	𘂚	𘂚	NUM	_	_	4	nummod	_	Gloss=two, twin, both|LTranslit=llo̱ṃh²|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -314,7 +296,6 @@
 # text_en = The kindred households go on their way, but put on no clothes.
 # reference_zh = 缘程步行衣不裹。
 # text_ja = 縁家は歩を進めるが、衣を着けず
-# nishida_page = 42
 1	𘅁	𘅁	VERB	_	_	2	compound	_	Gloss=reason, go|LTranslit=ri̱r²|SpaceAfter=No
 2	𗀄	𗀄	NOUN	_	_	4	nsubj	_	Gloss=neck; territory; limit|LTranslit=ŋwu̱²|SpaceAfter=No
 3	𗭞	𗭞	NOUN	_	_	4	obj	_	Gloss=step, pace|LTranslit=bi²|SpaceAfter=No
@@ -330,7 +311,6 @@
 # text_en = Cold white water is a crucible for riches.
 # reference_zh = 那冷白水融坩埚。
 # text_ja = 冷たく白い水は、資財のるつぼ
-# nishida_page = 43
 1	𗌽	𗌽	AUX	_	_	2	aux	_	Gloss=verb prefix directional marker - toward the speaker|LTranslit=də²|SpaceAfter=No
 2	𗎓	𗎓	ADJ	_	_	3	amod	_	Gloss=cold, frigid|LTranslit=rkiwr¹|SpaceAfter=No
 3	𗌜	𗌜	NOUN	_	_	7	nsubj	_	Gloss=water, river|LTranslit=rnor¹|SpaceAfter=No
@@ -346,7 +326,6 @@
 # text_en = All manner of things sink into winter; what can be seen is white.
 # reference_zh = 混杂冬藏观察白。
 # text_ja = 諸々（の物）は、冬に入り、見えるものは白い
-# nishida_page = 43
 1	𗵍	𗵍	ADJ	_	_	2	compound	_	Gloss=mix|LTranslit=lluh²|SpaceAfter=No
 2	𗘥	𗘥	ADJ	_	_	4	nsubj	_	Gloss=miscellaneous, mixed|LTranslit=lhi̱w¹|SpaceAfter=No
 3	𗈋	𗈋	NOUN	_	_	4	obl	_	Gloss=winter|LTranslit=rtsu̱r¹|SpaceAfter=No
@@ -362,7 +341,6 @@
 # text_en = The moon over the western hill speaks to the crane: “Is the water beautiful?”
 # reference_zh = 西陵月份，鹤鸟正说，问美水。
 # text_ja = 西丘の月は、鶴に語る、水は美しいかと問う
-# nishida_page = 43
 1	𗛊	𗛊	ADJ	_	_	2	amod	_	Gloss=west|LTranslit=śah¹|SpaceAfter=No
 2	𗳇	𗳇	NOUN	_	_	4	nmod	_	Gloss=mound, mausoleum|LTranslit=dzuh²|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -382,7 +360,6 @@
 # text_en = The crane replies, “The water is beautiful, and the moon is in the west.”
 # reference_zh = 鹤鸟：秀水，月份西，
 # text_ja = 鶴は、水が美しく、月は西（方にと）
-# nishida_page = 44
 1	𗾨	𗾨	NOUN	_	_	2	compound	_	Gloss=crane|LTranslit=rmə̱r²|SpaceAfter=No
 2	𗾏	𗾏	NOUN	_	_	7	dislocated	_	Gloss=crane|LTranslit=rvwi̱r¹|SpaceAfter=No
 3	𗌜	𗌜	NOUN	_	_	4	nsubj	_	Gloss=water, river|LTranslit=rnor¹|SpaceAfter=No
@@ -398,7 +375,6 @@
 # text_en = Though the crane's face is broad, the water does not run dry.
 # reference_zh = 鹤鸟大脸水不竭。
 # text_ja = 鶴の面が大きくとも、水は尽きず
-# nishida_page = 44
 1	𗾨	𗾨	NOUN	_	_	2	compound	_	Gloss=crane|LTranslit=rmə̱r²|SpaceAfter=No
 2	𗾏	𗾏	NOUN	_	_	3	nmod	_	Gloss=crane|LTranslit=rvwi̱r¹|SpaceAfter=No
 3	𗣿	𗣿	NOUN	_	_	4	nsubj	_	Gloss=face|LTranslit=lhweh¹|SpaceAfter=No
@@ -414,7 +390,6 @@
 # text_en = In the second month, plants bloom by the roadside and black geese fly to and fro.
 # reference_zh = 二月里，路边过苗黑雁正飞。
 # text_ja = 二月中は、道端に花が咲き、黒い雁は飛びかう
-# nishida_page = 42
 1	𗍫	𗍫	NUM	_	_	2	nummod	_	Gloss=two|LTranslit=nnə¹|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	10	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗅁	𗅁	ADP	_	_	2	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
@@ -434,7 +409,6 @@
 # text_en = Travellers go on their way in thin clothes and boots.
 # reference_zh = 流人行，衣鞋薄。
 # text_ja = 流者は往き去るが、着物や履物は薄い
-# nishida_page = 42
 1	𗦎	𗦎	VERB	_	_	2	compound	_	Gloss=flow|LTranslit=ra̱r²|SpaceAfter=No
 2	𗇋	𗇋	PRON	_	_	4	nsubj	_	Gloss=S/A nominalizer, usually human; -er; the one/those who ...; s/he who ...|LTranslit=rmer²|SpaceAfter=No
 3	𘙇	𘙇	ADV	_	_	4	advmod	_	Gloss=verb prefix directional marker - direction not found|LTranslit=rər²|SpaceAfter=No
@@ -450,7 +424,6 @@
 # text_en = Spring melts the white ice of winter.
 # reference_zh = 冬白冰春下融。
 # text_ja = 冬の白い水を、春がとかす
-# nishida_page = 43
 1	𗈋	𗈋	NOUN	_	_	2	nmod	_	Gloss=winter|LTranslit=rtsu̱r¹|SpaceAfter=No
 2	𗎈	𗎈	NOUN	_	_	6	obj	_	Gloss=ice|LTranslit=ġhwo̱ṃh¹|SpaceAfter=No
 3	𗴂	𗴂	ADJ	_	_	2	amod	_	Gloss=white|LTranslit=phao̱ṃ¹|SpaceAfter=No
@@ -465,7 +438,6 @@
 # text_en = All the things put away in store are brought out.
 # reference_zh = 种种藏向前出。
 # text_ja = 種々の貯え去るものを、前に出す
-# nishida_page = 43
 1	𘋠	𘋠	NOUN	_	_	2	compound	_	Gloss=kind, sort, type|LTranslit=mə̱²|SpaceAfter=No
 2	𘋠	𘋠	NOUN	_	_	3	nmod	_	Gloss=kind, sort, type|LTranslit=mə̱²|SpaceAfter=No
 3	𗒿	𗒿	NOUN	_	_	4	obl	_	Gloss=storehouse, warehouse|LTranslit=lu̱¹|SpaceAfter=No
@@ -481,7 +453,6 @@
 # text_en = The bright moon over the western slope asks the crane, “Is the river beautiful?”
 # reference_zh = 西坡明月鹤下言，水美吗？
 # text_ja = 西の丘の明月は、鶴に言った、江は美しいかと
-# nishida_page = 44
 1	𗂰	𗂰	ADJ	_	_	2	amod	_	Gloss=west|LTranslit=li²|SpaceAfter=No
 2	𗳽	𗳽	NOUN	_	_	3	nmod	_	Gloss=slope|LTranslit=lo̱ṃ²|SpaceAfter=No
 3	𗼑	𗼑	NOUN	_	_	7	nsubj	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
@@ -500,7 +471,6 @@
 # text_en = The crane calls, the river is lovely, and the moon comes out in the west.
 # reference_zh = 鹤鸣秀水月出西。
 # text_ja = 鶴は鳴き、江は美しく、月が出る西（方に）
-# nishida_page = 44
 1	𘝏	𘝏	NOUN	_	_	2	nsubj	_	Gloss=crane|LTranslit=dźu²|SpaceAfter=No
 2	𗠜	𗠜	VERB	_	_	6	advcl	_	Gloss=shout, cry|LTranslit=bi²|SpaceAfter=No
 3	𗡴	𗡴	NOUN	_	_	4	nsubj	_	Gloss=river|LTranslit=śwa¹|SpaceAfter=No
@@ -516,7 +486,6 @@
 # text_en = The crane flies; broad though its face is, the water has never run dry.
 # reference_zh = 鹤鸟大脸水不竭。
 # text_ja = 鶴は飛び、顔が大きくとも、水は尽きたことがない
-# nishida_page = 44
 1	𘝏	𘝏	NOUN	_	_	2	nsubj	_	Gloss=crane|LTranslit=dźu²|SpaceAfter=No
 2	𗿼	𗿼	VERB	_	_	7	advcl	_	Gloss=bird|LTranslit=dźwoṃ¹|SpaceAfter=No
 3	𘅞	𘅞	ADJ	_	_	4	nsubj	_	Gloss=face|LTranslit=rner²|SpaceAfter=No
@@ -532,7 +501,6 @@
 # text_en = In the third month, two kinds of wing-clad creatures call in the thicket, and the realm rejoices at a feast.
 # reference_zh = 三月，翼衣二種苑卜正说，国欢乐。
 # text_ja = 第三の月は、翼衣二種が叢木に語り、国は歓宴
-# nishida_page = 45
 1	𗛰	𗛰	NUM	_	_	2	compound	_	Gloss=three|LTranslit=re̱r²|SpaceAfter=No
 2	𘕻	𘕻	NUM	_	_	4	nummod	_	Gloss=three|LTranslit=gu²|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -556,7 +524,6 @@
 # text_en = In the mighty realm, water goes on its way, grass grows green, and cattle are shot on the hills.
 # reference_zh = 强盛国世流水绿草陵射牛。
 # text_ja = 強勢の国土には、水が歩み、草は青く、丘では牛を射る
-# nishida_page = 46
 1	𘁕	𘁕	ADJ	_	_	2	amod	_	Gloss=powerful and prosperous|LTranslit=bu²|SpaceAfter=No
 2	𘟝	𘟝	NOUN	_	_	4	nmod	_	Gloss=force, power|LTranslit=wo̱¹|SpaceAfter=No
 3	𗊪	𗊪	NOUN	_	_	4	compound	_	Gloss=country, territory|LTranslit=llo̱ṃ²|SpaceAfter=No
@@ -576,7 +543,6 @@
 # text_en = At the adamantine tree in the east, the heavenly sun speaks and seeks the bamboo thicket.
 # reference_zh = 东方山上鹃啼催植树，
 # text_ja = 東方の金剛木、天日は語り、叢竹を捜す
-# nishida_page = 46
 1	𗏵	𗏵	NOUN	_	_	2	compound	_	Gloss=end, tip|LTranslit=ma¹|SpaceAfter=No
 2	𗱃	𗱃	NOUN	_	_	4	nmod	_	Gloss=east, end|LTranslit=thə¹|SpaceAfter=No
 3	𗍥	𗍥	NOUN	_	_	4	nmod	_	Gloss=ore|LTranslit=ghəh¹|SpaceAfter=No
@@ -596,7 +562,6 @@
 # text_en = The heavenly sun speaks; the colour of the thicket lies at the foot of the sun's radiance.
 # reference_zh = 鹃啼树茂日光明。
 # text_ja = 天日（は）語り、叢（木）の色は、太陽の輝きの足
-# nishida_page = 46
 1	𘴇	𘴇	NOUN	_	_	2	nsubj	_	LexiconMissing=Yes|Gloss=unknown|LTranslit=mmi̱²|SpaceAfter=No
 2	𗑲	𗑲	VERB	_	_	7	advcl	_	Gloss=speak, say|LTranslit=ntśhiw¹|SpaceAfter=No
 3	𗛝	𗛝	NOUN	_	_	4	nmod	_	Gloss=plum, woods|LTranslit=re̱r²|SpaceAfter=No
@@ -612,7 +577,6 @@
 # text_en = Yellow food and summer greens abound, and the land prospers.
 # reference_zh = 谷菜丰盈国不饿，
 # text_ja = 黄色の食物、夏菜は豊かで、世は優れる
-# nishida_page = 47
 1	𗿐	𗿐	ADJ	_	_	2	amod	_	Gloss=yellow|LTranslit=tświw²|SpaceAfter=No
 2	𗆑	𗆑	VERB	_	_	5	nsubj	_	Gloss=swallow|LTranslit=ŋga²|SpaceAfter=No
 3	𗴲	𗴲	NOUN	_	_	4	nmod	_	Gloss=summer|LTranslit=dźwe²|SpaceAfter=No
@@ -628,7 +592,6 @@
 # text_en = Broad though its face is, the heavenly sun does not let the thicket wither.
 # reference_zh = 鹃啼树丛广无垠。
 # text_ja = 天日の面は大きくとも、叢を朽させず
-# nishida_page = 47
 1	𘴇	𘴇	NOUN	_	_	2	compound	_	LexiconMissing=Yes|Gloss=unknown|LTranslit=mmi̱²|SpaceAfter=No
 2	𗾕	𗾕	NOUN	_	_	3	nmod	_	Gloss=day|LTranslit=rir²|SpaceAfter=No
 3	𗣿	𗣿	NOUN	_	_	4	nsubj	_	Gloss=face|LTranslit=lhweh¹|SpaceAfter=No
@@ -644,7 +607,6 @@
 # text_en = In the third month, pigeons and turtledoves call among the trees, and the realm rejoices.
 # reference_zh = 三月里布谷斑鸠树丛啼叫国安乐，
 # text_ja = 三月中は、鶻鴣と鳩鴿が樹間に鳴き、国は楽しむ
-# nishida_page = 45
 1	𘕕	𘕕	NUM	_	_	2	nummod	_	Gloss=three|LTranslit=so̱ṃh¹|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	14	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗅁	𗅁	ADP	_	_	2	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
@@ -667,7 +629,6 @@
 # text_en = In the heat of the mighty realm, water flows, green shoots emerge, and a way opens through the wilderness.
 # reference_zh = 国势强盛水流草生猎于郊。
 # text_ja = 優勢の国熱には、水は流れ、青が出て、曠野を穿つ
-# nishida_page = 46
 1	𘏐	𘏐	NOUN	_	_	2	nmod	_	Gloss=power, force, influence|LTranslit=ġhwai̱¹|SpaceAfter=No
 2	𗹠	𗹠	ADJ	_	_	4	amod	_	Gloss=skillful, ingenious|LTranslit=rer¹|SpaceAfter=No
 3	𗂧	𗂧	NOUN	_	_	4	compound	_	Gloss=country, national|LTranslit=lheh²|SpaceAfter=No
@@ -687,7 +648,6 @@
 # text_en = On the eastern mountain the cuckoo asks, “Have you planted the trees?”
 # reference_zh = 东方山上鹃啼催植树，
 # text_ja = 東山の上の杜鵑は言う、樹を植えたか
-# nishida_page = 46
 1	𘃂	𘃂	ADJ	_	_	2	amod	_	Gloss=east|LTranslit=vəh²|SpaceAfter=No
 2	𗲞	𗲞	NOUN	_	_	6	obl	_	Gloss=hill, mountain|LTranslit=ra̱r¹|SpaceAfter=No
 3	𗀔	𗀔	ADP	_	_	2	case	_	Gloss=upper; locative particle on|LTranslit=tśhaw¹|SpaceAfter=No
@@ -705,7 +665,6 @@
 # text_en = The cuckoo calls, and the blossoms on the trees lie beneath the sunlight.
 # reference_zh = 鹃啼树茂日光明。
 # text_ja = 杜鵑は鳴き、樹花は日の光の下
-# nishida_page = 46
 1	𗾬	𗾬	NOUN	_	_	2	nsubj	_	Gloss=cuckoo|LTranslit=ghiw²|SpaceAfter=No
 2	𗠜	𗠜	VERB	_	_	6	advcl	_	Gloss=shout, cry|LTranslit=bi²|SpaceAfter=No
 3	𗝠	𗝠	NOUN	_	_	4	nmod	_	Gloss=tree|LTranslit=si¹|SpaceAfter=No
@@ -721,7 +680,6 @@
 # text_en = A land where people eat beans, look upon flowers, and do not go hungry.
 # reference_zh = 谷菜丰盈国不饿，
 # text_ja = 豆を食べ、花を覧て、飢えない国
-# nishida_page = 47
 1	𘌙	𘌙	NOUN	_	_	2	obj	_	Gloss=legume, bean|LTranslit=dwu̱²|SpaceAfter=No
 2	𗡅	𗡅	VERB	_	_	6	advcl	_	Gloss=eat|LTranslit=dzi¹|SpaceAfter=No
 3	𗤻	𗤻	NOUN	_	_	4	obj	_	Gloss=flower, blossom|LTranslit=vah¹|SpaceAfter=No
@@ -737,7 +695,6 @@
 # text_en = The cuckoo's head and face do the trees no harm.
 # reference_zh = 鹃啼树丛广无垠。
 # text_ja = 杜鵑の頭と顔は、樹を毀さず
-# nishida_page = 47
 1	𗾬	𗾬	NOUN	_	_	4	nmod	_	Gloss=cuckoo|LTranslit=ghiw²|SpaceAfter=No
 2	𗗙	𗗙	ADP	_	_	1	case	_	Gloss=... of - genitive particle; object marker for trans. verb|LTranslit=ye¹|SpaceAfter=No
 3	𗙽	𗙽	NOUN	_	_	4	compound	_	Gloss=ashamed, bashful|LTranslit=nə¹|SpaceAfter=No
@@ -753,7 +710,6 @@
 # text_en = In the fourth month the summer grass turns green, and the thickets grow dense and beautiful.
 # reference_zh = 四月一日夏季来临草木稠。
 # text_ja = 第四の月は夏草が青に至り、叢は稠り美しい
-# nishida_page = 48
 1	𗲛	𗲛	NUM	_	_	2	compound	_	Gloss=four|LTranslit=qwe̱¹|SpaceAfter=No
 2	𗝝	𗝝	NUM	_	_	4	nummod	_	Gloss=four|LTranslit=rŋwə̱r¹|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -773,7 +729,6 @@
 # text_en = Riches of every kind are given in kindness, and the realm holds a feast.
 # reference_zh = 布施财宝国开宴，
 # text_ja = 諸財（をもって）恩功（を施し）、国は饗宴を開く
-# nishida_page = 48
 1	𗵍	𗵍	ADJ	_	_	2	amod	_	Gloss=mix|LTranslit=lluh²|SpaceAfter=No
 2	𗁟	𗁟	NOUN	_	_	4	obl	_	Gloss=treasure|LTranslit=kuh¹|SpaceAfter=No
 3	𗷱	𗷱	NOUN	_	_	4	compound	_	Gloss=favour and merit|LTranslit=dẓae̱ṃ²|SpaceAfter=No
@@ -789,7 +744,6 @@
 # text_en = The heavenly sun speaks, and the summer grass shines green.
 # reference_zh = 青鹃啼叫夏色浓。
 # text_ja = 天日は語り、夏草は青く明らか
-# nishida_page = 49
 1	𘴇	𘴇	NOUN	_	_	2	compound	_	LexiconMissing=Yes|Gloss=unknown|LTranslit=mmi̱²|SpaceAfter=No
 2	𗾕	𗾕	NOUN	_	_	3	nsubj	_	Gloss=day|LTranslit=rir²|SpaceAfter=No
 3	𗑲	𗑲	VERB	_	_	7	advcl	_	Gloss=speak, say|LTranslit=ntśhiw¹|SpaceAfter=No
@@ -805,7 +759,6 @@
 # text_en = The hillside's bare surface is unchanged; in the land a man longs for, what he sees is beautiful.
 # reference_zh = 开垦山原人欲见腴田，
 # text_ja = 丘の地肌は変りなく、男の志の土には、視るものは美しい
-# nishida_page = 49
 1	𗳇	𗳇	NOUN	_	_	2	nmod	_	Gloss=mound, mausoleum|LTranslit=dzuh²|SpaceAfter=No
 2	𗽸	𗽸	NOUN	_	_	4	nsubj	_	Gloss=epidermis, cuticle|LTranslit=nlhə¹|SpaceAfter=No
 3	𗅋	𗅋	PART	_	_	4	advmod	_	Gloss=no, not|LTranslit=mi¹|SpaceAfter=No
@@ -824,7 +777,6 @@
 # text_en = Among the grasses the colours unfold, and the bright flowers open.
 # reference_zh = 草丛花开宛如铺彩缎。
 # text_ja = 草の中は、彩りをゆるめ、色有（花）は開く
-# nishida_page = 49
 1	𗺕	𗺕	NOUN	_	_	4	obl	_	Gloss=grass|LTranslit=ŋki¹|SpaceAfter=No
 2	𘇂	𘇂	ADP	_	_	1	case	_	Gloss=middle, among|LTranslit=ġu̱²|SpaceAfter=No
 3	𗵽	𗵽	ADJ	_	_	4	obj	_	Gloss=beautiful|LTranslit=nllu²|SpaceAfter=No
@@ -840,7 +792,6 @@
 # text_en = The grasses at the marsh's edge stand a measure high; water and blades do battle.
 # reference_zh = 泽畔水草出水如剑高尺许，
 # text_ja = 沢の辺の諸草は、尺の高さを現わし、水と武器を斗わす
-# nishida_page = 50
 1	𘖚	𘖚	NOUN	_	_	2	nmod	_	Gloss=marsh, swamp, bog|LTranslit=no̱²|SpaceAfter=No
 2	𗎘	𗎘	NOUN	_	_	4	nmod	_	Gloss=border|LTranslit=bau̱²|SpaceAfter=No
 3	𗵍	𗵍	ADJ	_	_	4	amod	_	Gloss=mix|LTranslit=lluh²|SpaceAfter=No
@@ -859,7 +810,6 @@
 # text_en = They tether a fine horse with a rope of deerskin.
 # reference_zh = 鹿皮缰绳系良驹。
 # text_ja = 鹿の皮の縄（をもって）、馬をつなぐ
-# nishida_page = 50
 1	𗈃	𗈃	NOUN	_	_	2	nmod	_	Gloss=deer|LTranslit=nsu¹|SpaceAfter=No
 2	𗽸	𗽸	NOUN	_	_	4	nmod	_	Gloss=epidermis, cuticle|LTranslit=nlhə¹|SpaceAfter=No
 3	𗋢	𗋢	NOUN	_	_	4	compound	_	Gloss=rope, cord|LTranslit=qwə̱²|SpaceAfter=No
@@ -875,7 +825,6 @@
 # text_en = Mingling with the water, the damp earth crumbles away.
 # reference_zh = 雨露和合泉侧出，
 # text_ja = 坎と和し、湿土は、くずれ落ちる
-# nishida_page = 50
 # analysis_note = 末字词典缺义，谓语分析取日译。
 1	𗌜	𗌜	NOUN	_	_	3	obl	_	Gloss=water, river|LTranslit=rnor¹|SpaceAfter=No
 2	𗑠	𗑠	ADP	_	_	3	advmod	_	Gloss=same, and; comitative particle with|LTranslit=rir²|SpaceAfter=No
@@ -891,7 +840,6 @@
 # text_en = The ground where frogs play is called “not Brahma” [sense uncertain].
 # reference_zh = 圣地上青蛙戏。
 # text_ja = 蛙が戯れるは、不梵の土
-# nishida_page = 51
 1	𗳙	𗳙	NOUN	_	_	3	compound	_	LexiconMissing=Yes|Gloss=unknown|LTranslit=?|SpaceAfter=No
 2	𗙰	𗙰	NOUN	_	_	3	compound	_	Gloss=tortoise, turtle|LTranslit=qə̱¹|SpaceAfter=No
 3	𗵵	𗵵	NOUN	_	_	4	nsubj	_	Gloss=spider|LTranslit=tsuh¹|SpaceAfter=No
@@ -907,7 +855,6 @@
 # text_en = On the first day of the fourth month, summer comes forth and trees and grasses grow thick.
 # reference_zh = 四月一日夏季来临草木稠。
 # text_ja = 四月一日に、夏季が出て、樹草は稠る
-# nishida_page = 48
 1	𗥃	𗥃	NUM	_	_	2	nummod	_	Gloss=four|LTranslit=rllər¹|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	4	nmod	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𘈩	𘈩	NUM	_	_	4	nummod	_	Gloss=one|LTranslit=li̱w¹|SpaceAfter=No
@@ -927,7 +874,6 @@
 # text_en = Gifts of every kind of treasure are bestowed, and the realm lays out a feast.
 # reference_zh = 布施财宝国开宴，
 # text_ja = 種宝（をもって）恩功（を施し）、国は筵をなす
-# nishida_page = 48
 1	𘋠	𘋠	NOUN	_	_	2	nmod	_	Gloss=kind, sort, type|LTranslit=mə̱²|SpaceAfter=No
 2	𘏨	𘏨	NOUN	_	_	4	obl	_	Gloss=treasure|LTranslit=llaə̱h¹|SpaceAfter=No
 3	𘘖	𘘖	NOUN	_	_	4	compound	_	Gloss=favour, kindness|LTranslit=llih²|SpaceAfter=No
@@ -943,7 +889,6 @@
 # text_en = The green cuckoo calls, and summer is plain to see.
 # reference_zh = 青鹃啼叫夏色浓。
 # text_ja = 青い杜鵑は鳴き、夏は顕らか
-# nishida_page = 49
 1	𗾬	𗾬	NOUN	_	_	4	nsubj	_	Gloss=cuckoo|LTranslit=ghiw²|SpaceAfter=No
 2	𗘍	𗘍	ADJ	_	_	1	amod	_	Gloss=green; blue; dark|LTranslit=rŋwə̱r¹|SpaceAfter=No
 3	𗈪	𗈪	AUX	_	_	4	aux	_	Gloss=a, one, big; verb prefix directional marker - upwards|LTranslit=a¹|SpaceAfter=No
@@ -959,7 +904,6 @@
 # text_en = The broad slope has no skin; in the land a man longs for, what he wishes to see is beautiful.
 # reference_zh = 开垦山原人欲见腴田，
 # text_ja = 広い坡に皮は無く、男の志の土地には、視たいものは美しい
-# nishida_page = 49
 1	𗳽	𗳽	NOUN	_	_	4	nsubj	_	Gloss=slope|LTranslit=lo̱ṃ²|SpaceAfter=No
 2	𘕒	𘕒	ADJ	_	_	1	amod	_	Gloss=pine, loose|LTranslit=qu̱¹|SpaceAfter=No
 3	𘘤	𘘤	NOUN	_	_	4	obj	_	Gloss=skin|LTranslit=dźə¹|SpaceAfter=No
@@ -978,7 +922,6 @@
 # text_en = The flowers of [an unidentified plant] open like purple silk spread out.
 # reference_zh = 草丛花开宛如铺彩缎。
 # text_ja = □□の花は咲き、紫緞を拡げたよう
-# nishida_page = 49
 1	𗻆	𗻆	NOUN	_	_	2	compound	_	Gloss=grass name|LTranslit=śa²|SpaceAfter=No
 2	𗻛	𗻛	NOUN	_	_	3	nmod	_	Gloss=grass name|LTranslit=kiw¹|SpaceAfter=No
 3	𗤻	𗤻	NOUN	_	_	4	nsubj	_	Gloss=flower, blossom|LTranslit=vah¹|SpaceAfter=No
@@ -996,7 +939,6 @@
 # text_en = The grasses at the marsh's edge stand tall and keep struggling with the waves.
 # reference_zh = 泽畔水草出水如剑高尺许，
 # text_ja = 沼の端の種々の草は、背が高く、水波と斗いつづける
-# nishida_page = 50
 1	𗽓	𗽓	NOUN	_	_	2	nmod	_	Gloss=marsh|LTranslit=ri̱wr¹|SpaceAfter=No
 2	𗛲	𗛲	NOUN	_	_	3	nmod	_	Gloss=boundary, limit|LTranslit=loṃ²|SpaceAfter=No
 3	𗉝	𗉝	NOUN	_	_	7	nsubj	_	Gloss=straw, grass|LTranslit=śih²|SpaceAfter=No
@@ -1016,7 +958,6 @@
 # text_en = They tether the horse with a cord of dressed deerskin.
 # reference_zh = 鹿皮缰绳系良驹。
 # text_ja = 鹿の皮の索縄（をもって）、馬をつなぐ
-# nishida_page = 50
 1	𗰆	𗰆	NOUN	_	_	2	nmod	_	Gloss=deer|LTranslit=lha¹|SpaceAfter=No
 2	𘘤	𘘤	NOUN	_	_	4	nmod	_	Gloss=skin|LTranslit=dźə¹|SpaceAfter=No
 3	𘙁	𘙁	ADJ	_	_	4	compound	_	Gloss=tanned leather|LTranslit=se̱²|SpaceAfter=No
@@ -1032,7 +973,6 @@
 # text_en = The dew does no harm, and the spring runs off to one side.
 # reference_zh = 雨露和合泉侧出，
 # text_ja = 露は災いなく、泉源は斜めに偏く
-# nishida_page = 50
 1	𘉌	𘉌	NOUN	_	_	3	nsubj	_	Gloss=dew|LTranslit=rzə̱r²|SpaceAfter=No
 2	𗅋	𗅋	PART	_	_	3	advmod	_	Gloss=no, not|LTranslit=mi¹|SpaceAfter=No
 3	𘉼	𘉼	VERB	_	_	6	advcl	_	Gloss=make|LTranslit=ntho̱²|SpaceAfter=No
@@ -1047,7 +987,6 @@
 # text_en = The pouch where the frogs play is the ground where a sage dwells.
 # reference_zh = 圣地上青蛙戏。
 # text_ja = 蛙が遊ぶ袋は、聖住の地
-# nishida_page = 51
 1	𗋟	𗋟	ADJ	_	_	2	compound	_	Gloss=oblique, slanting|LTranslit=rqe̱r²|SpaceAfter=No
 2	𗰝	𗰝	NOUN	_	_	3	nsubj	_	Gloss=frog|LTranslit=pai̱h¹|SpaceAfter=No
 3	𗰘	𗰘	VERB	_	_	4	acl	_	Gloss=recreation, game|LTranslit=wu̱²|SpaceAfter=No
@@ -1063,7 +1002,6 @@
 # text_en = In the fifth month, water falls on the realm, and the grasses of every kind show their colours.
 # reference_zh = 五月里国中雨降种种花草竞吐芳，
 # text_ja = 第五の月は、国に坎が降り、種々の草は彩りをかくさず
-# nishida_page = 52
 1	𗉨	𗉨	NUM	_	_	2	compound	_	Gloss=five|LTranslit=rtśər²|SpaceAfter=No
 2	𗘝	𗘝	NUM	_	_	4	nummod	_	Gloss=five|LTranslit=lu̱²|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -1086,7 +1024,6 @@
 # text_en = The kindred households walk on, taking pleasure in what they see.
 # reference_zh = 来往行人观不足。
 # text_ja = 縁家は歩を進め、観賞して楽しむ
-# nishida_page = 52
 1	𘅁	𘅁	VERB	_	_	2	compound	_	Gloss=reason, go|LTranslit=ri̱r²|SpaceAfter=No
 2	𗸦	𗸦	NOUN	_	_	4	nsubj	_	Gloss=man|LTranslit=dźwu¹|SpaceAfter=No
 3	𗭞	𗭞	NOUN	_	_	4	obj	_	Gloss=step, pace|LTranslit=bi²|SpaceAfter=No
@@ -1102,7 +1039,6 @@
 # text_en = On the hilltop the [unidentified] grass, like a bird's split tail, [word unclear] and does not move.
 # reference_zh = 高坡红草弯弯不动如雉尾，
 # text_ja = 丘の頂の□草は、鳥の裂けたうしろの（ごとく）、□して動かず
-# nishida_page = 52
 1	𗳇	𗳇	NOUN	_	_	2	nmod	_	Gloss=mound, mausoleum|LTranslit=dzuh²|SpaceAfter=No
 2	𗴵	𗴵	NOUN	_	_	4	nmod	_	Gloss=brain|LTranslit=lluh²|SpaceAfter=No
 3	𗺕	𗺕	NOUN	_	_	4	compound	_	Gloss=grass|LTranslit=ŋki¹|SpaceAfter=No
@@ -1121,7 +1057,6 @@
 # text_en = They crown the woolly heads of the Black Heads with grasses.
 # reference_zh = 蒲苇黑头戴帽冠。
 # text_ja = 草草を、黒頭の毛頭に冠す
-# nishida_page = 52
 1	𗺕	𗺕	NOUN	_	_	2	compound	_	Gloss=grass|LTranslit=ŋki¹|SpaceAfter=No
 2	𗻖	𗻖	NOUN	_	_	7	obj	_	Gloss=grass, straw|LTranslit=rir²|SpaceAfter=No
 3	𗴵	𗴵	NOUN	_	_	6	nmod	_	Gloss=brain|LTranslit=lluh²|SpaceAfter=No
@@ -1137,7 +1072,6 @@
 # text_en = The heads of the sheep grass and the grain grass do not part.
 # reference_zh = 羊儿食草头杂错，
 # text_ja = 羊草、禾草は頭を離れず
-# nishida_page = 53
 1	𗆏	𗆏	NOUN	_	_	2	nmod	_	Gloss=goat, lamb|LTranslit=tśuh²|SpaceAfter=No
 2	𗺕	𗺕	NOUN	_	_	7	nsubj	_	Gloss=grass|LTranslit=ŋki¹|SpaceAfter=No
 3	𘍂	𘍂	NOUN	_	_	4	nmod	_	Gloss=sheep|LTranslit=mo²|SpaceAfter=No
@@ -1153,7 +1087,6 @@
 # text_en = A great snake makes its way along, glinting in the thicket.
 # reference_zh = 大蛇缓行现草丛。
 # text_ja = 大蛇は歩行し、叢の中に光る
-# nishida_page = 53
 1	𗵂	𗵂	VERB	_	_	2	compound	_	Gloss=creep|LTranslit=llə¹|SpaceAfter=No
 2	𗵅	𗵅	VERB	_	_	4	nsubj	_	Gloss=creep|LTranslit=llwuh¹|SpaceAfter=No
 3	𗭞	𗭞	NOUN	_	_	4	obj	_	Gloss=step, pace|LTranslit=bi²|SpaceAfter=No
@@ -1169,7 +1102,6 @@
 # text_en = At midday the red arms of yin and yang milk the cattle; the craftspeople have their ritual.
 # reference_zh = 男女妙手正午依法制乳酪。
 # text_ja = 陰陽の赤い臂は、日中、牛の乳をしぼり、匠は儀式をもつ
-# nishida_page = 53
 1	𗶆	𗶆	NOUN	_	_	2	compound	_	Gloss=clever wife|LTranslit=ġhwa̱¹|SpaceAfter=No
 2	𗶈	𗶈	NOUN	_	_	3	nmod	_	Gloss=female|LTranslit=di̱h¹|SpaceAfter=No
 3	𗂇	𗂇	NOUN	_	_	8	nsubj	_	Gloss=arm|LTranslit=qwae̱¹|SpaceAfter=No
@@ -1189,7 +1121,6 @@
 # text_en = In the fifth month, rain comes to the realm, and herbs and grasses of every kind put forth flowers.
 # reference_zh = 五月里国中雨降种种花草竞吐芳，
 # text_ja = 五月中、国に雨が来り、諸々の菜草は花を放つ
-# nishida_page = 52
 1	𗏁	𗏁	NUM	_	_	2	nummod	_	Gloss=five|LTranslit=ŋwə̱¹|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	14	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗅁	𗅁	ADP	_	_	2	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
@@ -1212,7 +1143,6 @@
 # text_en = The travellers go on, looking about them and delighting in what they see.
 # reference_zh = 来往行人观不足。
 # text_ja = 流者は往き、覧て愛する
-# nishida_page = 52
 1	𗦎	𗦎	VERB	_	_	2	compound	_	Gloss=flow|LTranslit=ra̱r²|SpaceAfter=No
 2	𗇋	𗇋	PRON	_	_	4	nsubj	_	Gloss=S/A nominalizer, usually human; -er; the one/those who ...; s/he who ...|LTranslit=rmer²|SpaceAfter=No
 3	𘙇	𘙇	ADV	_	_	4	advmod	_	Gloss=verb prefix directional marker - direction not found|LTranslit=rər²|SpaceAfter=No
@@ -1228,7 +1158,6 @@
 # text_en = On the high ground the red grass bends like a rooster's tail and holds still.
 # reference_zh = 高坡红草弯弯不动如雉尾，
 # text_ja = 高地の紅草は、おん鶏の尻尾の如く、曲って定まる
-# nishida_page = 52
 1	𗼻	𗼻	NOUN	_	_	12	obl	_	Gloss=land, soil|LTranslit=lləh²|SpaceAfter=No
 2	𗹭	𗹭	ADJ	_	_	1	amod	_	Gloss=tall|LTranslit=be²|SpaceAfter=No
 3	𘔚	𘔚	ADJ	_	_	4	amod	_	Gloss=red|LTranslit=ne¹|SpaceAfter=No
@@ -1249,7 +1178,6 @@
 # text_en = The Black Heads wear cattails and reeds on their felt hats.
 # reference_zh = 蒲苇黑头戴帽冠。
 # text_ja = 蒲蘆を、黒頭の氈帽に戴く
-# nishida_page = 53
 1	𘀔	𘀔	NOUN	_	_	7	obj	_	Gloss=cattail|LTranslit=phu̱¹|SpaceAfter=No
 2	𗺦	𗺦	NOUN	_	_	1	conj	_	Gloss=reed|LTranslit=ru̱r¹|SpaceAfter=No
 3	𗥦	𗥦	NOUN	_	_	6	nmod	_	Gloss=head|LTranslit=ġhu̱¹|SpaceAfter=No
@@ -1265,7 +1193,6 @@
 # text_en = Sheep onion beside sheep onion, their heads hold one another.
 # reference_zh = 羊儿食草头杂错，
 # text_ja = 羊葱、羊葱は頭を相互に受ける
-# nishida_page = 53
 1	𗆎	𗆎	NOUN	_	_	2	nmod	_	Gloss=sheep|LTranslit=tshe²|SpaceAfter=No
 2	𗻵	𗻵	NOUN	_	_	7	nsubj	_	Gloss=onion|LTranslit=kuh¹|SpaceAfter=No
 3	𗂽	𗂽	NOUN	_	_	4	nmod	_	Gloss=sheep|LTranslit=ye²|SpaceAfter=No
@@ -1281,7 +1208,6 @@
 # text_en = The great snake would glide along and longs to stay in the cattle shed.
 # reference_zh = 大蛇缓行现草丛。
 # text_ja = 大蛇は流れんとし、畜舎に居るを望む
-# nishida_page = 53
 1	𗀋	𗀋	NOUN	_	_	4	nsubj	_	Gloss=snake|LTranslit=phao̱²|SpaceAfter=No
 2	𘜶	𘜶	ADJ	_	_	1	amod	_	Gloss=big, great, large|LTranslit=lleh²|SpaceAfter=No
 3	𗭊	𗭊	AUX	_	_	4	aux	_	Gloss=verb prefix optative marker - upward|LTranslit=ye¹|SpaceAfter=No
@@ -1297,7 +1223,6 @@
 # text_en = At noon, men and women with slender wrists teach and learn to milk cattle.
 # reference_zh = 男女妙手正午依法制乳酪。
 # text_ja = 男女の細腕は、卓午、牛の乳しぼりを教え習う
-# nishida_page = 54
 1	𗡸	𗡸	NOUN	_	_	2	compound	_	Gloss=son's wife; woman|LTranslit=si²|SpaceAfter=No
 2	𗪐	𗪐	PART	_	_	3	fixed	_	Gloss=suffix|LTranslit=qae̱²|SpaceAfter=No
 3	𗚚	𗚚	NOUN	_	_	11	nsubj	_	Gloss=wrist|LTranslit=zi̱w²|SpaceAfter=No
@@ -1318,7 +1243,6 @@
 # text_en = In the sixth month, green marshland stretches on and on, and the grasses take on colour.
 # reference_zh = 六月里沼泽苍翠野菜多，
 # text_ja = 第六の月、沢は青く、相続き、草は色を持つ
-# nishida_page = 55
 1	𘀐	𘀐	NUM	_	_	2	compound	_	Gloss=six|LTranslit=źiw¹|SpaceAfter=No
 2	𘍼	𘍼	NUM	_	_	4	nummod	_	Gloss=six|LTranslit=vwi̱¹|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -1338,7 +1262,6 @@
 # text_en = Insects fly and insects call, and the realm is at peace.
 # reference_zh = 虫飞蝶舞大雁鸣叫国安乐。
 # text_ja = 昆虫は飛び、昆虫は語り、国は安楽
-# nishida_page = 55
 1	𘙬	𘙬	NOUN	_	_	2	compound	_	Gloss=insect, worm|LTranslit=to̱ṃ¹|SpaceAfter=No
 2	𘊏	𘊏	NOUN	_	_	3	nsubj	_	Gloss=insect, worm|LTranslit=ke¹|SpaceAfter=No
 3	𘝀	𘝀	VERB	_	_	10	advcl	_	Gloss=fly|LTranslit=mphi¹|SpaceAfter=No
@@ -1357,7 +1280,6 @@
 # text_en = The ironworker goes eastward through the southern territory.
 # reference_zh = 铁匠需材东南走，
 # text_ja = 鉄匠は、南領東方に逝き
-# nishida_page = 55
 1	𘟪	𘟪	NOUN	_	_	2	nmod	_	Gloss=iron (Fe)|LTranslit=śoṃ¹|SpaceAfter=No
 2	𗍅	𗍅	NOUN	_	_	7	nsubj	_	Gloss=worker|LTranslit=rkər¹|SpaceAfter=No
 3	𗑛	𗑛	NOUN	_	_	4	nmod	_	Gloss=south|LTranslit=rzər¹|SpaceAfter=No
@@ -1373,7 +1295,6 @@
 # text_en = Grazing on green grass: the fine claws of the broken earth.
 # reference_zh = 草场放牧沙碛行。
 # text_ja = 青草に放牧する、砕土の細爪
-# nishida_page = 55
 1	𗻭	𗻭	NOUN	_	_	3	obl	_	Gloss=grass|LTranslit=.a|SpaceAfter=No
 2	𗘍	𗘍	ADJ	_	_	1	amod	_	Gloss=green; blue; dark|LTranslit=rŋwə̱r¹|SpaceAfter=No
 3	𘛔	𘛔	VERB	_	_	7	acl	_	Gloss=herd, tend|LTranslit=nwə̱²|SpaceAfter=No
@@ -1389,7 +1310,6 @@
 # text_en = Wild beasts go forth. Their guide is small and waits without playing, yet the playful heart is wise.
 # reference_zh = 野兽出行引领小兽慧心待其戏，
 # text_ja = 野獣が逝き、引導者は不大、戯れず待つ、戯心は慧し
-# nishida_page = 56
 1	𗬖	𗬖	NOUN	_	_	2	compound	_	Gloss=beast, animal|LTranslit=vwi̱²|SpaceAfter=No
 2	𗼀	𗼀	NOUN	_	_	3	nsubj	_	Gloss=beast, animal|LTranslit=gwi²|SpaceAfter=No
 3	𘛂	𘛂	VERB	_	_	13	advcl	_	Gloss=post, go|LTranslit=mbe²|SpaceAfter=No
@@ -1411,7 +1331,6 @@
 # text_en = Insects of crimson thread; the great birds of prey spread their wings.
 # reference_zh = 红锦蝴蝶鹰展翅，
 # text_ja = 赤絲の昆虫、鷲鵬は翼をひろげ
-# nishida_page = 56
 1	𗆃	𗆃	NOUN	_	_	4	nmod	_	Gloss=weft|LTranslit=pu̱h²|SpaceAfter=No
 2	𘁻	𘁻	ADJ	_	_	1	amod	_	Gloss=crimson|LTranslit=nśi²|SpaceAfter=No
 3	𘙬	𘙬	NOUN	_	_	4	compound	_	Gloss=insect, worm|LTranslit=to̱ṃ¹|SpaceAfter=No
@@ -1427,7 +1346,6 @@
 # text_en = The sun sinks and goes on its way; behind twice five hills lies beautiful sheep's wool.
 # reference_zh = 阳光灿烂遍布十丘似锦毡。
 # text_ja = 日が没み歩を進める、二五（＝十）の丘をうしろに美しい羊の毛
-# nishida_page = 57
 1	𘜍	𘜍	NOUN	_	_	2	nsubj	_	Gloss=day|LTranslit=ryawr²|SpaceAfter=No
 2	𗱨	𗱨	VERB	_	_	11	advcl	_	Gloss=bedding (provided on a train or ship)|LTranslit=nllu²|SpaceAfter=No
 3	𗭞	𗭞	NOUN	_	_	4	obj	_	Gloss=step, pace|LTranslit=bi²|SpaceAfter=No
@@ -1447,7 +1365,6 @@
 # text_en = In the sixth month the marsh is deep green, and the greens bear [something unidentified] in abundance.
 # reference_zh = 六月里沼泽苍翠野菜多，
 # text_ja = 六月中、沼は青く蒼玄にて、菜は□をもつ
-# nishida_page = 55
 1	𗤁	𗤁	NUM	_	_	2	nummod	_	Gloss=six|LTranslit=tśhiw¹|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	10	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗅁	𗅁	ADP	_	_	2	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
@@ -1466,7 +1383,6 @@
 # text_en = Butterflies fly, [birds whose name is unclear] call to one another, and the realm rejoices.
 # reference_zh = 虫飞蝶舞大雁鸣叫国安乐。
 # text_ja = 蝴蝶は飛び、〔鳥名二字判読保留〕は鳴き合い、国は楽しい
-# nishida_page = 55
 # analysis_note = 日译所记鸟名有两个字未能辨清；不影响鸣叫谓语的主语位置。
 1	𗍘	𗍘	NOUN	_	_	2	compound	_	Gloss=butterfly|LTranslit=pa¹|SpaceAfter=No
 2	𗉌	𗉌	NOUN	_	_	3	nsubj	_	Gloss=butterfly|LTranslit=pu²|SpaceAfter=No
@@ -1487,7 +1403,6 @@
 # text_en = Red, warm material comes from the east.
 # reference_zh = 铁匠需材东南走，
 # text_ja = 紅い熱材は、東方より来る
-# nishida_page = 55
 1	𘍯	𘍯	NOUN	_	_	7	nsubj	_	Gloss=aunt|LTranslit=swi²|SpaceAfter=No
 2	𗉅	𗉅	ADJ	_	_	1	amod	_	Gloss=warm|LTranslit=tsa¹|SpaceAfter=No
 3	𘔚	𘔚	ADJ	_	_	1	amod	_	Gloss=red|LTranslit=ne¹|SpaceAfter=No
@@ -1503,7 +1418,6 @@
 # text_en = Loosed in the frenzy of summer: the desert's [unidentified creatures].
 # reference_zh = 草场放牧沙碛行。
 # text_ja = 夏狂に解く　砂漠の□□
-# nishida_page = 56
 1	𗴲	𗴲	NOUN	_	_	2	nmod	_	Gloss=summer|LTranslit=dźwe²|SpaceAfter=No
 2	𗕶	𗕶	ADJ	_	_	3	obl	_	Gloss=mad, crazy|LTranslit=ġha̱h²|SpaceAfter=No
 3	𘌅	𘌅	ADJ	_	_	7	acl	_	Gloss=extensive, wide, vast|LTranslit=ze¹|SpaceAfter=No
@@ -1519,7 +1433,6 @@
 # text_en = The river deer races along. The guide is small. “I play without tumbling,” I say.
 # reference_zh = 野兽出行引领小兽慧心待其戏，
 # text_ja = 麞が馳け、引導者は細かく、転がらず我は遊ぶと謂う
-# nishida_page = 56
 1	𘖂	𘖂	NOUN	_	_	3	nsubj	_	Gloss=river deer|LTranslit=rŋi̱wr²|SpaceAfter=No
 2	𗳵	𗳵	VERB	_	_	3	obj	_	Gloss=speed, gallop|LTranslit=ndzwə¹|SpaceAfter=No
 3	𘃡	𘃡	VERB	_	_	14	advcl	_	Gloss=do, make; ergative marker|LTranslit=vi¹|SpaceAfter=No
@@ -1542,7 +1455,6 @@
 # text_en = Butterflies of red brocade and eagles in flight.
 # reference_zh = 红锦蝴蝶鹰展翅，
 # text_ja = 紅錦の蝴蝶、鷲は飛ぶ
-# nishida_page = 56
 1	𗬻	𗬻	NOUN	_	_	4	nmod	_	Gloss=brocade|LTranslit=rkor¹|SpaceAfter=No
 2	𘔚	𘔚	ADJ	_	_	1	amod	_	Gloss=red|LTranslit=ne¹|SpaceAfter=No
 3	𗍘	𗍘	NOUN	_	_	4	compound	_	Gloss=butterfly|LTranslit=pa¹|SpaceAfter=No
@@ -1559,7 +1471,6 @@
 # text_en = In the sunlight, the shape crossing ten hills looks like brocaded felt.
 # reference_zh = 阳光灿烂遍布十丘似锦毡。
 # text_ja = 太陽の光（のもと）、十の丘を渡る（姿）は、錦の毛氈のよう
-# nishida_page = 57
 1	𗾔	𗾔	NOUN	_	_	3	nmod	_	Gloss=sun|LTranslit=bi̱²|SpaceAfter=No
 2	𗾾	𗾾	VERB	_	_	3	compound	_	Gloss=fight, battle|LTranslit=rir²|SpaceAfter=No
 3	𘉍	𘉍	NOUN	_	_	7	obl	_	Gloss=light, ray|LTranslit=bi¹|SpaceAfter=No
@@ -1578,7 +1489,6 @@
 # text_en = In the seventh month the grains grow tall, the livestock grow fat, and the realm holds a feast.
 # reference_zh = 七月里百谷丰盈家畜肥大国开宴。
 # text_ja = 第七の月、種々の穀物は大きく、畜財は肥り、国は宴を開く
-# nishida_page = 57
 1	𗘎	𗘎	NUM	_	_	2	compound	_	Gloss=seven|LTranslit=rŋwə̱r¹|SpaceAfter=No
 2	𗘋	𗘋	NUM	_	_	4	nummod	_	Gloss=seven|LTranslit=qa̱h¹|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -1601,7 +1511,6 @@
 # text_en = The head of the wind is not bowed, and the tips of the grass are yellow.
 # reference_zh = 风吹草稍黄又低，
 # text_ja = 異の頭は低くなく、草の頭は黄色い
-# nishida_page = 58
 1	𗏂	𗏂	NOUN	_	_	2	nmod	_	Gloss=one of the Eight Diagrams|LTranslit=mi̱²|SpaceAfter=No
 2	𗴵	𗴵	NOUN	_	_	4	nsubj	_	Gloss=brain|LTranslit=lluh²|SpaceAfter=No
 3	𗅋	𗅋	PART	_	_	4	advmod	_	Gloss=no, not|LTranslit=mi¹|SpaceAfter=No
@@ -1617,7 +1526,6 @@
 # text_en = At midday water falls and the wing-clad creatures call. Long is a joyful life.
 # reference_zh = 正午雨降鹌鹑鸣叫乐其寿。
 # text_ja = 日中は坎が降り、翼衣は語る。楽しい寿命は長い
-# nishida_page = 58
 1	𗾔	𗾔	NOUN	_	_	4	obl	_	Gloss=sun|LTranslit=bi̱²|SpaceAfter=No
 2	𘇂	𘇂	ADP	_	_	1	case	_	Gloss=middle, among|LTranslit=ġu̱²|SpaceAfter=No
 3	𗌜	𗌜	NOUN	_	_	4	nsubj	_	Gloss=water, river|LTranslit=rnor¹|SpaceAfter=No
@@ -1637,7 +1545,6 @@
 # text_en = The [unidentified] wood of the Tangut steed is white.
 # reference_zh = 番儿马配白木鞍，
 # text_ja = 西夏の駿馬の□木は、白く
-# nishida_page = 58
 1	𘚜	𘚜	NOUN	_	_	2	compound	_	Gloss=Tangut|LTranslit=lhweh¹|SpaceAfter=No
 2	𗧻	𗧻	PROPN	_	_	4	nmod	_	Gloss=surname|LTranslit=dźə¹|SpaceAfter=No
 3	𗱺	𗱺	NOUN	_	_	4	compound	_	Gloss=steed, fine horse|LTranslit=mme̱²|SpaceAfter=No
@@ -1653,7 +1560,6 @@
 # text_en = Fastening treasure to oxhide is a customary practice.
 # reference_zh = 牛皮璎珞尽皆同。
 # text_ja = 牛の皮に宝を繋ぐは、一種の様（則）
-# nishida_page = 59
 1	𗵊	𗵊	NOUN	_	_	2	nmod	_	Gloss=ox|LTranslit=mmu²|SpaceAfter=No
 2	𗽸	𗽸	NOUN	_	_	4	obl	_	Gloss=epidermis, cuticle|LTranslit=nlhə¹|SpaceAfter=No
 3	𘀭	𘀭	ADJ	_	_	4	obj	_	Gloss=true|LTranslit=qwae̱²|SpaceAfter=No
@@ -1669,7 +1575,6 @@
 # text_en = Across the many lands a lone, long-lived man dwells; wide and long is the way he rides.
 # reference_zh = 诸部族人寿年丰驰路宽。
 # text_ja = 種々の国土に独り寿人が滞り、馳ける（ところ）は広く長い
-# nishida_page = 59
 1	𗵍	𗵍	ADJ	_	_	2	compound	_	Gloss=mix|LTranslit=lluh²|SpaceAfter=No
 2	𗘥	𗘥	ADJ	_	_	4	amod	_	Gloss=miscellaneous, mixed|LTranslit=lhi̱w¹|SpaceAfter=No
 3	𗊪	𗊪	NOUN	_	_	4	compound	_	Gloss=country, territory|LTranslit=llo̱ṃ²|SpaceAfter=No
@@ -1689,7 +1594,6 @@
 # text_en = In the seventh month the grain bears large kernels, the fine beasts grow fat, and the realm lays out a feast.
 # reference_zh = 七月里百谷丰盈家畜肥大国开宴。
 # text_ja = 七月中、種々の穀物の果は大きく、善獣は肥え、国は宴をなす
-# nishida_page = 58
 1	𗒹	𗒹	NUM	_	_	2	nummod	_	Gloss=seven|LTranslit=śah¹|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	13	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗅁	𗅁	ADP	_	_	2	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
@@ -1711,7 +1615,6 @@
 # text_en = The tips of the grass wilt, and the head of the wind bodes ill.
 # reference_zh = 风吹草稍黄又低，
 # text_ja = 草の先端は萎え、風の頭は不善
-# nishida_page = 58
 1	𗉝	𗉝	NOUN	_	_	2	nmod	_	Gloss=straw, grass|LTranslit=śih²|SpaceAfter=No
 2	𘁙	𘁙	NOUN	_	_	4	nsubj	_	Gloss=point, tip, top|LTranslit=dźwa¹|SpaceAfter=No
 3	𗈪	𗈪	AUX	_	_	4	aux	_	Gloss=a, one, big; verb prefix directional marker - upwards|LTranslit=a¹|SpaceAfter=No
@@ -1727,7 +1630,6 @@
 # text_en = At noon dew falls and quails call to one another. Joyful is the life of each.
 # reference_zh = 正午雨降鹌鹑鸣叫乐其寿。
 # text_ja = 卓午に露が下り、鵪鶉が鳴き合う。楽しい各々の命
-# nishida_page = 58
 1	𗾓	𗾓	NOUN	_	_	2	compound	_	Gloss=noon, midday|LTranslit=lə¹|SpaceAfter=No
 2	𘆂	𘆂	NOUN	_	_	4	obl	_	Gloss=noon|LTranslit=le²|SpaceAfter=No
 3	𘉌	𘉌	NOUN	_	_	4	nsubj	_	Gloss=dew|LTranslit=rzə̱r²|SpaceAfter=No
@@ -1747,7 +1649,6 @@
 # text_en = The Tangut son's leather saddle is white.
 # reference_zh = 番儿马配白木鞍，
 # text_ja = 西夏の子の皮の鞍は、白く
-# nishida_page = 58
 1	𗼇	𗼇	NOUN	_	_	2	nmod	_	Gloss=The name Tangut people call themselves|LTranslit=mi²|SpaceAfter=No
 2	𘄄	𘄄	NOUN	_	_	3	nmod	_	Gloss=man, male|LTranslit=zi¹|SpaceAfter=No
 3	𘗶	𘗶	NOUN	_	_	6	nmod	_	Gloss=horse|LTranslit=rar²|SpaceAfter=No
@@ -1763,7 +1664,6 @@
 # text_en = A string of beads hangs from a grey leather cord; all are like this.
 # reference_zh = 牛皮璎珞尽皆同。
 # text_ja = 灰色の索に瓔有り、皆このごとし
-# nishida_page = 59
 1	𘙁	𘙁	ADJ	_	_	4	obl	_	Gloss=tanned leather|LTranslit=se̱²|SpaceAfter=No
 2	𘆸	𘆸	ADJ	_	_	1	amod	_	Gloss=pale|LTranslit=phi̱¹|SpaceAfter=No
 3	𗡦	𗡦	NOUN	_	_	4	nsubj	_	Gloss=a string of beads|LTranslit=ryər²|SpaceAfter=No
@@ -1779,7 +1679,6 @@
 # text_en = While livestock and long-lived people dwell in the land of the tribal heroes, contentment arises.
 # reference_zh = 诸部族人寿年丰驰路宽。
 # text_ja = 部雄の国に家畜と各々寿人が住む間、満足が生れる
-# nishida_page = 59
 1	𗤳	𗤳	PROPN	_	_	2	nmod	_	Gloss=surname mei, jin|LTranslit=mə̱²|SpaceAfter=No
 2	𗾖	𗾖	NOUN	_	_	3	nmod	_	Gloss=man, male|LTranslit=rgor¹|SpaceAfter=No
 3	𗂧	𗂧	NOUN	_	_	8	obl	_	Gloss=country, national|LTranslit=lheh²|SpaceAfter=No
@@ -1800,7 +1699,6 @@
 # text_en = In the month of twice four, the sun shines yellow on the broad hills and the rice sets grain.
 # reference_zh = 八月里山坡日暖稻谷熟，
 # text_ja = 二四の月、広い丘に、日は黄色く、稲は実を結ぶ
-# nishida_page = 60
 1	𗍫	𗍫	NUM	_	_	2	compound	_	Gloss=two|LTranslit=nnə¹|SpaceAfter=No
 2	𗥃	𗥃	NUM	_	_	4	nummod	_	Gloss=four|LTranslit=rllər¹|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -1820,7 +1718,6 @@
 # text_en = Rice dwells in the good earth and sleeps behind the field ridge.
 # reference_zh = 良田稻谷卧畦边。
 # text_ja = 妙なる土に、稲は滞り、畦の後に眠る
-# nishida_page = 60
 1	𗿀	𗿀	NOUN	_	_	4	obl	_	Gloss=land, soil|LTranslit=rtsi̱r¹|SpaceAfter=No
 2	𗤓	𗤓	ADJ	_	_	1	amod	_	Gloss=beautiful, wonderful|LTranslit=ntho¹|SpaceAfter=No
 3	𘌃	𘌃	NOUN	_	_	4	nsubj	_	Gloss=rice, paddy|LTranslit=ri̱r²|SpaceAfter=No
@@ -1836,7 +1733,6 @@
 # text_en = One by one they step out, go round, and pass on.
 # reference_zh = 人人外出周边走，
 # text_ja = 独り独り歩を進め、周行して逝く
-# nishida_page = 60
 1	𘞪	𘞪	ADJ	_	_	2	compound	_	Gloss=only, unique; one|LTranslit=teh¹|SpaceAfter=No
 2	𘞪	𘞪	ADJ	_	_	7	nsubj	_	Gloss=only, unique; one|LTranslit=teh¹|SpaceAfter=No
 3	𗭞	𗭞	NOUN	_	_	4	obj	_	Gloss=step, pace|LTranslit=bi²|SpaceAfter=No
@@ -1852,7 +1748,6 @@
 # text_en = In the land of Pa, the Po and the Han are wings of iron.
 # reference_zh = 番汉部族铁屏障。
 # text_ja = パ領のポーと漢は、鉄製の翼
-# nishida_page = 61
 1	𗹲	𗹲	PROPN	_	_	2	nmod	_	Gloss=surname|LTranslit=ba²|SpaceAfter=No
 2	𗀄	𗀄	NOUN	_	_	3	nmod	_	Gloss=neck; territory; limit|LTranslit=ŋwu̱²|SpaceAfter=No
 3	𘗗	𘗗	PROPN	_	_	7	nsubj	_	Gloss=surname|LTranslit=po̱¹|SpaceAfter=No
@@ -1868,7 +1763,6 @@
 # text_en = They offer black and white rice by turns with their fingers and catch birds.
 # reference_zh = 杂用黑稻白稻来捕鸟，
 # text_ja = 黒稲と白稲を指で交互に与え、鳥を捕う
-# nishida_page = 61
 1	𘌃	𘌃	NOUN	_	_	7	obj	_	Gloss=rice, paddy|LTranslit=ri̱r²|SpaceAfter=No
 2	𘀎	𘀎	ADJ	_	_	1	amod	_	Gloss=dark, dim|LTranslit=rmu̱r¹|SpaceAfter=No
 3	𘌃	𘌃	NOUN	_	_	1	conj	_	Gloss=rice, paddy|LTranslit=ri̱r²|SpaceAfter=No
@@ -1886,7 +1780,6 @@
 # text_en = They pursue deer and reap rice; even after taking three paths, they do not fall.
 # reference_zh = 逐鹿割稻三番忙不休。
 # text_ja = 鹿を追い、稲を刈り、三途を得ても落ちず
-# nishida_page = 62
 1	𗈃	𗈃	NOUN	_	_	2	obj	_	Gloss=deer|LTranslit=nsu¹|SpaceAfter=No
 2	𗆭	𗆭	VERB	_	_	9	advcl	_	Gloss=pursue|LTranslit=dźiw¹|SpaceAfter=No
 3	𘌃	𘌃	NOUN	_	_	4	obj	_	Gloss=rice, paddy|LTranslit=ri̱r²|SpaceAfter=No
@@ -1904,7 +1797,6 @@
 # text_en = In the eighth month, the sun shines gold on the broad slope, and the grain ripens.
 # reference_zh = 八月里山坡日暖稻谷熟，
 # text_ja = 八月中、寛い坡に、太陽は金色で、穀物は熟す
-# nishida_page = 60
 1	𘉋	𘉋	NUM	_	_	2	nummod	_	Gloss=eight|LTranslit=ryar¹|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	10	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗅁	𗅁	ADP	_	_	2	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
@@ -1923,7 +1815,6 @@
 # text_en = The grain takes root in the good earth and sleeps behind the field.
 # reference_zh = 良田稻谷卧畦边。
 # text_ja = 美しい地に穀物は根をおろし、田のうしろに眠る
-# nishida_page = 60
 1	𗼻	𗼻	NOUN	_	_	4	obl	_	Gloss=land, soil|LTranslit=lləh²|SpaceAfter=No
 2	𗡮	𗡮	ADJ	_	_	1	amod	_	Gloss=dignify|LTranslit=śwo²|SpaceAfter=No
 3	𘌎	𘌎	NOUN	_	_	4	nsubj	_	Gloss=cereal, grain|LTranslit=śi²|SpaceAfter=No
@@ -1940,7 +1831,6 @@
 # text_en = Each in turn goes out, makes a circuit, and moves on.
 # reference_zh = 人人外出周边走，
 # text_ja = 各々或は出て、繞って行く
-# nishida_page = 61
 1	𘍾	𘍾	ADP	_	_	7	nsubj	_	Gloss=conjunction; one; by (one, two, mouthfuls, etc.); postposition - through; LFW shows xaxa on RHS|LTranslit=gi²|SpaceAfter=No
 2	𗥄	𗥄	ADV	_	_	4	advmod	_	Gloss=if, in case|LTranslit=təh¹|SpaceAfter=No
 3	𘙌	𘙌	AUX	_	_	4	aux	_	Gloss=verb prefix directional marker - here, inside, closer|LTranslit=kə¹|SpaceAfter=No
@@ -1956,7 +1846,6 @@
 # text_en = The Tangut and the Han of Che-Hon are pincers that hold things back.
 # reference_zh = 番汉部族铁屏障。
 # text_ja = チェ・ホンの西夏と漢は、妨げる鉗
-# nishida_page = 61
 1	𗱗	𗱗	PROPN	_	_	2	compound	_	Gloss=surname|LTranslit=tśeh¹|SpaceAfter=No
 2	𗼚	𗼚	PROPN	_	_	3	nmod	_	Gloss=surname ao, wo|LTranslit=wo̱ṃ²|SpaceAfter=No
 3	𗼇	𗼇	NOUN	_	_	8	nsubj	_	Gloss=The name Tangut people call themselves|LTranslit=mi²|SpaceAfter=No
@@ -1973,7 +1862,6 @@
 # text_en = They spread black and white rice by turns and catch the birds.
 # reference_zh = 杂用黑稻白稻来捕鸟，
 # text_ja = 黒稲と白稲を交互に延ばし、而して鳥を捕う
-# nishida_page = 61
 1	𗰞	𗰞	ADJ	_	_	2	amod	_	Gloss=dark; black|LTranslit=naw¹|SpaceAfter=No
 2	𘜝	𘜝	NOUN	_	_	5	obj	_	Gloss=thorm?, rice|LTranslit=rtser²|SpaceAfter=No
 3	𗴂	𗴂	ADJ	_	_	2	amod	_	Gloss=white|LTranslit=phao̱ṃ¹|SpaceAfter=No
@@ -1990,7 +1878,6 @@
 # text_en = They drive the deer on and harvest the millet; though they stop three times, they do not linger.
 # reference_zh = 逐鹿割稻三番忙不休。
 # text_ja = 鹿を馳らせ、高梁を刈り取り、三停しても滞らず
-# nishida_page = 62
 1	𗰆	𗰆	NOUN	_	_	2	obj	_	Gloss=deer|LTranslit=lha¹|SpaceAfter=No
 2	𘉝	𘉝	VERB	_	_	8	advcl	_	Gloss=drive out, expel|LTranslit=na²|SpaceAfter=No
 3	𘌉	𘌉	NOUN	_	_	4	obj	_	Gloss=broomcorn millet|LTranslit=qwo̱¹|SpaceAfter=No
@@ -2007,7 +1894,6 @@
 # text_en = In the month of four and five, they are about to cut the heads of rice.
 # reference_zh = 九月里田头割稻穗，
 # text_ja = 四五の月は、稲の頭を刈らんとする
-# nishida_page = 63
 1	𗥃	𗥃	NUM	_	_	2	compound	_	Gloss=four|LTranslit=rllər¹|SpaceAfter=No
 2	𗏁	𗏁	NUM	_	_	4	nummod	_	Gloss=five|LTranslit=ŋwə̱¹|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -2024,7 +1910,6 @@
 # text_en = The grasses on the hilltop are like craftspeople on the move.
 # reference_zh = 山丘草场依法行。
 # text_ja = 丘の頭の草々は、歩行する匠人（のごとし）
-# nishida_page = 63
 1	𗳇	𗳇	NOUN	_	_	2	nmod	_	Gloss=mound, mausoleum|LTranslit=dzuh²|SpaceAfter=No
 2	𗥦	𗥦	NOUN	_	_	4	nmod	_	Gloss=head|LTranslit=ġhu̱¹|SpaceAfter=No
 3	𗺕	𗺕	NOUN	_	_	4	compound	_	Gloss=grass|LTranslit=ŋki¹|SpaceAfter=No
@@ -2040,7 +1925,6 @@
 # text_en = The grasses of every kind bear no fruit.
 # reference_zh = 百草菜蔬果实采，
 # text_ja = 諸種の草々は、実をもたず
-# nishida_page = 63
 1	𗵍	𗵍	ADJ	_	_	2	compound	_	Gloss=mix|LTranslit=lluh²|SpaceAfter=No
 2	𗘥	𗘥	ADJ	_	_	4	amod	_	Gloss=miscellaneous, mixed|LTranslit=lhi̱w¹|SpaceAfter=No
 3	𗺕	𗺕	NOUN	_	_	4	compound	_	Gloss=grass|LTranslit=ŋki¹|SpaceAfter=No
@@ -2056,7 +1940,6 @@
 # text_en = The dishes eaten and drunk in the month of four and five are not all alike.
 # reference_zh = 形形色色九月食。
 # text_ja = 四五を飲食する食膳は、同じからず
-# nishida_page = 64
 1	𗥃	𗥃	NUM	_	_	2	compound	_	Gloss=four|LTranslit=rllər¹|SpaceAfter=No
 2	𗏁	𗏁	NUM	_	_	4	obj	_	Gloss=five|LTranslit=ŋwə̱¹|SpaceAfter=No
 3	𗆑	𗆑	VERB	_	_	4	compound	_	Gloss=swallow|LTranslit=ŋga²|SpaceAfter=No
@@ -2072,7 +1955,6 @@
 # text_en = The realm rejoices at the heavy, drooping heads of rice.
 # reference_zh = 五谷丰盈国安乐，
 # text_ja = 稲の垂れ下る敦い頭に、国は歓楽する
-# nishida_page = 64
 1	𘌃	𘌃	NOUN	_	_	4	nmod	_	Gloss=rice, paddy|LTranslit=ri̱r²|SpaceAfter=No
 2	𗿯	𗿯	VERB	_	_	4	acl	_	Gloss=trample, tread|LTranslit=dih¹|SpaceAfter=No
 3	𗨄	𗨄	ADJ	_	_	4	amod	_	Gloss=achievement|LTranslit=yiw²|SpaceAfter=No
@@ -2088,7 +1970,6 @@
 # text_en = No frost or dew has yet fallen on the white rice or the yellow rice.
 # reference_zh = 黄白稻麦霜未结，
 # text_ja = 白稲、黄稲に、未だ霜露は降らず
-# nishida_page = 65
 # analysis_note = 两译均有霜露未降或未结之意，字面末二项为霜、露。按省略动词的名词性述谓分析。
 1	𘌃	𘌃	NOUN	_	_	7	obl	_	Gloss=rice, paddy|LTranslit=ri̱r²|SpaceAfter=No
 2	𘙮	𘙮	ADJ	_	_	1	amod	_	Gloss=white|LTranslit=li̱w²|SpaceAfter=No
@@ -2105,7 +1986,6 @@
 # text_en = It is a wise elder who threads the strings of coins.
 # reference_zh = 慧人有意积钱财。
 # text_ja = 銭貫を串くは、慧い長者
-# nishida_page = 65
 1	𘘘	𘘘	NOUN	_	_	4	obj	_	Gloss=a currency unit|LTranslit=sa̱¹|SpaceAfter=No
 2	𘂬	𘂬	VERB	_	_	4	advcl	_	Gloss=hang, join; to be|LTranslit=wo̱¹|SpaceAfter=No
 3	𗱢	𗱢	AUX	_	_	4	aux	_	Gloss=verb prefix directional marker - downwards|LTranslit=na¹|SpaceAfter=No
@@ -2121,7 +2001,6 @@
 # text_en = In the ninth month they cut the heads of grain in the fields.
 # reference_zh = 九月里田头割稻穗，
 # text_ja = 九月中は、田の頭を切りとる
-# nishida_page = 63
 1	𗢭	𗢭	NUM	_	_	2	nummod	_	Gloss=nine|LTranslit=ŋgə¹|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	7	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗅁	𗅁	ADP	_	_	2	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
@@ -2137,7 +2016,6 @@
 # text_en = The frost on the high ground is like a rite of welcome and farewell.
 # reference_zh = 山丘草场依法行。
 # text_ja = 高い地の霜は、送迎する儀式のごとし
-# nishida_page = 63
 1	𗼻	𗼻	NOUN	_	_	3	nmod	_	Gloss=land, soil|LTranslit=lləh²|SpaceAfter=No
 2	𗹭	𗹭	ADJ	_	_	1	amod	_	Gloss=tall|LTranslit=be²|SpaceAfter=No
 3	𗮈	𗮈	NOUN	_	_	6	nsubj	_	Gloss=frost|LTranslit=ṇa?|SpaceAfter=No
@@ -2153,7 +2031,6 @@
 # text_en = Herbs and grasses of every kind bear fruit.
 # reference_zh = 百草菜蔬果实采，
 # text_ja = 種々の草蔬は、果を結ぶ
-# nishida_page = 63
 1	𗝚	𗝚	NOUN	_	_	7	nsubj	_	Gloss=firewood, faggot|LTranslit=sə¹|SpaceAfter=No
 2	𗉝	𗉝	NOUN	_	_	1	conj	_	Gloss=straw, grass|LTranslit=śih²|SpaceAfter=No
 3	𘋠	𘋠	NOUN	_	_	2	nmod	_	Gloss=kind, sort, type|LTranslit=mə̱²|SpaceAfter=No
@@ -2169,7 +2046,6 @@
 # text_en = Eating the nine depends on the throat; the things stored away are varied.
 # reference_zh = 形形色色九月食。
 # text_ja = 九を食するは、喉に依り、貯えはさまざま
-# nishida_page = 64
 1	𗢭	𗢭	NUM	_	_	2	obj	_	Gloss=nine|LTranslit=ŋgə¹|SpaceAfter=No
 2	𗻑	𗻑	VERB	_	_	4	advcl	_	Gloss=to herd, herbage|LTranslit=ru̱r¹|SpaceAfter=No
 3	𗍂	𗍂	NOUN	_	_	4	obl	_	Gloss=larynx, throat|LTranslit=nwe¹|SpaceAfter=No
@@ -2185,7 +2061,6 @@
 # text_en = There is joy in the bowed heads, and the realm rejoices.
 # reference_zh = 五谷丰盈国安乐，
 # text_ja = 圧えられた頭に娯み、国は楽し
-# nishida_page = 64
 1	𘒵	𘒵	VERB	_	_	2	acl	_	Gloss=press, opress|LTranslit=to̱h²|SpaceAfter=No
 2	𗥦	𗥦	NOUN	_	_	4	obl	_	Gloss=head|LTranslit=ġhu̱¹|SpaceAfter=No
 3	𘗹	𘗹	VERB	_	_	4	compound	_	Gloss=sing loudly|LTranslit=vwi̱²|SpaceAfter=No
@@ -2201,7 +2076,6 @@
 # text_en = The white barley and the yellow wheat set grain.
 # reference_zh = 黄白稻麦霜未结，
 # text_ja = 白麦、黄麦に、果実は結ぶ
-# nishida_page = 65
 1	𗻧	𗻧	NOUN	_	_	7	obl	_	Gloss=barley|LTranslit=śe¹|SpaceAfter=No
 2	𗴂	𗴂	ADJ	_	_	1	amod	_	Gloss=white|LTranslit=phao̱ṃ¹|SpaceAfter=No
 3	𘌋	𘌋	NOUN	_	_	1	conj	_	Gloss=wheat|LTranslit=lhih¹|SpaceAfter=No
@@ -2217,7 +2091,6 @@
 # text_en = The one who fills the sacks has a belly and a heart.
 # reference_zh = 慧人有意积钱财。
 # text_ja = 諸の袋に盛るは、腹心有り
-# nishida_page = 65
 1	𘀿	𘀿	NOUN	_	_	2	compound	_	Gloss=bag, sack|LTranslit=nno̱²|SpaceAfter=No
 2	𘀿	𘀿	NOUN	_	_	4	obl	_	Gloss=bag, sack|LTranslit=nno̱²|SpaceAfter=No
 3	𗋚	𗋚	AUX	_	_	4	aux	_	Gloss=pass; verb prefix directional marker - there, outside, further|LTranslit=və²|SpaceAfter=No
@@ -2233,7 +2106,6 @@
 # text_en = In the month of twice five, wisdom rests among stores of every kind, and the realm holds a feast.
 # reference_zh = 十月里诸物入库休闲国开宴，
 # text_ja = 二五の月は、種々の貯蔵に慧は息み、国は宴を開く
-# nishida_page = 66
 1	𗍫	𗍫	NUM	_	_	2	compound	_	Gloss=two|LTranslit=nnə¹|SpaceAfter=No
 2	𗏁	𗏁	NUM	_	_	4	nummod	_	Gloss=five|LTranslit=ŋwə̱¹|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -2256,7 +2128,6 @@
 # text_en = Amid the joy and peace of thousands upon thousands, arrows fly across the realm.
 # reference_zh = 百姓娱乐国弋射。
 # text_ja = 千万の楽安は、国に矢が飛ぶ
-# nishida_page = 66
 1	𗡞	𗡞	NUM	_	_	2	compound	_	Gloss=thousand|LTranslit=tu̱h¹|SpaceAfter=No
 2	𗩩	𗩩	PROPN	_	_	4	nmod	_	Gloss=transliteration|LTranslit=vaṃ²|SpaceAfter=No
 3	𘛮	𘛮	ADJ	_	_	4	compound	_	Gloss=happy, cheerful|LTranslit=khe²|SpaceAfter=No
@@ -2272,7 +2143,6 @@
 # text_en = A dark wind rises, and the deer speak.
 # reference_zh = 黑风乍起鹿又鸣，
 # text_ja = 黔異が涌き起り、鹿が語る
-# nishida_page = 67
 1	𗏂	𗏂	NOUN	_	_	4	nsubj	_	Gloss=one of the Eight Diagrams|LTranslit=mi̱²|SpaceAfter=No
 2	𘀎	𘀎	ADJ	_	_	1	amod	_	Gloss=dark, dim|LTranslit=rmu̱r¹|SpaceAfter=No
 3	𗥣	𗥣	VERB	_	_	4	compound	_	Gloss=stand up, rise, jump|LTranslit=tsu̱²|SpaceAfter=No
@@ -2288,7 +2158,6 @@
 # text_en = The wind presses down the grass; behind it the horses start in fright.
 # reference_zh = 风吹草低羊马惊。
 # text_ja = 草むらを異が圧え、うしろで馬は驚く
-# nishida_page = 67
 1	𗺕	𗺕	NOUN	_	_	2	compound	_	Gloss=grass|LTranslit=ŋki¹|SpaceAfter=No
 2	𗻖	𗻖	NOUN	_	_	4	obj	_	Gloss=grass, straw|LTranslit=rir²|SpaceAfter=No
 3	𗏂	𗏂	NOUN	_	_	4	nsubj	_	Gloss=one of the Eight Diagrams|LTranslit=mi̱²|SpaceAfter=No
@@ -2304,7 +2173,6 @@
 # text_en = The black birds call as they fly over the tops of the dense thickets.
 # reference_zh = 乌鹊交鸣绕树丛，
 # text_ja = 黒鳥は語りながら、敦い叢の頭（を飛ぶ）
-# nishida_page = 67
 1	𗿼	𗿼	NOUN	_	_	3	nsubj	_	Gloss=bird|LTranslit=dźwoṃ¹|SpaceAfter=No
 2	𘀎	𘀎	ADJ	_	_	1	amod	_	Gloss=dark, dim|LTranslit=rmu̱r¹|SpaceAfter=No
 3	𗑲	𗑲	VERB	_	_	7	advcl	_	Gloss=speak, say|LTranslit=ntśhiw¹|SpaceAfter=No
@@ -2320,7 +2188,6 @@
 # text_en = They rise out of the west and go east.
 # reference_zh = 西方自出东方去。
 # text_ja = 西方より涌き出て、東方に逝く
-# nishida_page = 68
 1	𗛊	𗛊	NOUN	_	_	2	compound	_	Gloss=west|LTranslit=śah¹|SpaceAfter=No
 2	𘅹	𘅹	NOUN	_	_	4	obl	_	Gloss=west|LTranslit=rner²|SpaceAfter=No
 3	𗤥	𗤥	ADJ	_	_	4	advmod	_	Gloss=vast, broad|LTranslit=gah¹|SpaceAfter=No
@@ -2336,7 +2203,6 @@
 # text_en = The palace with its dark thickets and white walls is not new.
 # reference_zh = 黑白城堡均安定，
 # text_ja = 黔叢と皓壁の宮（殿）は、新らしからず
-# nishida_page = 68
 1	𗛝	𗛝	NOUN	_	_	5	nmod	_	Gloss=plum, woods|LTranslit=re̱r²|SpaceAfter=No
 2	𘀎	𘀎	ADJ	_	_	1	amod	_	Gloss=dark, dim|LTranslit=rmu̱r¹|SpaceAfter=No
 3	𗰽	𗰽	NOUN	_	_	1	conj	_	Gloss=wall|LTranslit=dzwəh¹|SpaceAfter=No
@@ -2352,7 +2218,6 @@
 # text_en = In the mighty realm a sign of joy appears.
 # reference_zh = 国势强盛见其乐。
 # text_ja = 強勢の国土に、楽しみの記しが現われ
-# nishida_page = 68
 1	𘁕	𘁕	ADJ	_	_	2	amod	_	Gloss=powerful and prosperous|LTranslit=bu²|SpaceAfter=No
 2	𘟝	𘟝	NOUN	_	_	4	nmod	_	Gloss=force, power|LTranslit=wo̱¹|SpaceAfter=No
 3	𗊪	𗊪	NOUN	_	_	4	compound	_	Gloss=country, territory|LTranslit=llo̱ṃ²|SpaceAfter=No
@@ -2368,7 +2233,6 @@
 # text_en = In the tenth month the heart rests amid stores of every kind, and the realm lays out a feast.
 # reference_zh = 十月里诸物入库休闲国开宴，
 # text_ja = 十月の中は、種々の貯置に心は休み、国は宴をなす
-# nishida_page = 66
 1	𗰗	𗰗	NUM	_	_	2	nummod	_	Gloss=ten|LTranslit=ġha̱h²|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	13	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗅁	𗅁	ADP	_	_	2	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
@@ -2390,7 +2254,6 @@
 # text_en = The people's delight is the bird they shoot at in the realm.
 # reference_zh = 百姓娱乐国弋射。
 # text_ja = 庶民の快楽は、邦に射る鳥
-# nishida_page = 66
 1	𘂀	𘂀	NOUN	_	_	2	compound	_	Gloss=man, person, people|LTranslit=se²|SpaceAfter=No
 2	𗚉	𗚉	NOUN	_	_	4	nmod	_	Gloss=people, person, man|LTranslit=yu²|SpaceAfter=No
 3	𗫉	𗫉	NOUN	_	_	4	compound	_	Gloss=amusement, happy|LTranslit=mbae̱¹|SpaceAfter=No
@@ -2406,7 +2269,6 @@
 # text_en = A black wind springs up like the sound of a deer roaring.
 # reference_zh = 黑风乍起鹿又鸣，
 # text_ja = 黒風が立ち興り、鹿の吼声（のごとし）
-# nishida_page = 67
 1	𘚶	𘚶	NOUN	_	_	4	nsubj	_	Gloss=wind|LTranslit=lə¹|SpaceAfter=No
 2	𗰞	𗰞	ADJ	_	_	1	amod	_	Gloss=dark; black|LTranslit=naw¹|SpaceAfter=No
 3	𗰱	𗰱	VERB	_	_	4	compound	_	Gloss=happen|LTranslit=ġu̱¹|SpaceAfter=No
@@ -2422,7 +2284,6 @@
 # text_en = The wind lashes the grasses, and the gazelles start in fright in the woods.
 # reference_zh = 风吹草低羊马惊。
 # text_ja = 草むらを風が打ち、黄羊は林で駭く
-# nishida_page = 67
 1	𗺖	𗺖	NOUN	_	_	2	compound	_	Gloss=grass|LTranslit=tsa̱¹|SpaceAfter=No
 2	𗺯	𗺯	NOUN	_	_	4	obj	_	Gloss=grass name|LTranslit=ġhu̱²|SpaceAfter=No
 3	𘚶	𘚶	NOUN	_	_	4	nsubj	_	Gloss=wind|LTranslit=lə¹|SpaceAfter=No
@@ -2439,7 +2300,6 @@
 # text_en = Black geese call to one another and perhaps fly like the head of [something unidentified].
 # reference_zh = 乌鹊交鸣绕树丛，
 # text_ja = 黒い雁は鳴き合い、□□の頭のごとく（飛ぶ？）
-# nishida_page = 67
 1	𗿝	𗿝	NOUN	_	_	4	nsubj	_	Gloss=wild goose|LTranslit=dzi̱¹|SpaceAfter=No
 2	𗰞	𗰞	ADJ	_	_	1	amod	_	Gloss=dark; black|LTranslit=naw¹|SpaceAfter=No
 3	𗡈	𗡈	VERB	_	_	4	compound	_	Gloss=cry, shout|LTranslit=ryawr²|SpaceAfter=No
@@ -2456,7 +2316,6 @@
 # text_en = They come out of the west and go away to the east.
 # reference_zh = 西方自出东方去。
 # text_ja = 西方より出て、東に往き去る
-# nishida_page = 68
 1	𗂰	𗂰	NOUN	_	_	4	obl	_	Gloss=west|LTranslit=li²|SpaceAfter=No
 2	𗏣	𗏣	ADP	_	_	1	case	_	Gloss=in the direction of, towards; side|LTranslit=rer²|SpaceAfter=No
 3	𗈪	𗈪	AUX	_	_	4	aux	_	Gloss=a, one, big; verb prefix directional marker - upwards|LTranslit=a¹|SpaceAfter=No
@@ -2472,7 +2331,6 @@
 # text_en = The white city and the black fort are secure.
 # reference_zh = 黑白城堡均安定，
 # text_ja = 白い城（と）黒い堡は、安定したり
-# nishida_page = 68
 1	𗍁	𗍁	NOUN	_	_	7	nsubj	_	Gloss=wall, city, castle|LTranslit=vwi̱²|SpaceAfter=No
 2	𗴂	𗴂	ADJ	_	_	1	amod	_	Gloss=white|LTranslit=phao̱ṃ¹|SpaceAfter=No
 3	𗽤	𗽤	NOUN	_	_	1	conj	_	Gloss=camp|LTranslit=tṣhae̱²|SpaceAfter=No
@@ -2488,7 +2346,6 @@
 # text_en = The mighty realm, in its heat, shows its joy.
 # reference_zh = 国势强盛见其乐。
 # text_ja = 優勢の熱い国は、楽しみを見せる
-# nishida_page = 69
 1	𘏐	𘏐	NOUN	_	_	2	nmod	_	Gloss=power, force, influence|LTranslit=ġhwai̱¹|SpaceAfter=No
 2	𗹠	𗹠	ADJ	_	_	3	amod	_	Gloss=skillful, ingenious|LTranslit=rer¹|SpaceAfter=No
 3	𗂧	𗂧	NOUN	_	_	7	nsubj	_	Gloss=country, national|LTranslit=lheh²|SpaceAfter=No
@@ -2504,7 +2361,6 @@
 # text_en = In the month of five and six, west of the White Heights, the sheep gatherer walks on, wishing to gather water.
 # reference_zh = 十一月里白高步入西方丛林冰始凝，
 # text_ja = 五六の月、皓上の西方に、羊集めが歩き、坎を集めんと欲する
-# nishida_page = 69
 1	𗏁	𗏁	NUM	_	_	2	compound	_	Gloss=five|LTranslit=ŋwə̱¹|SpaceAfter=No
 2	𗤁	𗤁	NUM	_	_	4	nummod	_	Gloss=six|LTranslit=tśhiw¹|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -2528,7 +2384,6 @@
 # text_en = Even in the white cold, the road of the diviner's head does not bend.
 # reference_zh = 寒冰难断路曲直。
 # text_ja = 皓い寒さに（も）、占頭の道は曲らず
-# nishida_page = 70
 1	𗎓	𗎓	ADJ	_	_	7	obl	_	Gloss=cold, frigid|LTranslit=rkiwr¹|SpaceAfter=No
 2	𘙮	𘙮	ADJ	_	_	1	amod	_	Gloss=white|LTranslit=li̱w²|SpaceAfter=No
 3	𗏶	𗏶	NOUN	_	_	4	nmod	_	Gloss=divination scapula|LTranslit=pho¹|SpaceAfter=No
@@ -2544,7 +2399,6 @@
 # text_en = Though the Tangut son's eyes look askance, he goes back and forth without forming a bond of love.
 # reference_zh = 番儿侧目送往迎来同修好，
 # text_ja = 西夏の子は眼が歪むとも、歩行往還に、愛を結ばず
-# nishida_page = 70
 1	𘚜	𘚜	NOUN	_	_	2	nmod	_	Gloss=Tangut|LTranslit=lhweh¹|SpaceAfter=No
 2	𗸱	𗸱	NOUN	_	_	11	dislocated	_	Gloss=son|LTranslit=no̱²|SpaceAfter=No
 3	𗨚	𗨚	NOUN	_	_	4	nsubj	_	Gloss=eye|LTranslit=ŋqa̱r¹|SpaceAfter=No
@@ -2564,7 +2418,6 @@
 # text_en = At the cold horse's tongue, the black deer fills to overflowing.
 # reference_zh = 马齿经寒黑鹿肥。
 # text_ja = 寒い馬の舌に、黒鹿は満ちる
-# nishida_page = 70
 1	𗎓	𗎓	ADJ	_	_	2	amod	_	Gloss=cold, frigid|LTranslit=rkiwr¹|SpaceAfter=No
 2	𗱺	𗱺	NOUN	_	_	3	nmod	_	Gloss=steed, fine horse|LTranslit=mme̱²|SpaceAfter=No
 3	𗟴	𗟴	NOUN	_	_	7	obl	_	Gloss=oral cavity|LTranslit=ŋkhə²|SpaceAfter=No
@@ -2580,7 +2433,6 @@
 # text_en = In the eleventh month, below the White Heights, a star group [name uncertain] sinks in the west and ice covers the river.
 # reference_zh = 十一月里白高步入西方丛林冰始凝，
 # text_ja = 十一月中、白上の下、西に攅昴は没し、河を氷が蔽う
-# nishida_page = 69
 # analysis_note = 日译星名的用字存疑。
 1	𗰗	𗰗	NUM	_	_	2	compound	_	Gloss=ten|LTranslit=ġha̱h²|SpaceAfter=No
 2	𘈩	𘈩	NUM	_	_	3	nummod	_	Gloss=one|LTranslit=li̱w¹|SpaceAfter=No
@@ -2605,7 +2457,6 @@
 # text_en = Even on the white ice, the course of the road is to be judged straight.
 # reference_zh = 寒冰难断路曲直。
 # text_ja = 白い氷に（も）、道途を真直に判断させる
-# nishida_page = 70
 1	𗎈	𗎈	NOUN	_	_	7	obl	_	Gloss=ice|LTranslit=ġhwo̱ṃh¹|SpaceAfter=No
 2	𗴂	𗴂	ADJ	_	_	1	amod	_	Gloss=white|LTranslit=phao̱ṃ¹|SpaceAfter=No
 3	𗵘	𗵘	NOUN	_	_	4	compound	_	Gloss=road; way|LTranslit=tśa¹|SpaceAfter=No
@@ -2621,7 +2472,6 @@
 # text_en = Though the Tangut son's eyes look askance, coming and going does not stand in the way of love.
 # reference_zh = 番儿侧目送往迎来同修好，
 # text_ja = 西夏の子は目が斜けども、来り往くに、愛を碍げず
-# nishida_page = 70
 1	𗼇	𗼇	NOUN	_	_	2	nmod	_	Gloss=The name Tangut people call themselves|LTranslit=mi²|SpaceAfter=No
 2	𘄄	𘄄	NOUN	_	_	11	dislocated	_	Gloss=man, male|LTranslit=zi¹|SpaceAfter=No
 3	𗑉	𗑉	NOUN	_	_	4	nsubj	_	Gloss=eye|LTranslit=me̱¹|SpaceAfter=No
@@ -2641,7 +2491,6 @@
 # text_en = At the teeth of the freezing horse, the night deer is received.
 # reference_zh = 马齿经寒黑鹿肥。
 # text_ja = 凍る馬の歯に、夜鹿を受ける
-# nishida_page = 70
 1	𗽺	𗽺	VERB	_	_	2	acl	_	Gloss=ice|LTranslit=rqu̱r²|SpaceAfter=No
 2	𘆝	𘆝	NOUN	_	_	3	nmod	_	Gloss=horse|LTranslit=rer¹|SpaceAfter=No
 3	𘘄	𘘄	NOUN	_	_	6	obl	_	Gloss=tooth|LTranslit=świ¹|SpaceAfter=No
@@ -2656,7 +2505,6 @@
 # text_en = On the fifth [day?] of the cold month, footsteps congeal but do not come together.
 # reference_zh = 腊月里五九已过鱼初动，
 # text_ja = 寒き月の第五（日？）は、歩みが凝り集らず
-# nishida_page = 71
 1	𗌽	𗌽	AUX	_	_	2	aux	_	Gloss=verb prefix directional marker - toward the speaker|LTranslit=də²|SpaceAfter=No
 2	𗎓	𗎓	ADJ	_	_	4	amod	_	Gloss=cold, frigid|LTranslit=rkiwr¹|SpaceAfter=No
 3	𘘞	𘘞	NOUN	_	_	4	compound	_	Gloss=month|LTranslit=qa̱¹|SpaceAfter=No
@@ -2676,7 +2524,6 @@
 # text_en = They strike the earthen ox, and the vital spirit changes and departs.
 # reference_zh = 击打春牛孤鬼惊。
 # text_ja = 地の牛を撃ち、精気は変り逝く
-# nishida_page = 72
 1	𗽬	𗽬	NOUN	_	_	2	nmod	_	Gloss=soil, land|LTranslit=tshih¹|SpaceAfter=No
 2	𗵊	𗵊	NOUN	_	_	4	obj	_	Gloss=ox|LTranslit=mmu²|SpaceAfter=No
 3	𗜽	𗜽	VERB	_	_	4	compound	_	Gloss=flog, torture|LTranslit=rər¹|SpaceAfter=No
@@ -2692,7 +2539,6 @@
 # text_en = The new year arrives, and the Black Heads and the Red Faces hold a feast for the realm.
 # reference_zh = 新年将至黑头赤面国开宴。
 # text_ja = 新年が至り、黒頭・赤面は、国宴を開く
-# nishida_page = 72
 1	𗤒	𗤒	NOUN	_	_	4	nsubj	_	Gloss=year|LTranslit=kiw¹|SpaceAfter=No
 2	𗆧	𗆧	ADJ	_	_	1	amod	_	Gloss=new, fresh|LTranslit=siw¹|SpaceAfter=No
 3	𘙌	𘙌	AUX	_	_	4	aux	_	Gloss=verb prefix directional marker - here, inside, closer|LTranslit=kə¹|SpaceAfter=No
@@ -2712,7 +2558,6 @@
 # text_en = The young and the elders are the joints of three bamboos.
 # reference_zh = 老少好似三节竹，
 # text_ja = 若輩長老は、三竹の骨
-# nishida_page = 72
 1	𗩟	𗩟	NOUN	_	_	2	nmod	_	Gloss=year|LTranslit=tśeh¹|SpaceAfter=No
 2	𗯳	𗯳	ADJ	_	_	7	nsubj	_	Gloss=luxuriant, majestic; young|LTranslit=nwə¹|SpaceAfter=No
 3	𘈇	𘈇	ADJ	_	_	4	compound	_	Gloss=old|LTranslit=ra̱r¹|SpaceAfter=No
@@ -2728,7 +2573,6 @@
 # text_en = At the head of the year [reading uncertain] all is mild, and the months follow one upon another.
 # reference_zh = 岁首月末再相交，
 # text_ja = 歳？　頭は和かで、月を重ねる
-# nishida_page = 73
 1	𗩟	𗩟	NOUN	_	_	2	compound	_	Gloss=year|LTranslit=tśeh¹|SpaceAfter=No
 2	𘖀	𘖀	NOUN	_	_	3	nmod	_	Gloss=year|LTranslit=si²|SpaceAfter=No
 3	𗴵	𗴵	NOUN	_	_	4	nsubj	_	Gloss=brain|LTranslit=lluh²|SpaceAfter=No
@@ -2744,7 +2588,6 @@
 # text_en = In homes and open fields alike, one joy follows another, and the head of the village is at peace.
 # reference_zh = 宅舍地头皆来同庆聚首乐悠悠。
 # text_ja = 屋舎、曠野ことごとく楽しみを連ね、村の頭は和か
-# nishida_page = 73
 1	𗤫	𗤫	NOUN	_	_	2	compound	_	Gloss=house|LTranslit=rkər²|SpaceAfter=No
 2	𗥂	𗥂	NOUN	_	_	7	nsubj	_	Gloss=house, room|LTranslit=ŋqhe̱¹|SpaceAfter=No
 3	𗚽	𗚽	NOUN	_	_	2	conj	_	Gloss=field, vast|LTranslit=du̱h¹|SpaceAfter=No
@@ -2763,7 +2606,6 @@
 # text_en = In the last month, on the five-nine [day?], fish scatter in the cold current.
 # reference_zh = 腊月里五九已过鱼初动，
 # text_ja = 臘月中の五九（日？）は、寒流に魚が散る
-# nishida_page = 71
 1	𗎊	𗎊	NOUN	_	_	2	nmod	_	Gloss=the twelfth moon|LTranslit=re̱r¹|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	10	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗅁	𗅁	ADP	_	_	2	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
@@ -2782,7 +2624,6 @@
 # text_en = They strike the spring ox, and the spirit that drives out ghosts frightens the fox.
 # reference_zh = 击打春牛孤鬼惊。
 # text_ja = 春牛を打ち、駆鬼は狐を驚かす
-# nishida_page = 72
 1	𗸴	𗸴	NOUN	_	_	2	nmod	_	Gloss=spring|LTranslit=nwə²|SpaceAfter=No
 2	𗜟	𗜟	NOUN	_	_	4	obj	_	Gloss=grass (tree) name|LTranslit=ŋgiw¹|SpaceAfter=No
 3	𘙌	𘙌	AUX	_	_	4	aux	_	Gloss=verb prefix directional marker - here, inside, closer|LTranslit=kə¹|SpaceAfter=No
@@ -2798,7 +2639,6 @@
 # text_en = The earlier divination comes to pass, and the Black Heads and the Red Faces lay out a feast for the realm.
 # reference_zh = 新年将至黑头赤面国开宴。
 # text_ja = 先卜が到来し、黒頭・赤面は、国筵をはる
-# nishida_page = 72
 1	𗪘	𗪘	NOUN	_	_	2	compound	_	Gloss=before, former times|LTranslit=śi¹|SpaceAfter=No
 2	𗣟	𗣟	NOUN	_	_	4	nsubj	_	Gloss=divination|LTranslit=rver¹|SpaceAfter=No
 3	𗫡	𗫡	VERB	_	_	4	compound	_	Gloss=arrive|LTranslit=nə²|SpaceAfter=No
@@ -2818,7 +2658,6 @@
 # text_en = Young and old are like the joints of three-year-old bamboo.
 # reference_zh = 老少好似三节竹，
 # text_ja = 若老は、三才竹の節骨
-# nishida_page = 72
 1	𗫏	𗫏	NOUN	_	_	6	nsubj	_	Gloss=young|LTranslit=thwih¹|SpaceAfter=No
 2	𘒺	𘒺	NOUN	_	_	1	conj	_	Gloss=old, aged|LTranslit=rna̱r²|SpaceAfter=No
 3	𘕕	𘕕	NUM	_	_	4	nummod	_	Gloss=three|LTranslit=so̱ṃh¹|SpaceAfter=No
@@ -2834,7 +2673,6 @@
 # text_en = At the year's beginning they wish for warmth; at the month's end they weave shoes.
 # reference_zh = 岁首月末再相交，
 # text_ja = 年の頭は温さを望み、月の末には履をあむ
-# nishida_page = 73
 # analysis_note = 𗚊 的词典条目互见第 4423 号，日译采用温和义。
 1	𗤒	𗤒	NOUN	_	_	2	nmod	_	Gloss=year|LTranslit=kiw¹|SpaceAfter=No
 2	𗥦	𗥦	NOUN	_	_	4	nsubj	_	Gloss=head|LTranslit=ġhu̱¹|SpaceAfter=No
@@ -2851,7 +2689,6 @@
 # text_en = Below the dwelling, at the head of the village, they gather the gains [word unclear]; the head of the field is warm.
 # reference_zh = 宅舍地头皆来同庆聚首乐悠悠。
 # text_ja = 宅下、村の頭は利を集め□、野の頭は温か
-# nishida_page = 73
 # analysis_note = 末字 𗚊 的述谓分析依日译。
 1	𗹨	𗹨	NOUN	_	_	8	obl	_	Gloss=tent, house|LTranslit=yeṃ²|SpaceAfter=No
 2	𗯴	𗯴	ADP	_	_	1	case	_	Gloss=locative particle under, below, beneath|LTranslit=khu¹|SpaceAfter=No
@@ -2871,7 +2708,6 @@
 # text_en = Ah, what joy!
 # section = 刊记 1 · 小节 1
 # text_ja = 即ち、楽しいかな
-# nishida_page = 73
 1	𘘦	𘘦	SCONJ	_	_	3	advmod	_	Gloss=an auxiliary word that indicates mood|LTranslit=tśhow¹|SpaceAfter=No
 2	𗞞	𗞞	AUX	_	_	3	aux	_	Gloss=as; verb prefix directional marker - away from the speaker|LTranslit=da²|SpaceAfter=No
 3	𗫉	𗫉	ADJ	_	_	0	root	_	Gloss=amusement, happy|LTranslit=mbae̱¹|SpaceAfter=No
@@ -2884,7 +2720,6 @@
 # text_en = End of the Ode on Monthly Pleasures, in one scroll.
 # reference_zh = 月月乐诗一卷终。
 # text_ja = 月々楽詩　一巻　終
-# nishida_page = 73
 1	𗼑	𗼑	NOUN	_	_	2	compound	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 2	𗼑	𗼑	NOUN	_	_	3	obl	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
 3	𗫉	𗫉	NOUN	_	_	4	nmod	_	Gloss=amusement, happy|LTranslit=mbae̱¹|SpaceAfter=No
@@ -2899,7 +2734,6 @@
 # text_zh = 终 · 天 · 助 · 苗 · 蛇 · 十 · 六 · 年 · 四 · 月 · 日 · 字 · 刻 · 管理 · 有
 # text_en = End. On a day in the fourth month of the sixteenth year of Qianyou, the Wood Snake year. Held by the Office of Block Engraving.
 # reference_zh = 终。乾祐乙巳十六年四月日，刻字司有。
-# nishida_page = 18
 # analysis_note = 西田龍雄原書第 18 頁直接釋作「刻字司有」。末字據此取有義（李範文編號 2221），刻字司整體作主語。
 1	𘃪	𘃪	NOUN	_	_	15	parataxis	_	Gloss=end; Sofronov's pluperfect marker|LTranslit=dźwa¹|SpaceAfter=No
 2	𘀗	𘀗	PROPN	_	_	3	compound	_	Gloss=sky, heaven|LTranslit=tshwu¹|SpaceAfter=No
