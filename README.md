@@ -57,7 +57,7 @@ The following projects provide additional resources for Tangut research.
 - **[Tangut Pronunciation Database](https://github.com/semakosa/tangut-pronunciation-db)** — Historical pronunciation and reconstruction data maintained by Xun Gong.
 - **[Tangut Text](https://github.com/tinbreaker/tangut-text)** — Digitized Tangut textual resources.
 - **[Tangut Rhyme Dictionaries Data](https://github.com/nkay0/Tangut-rhyme-dictionaries-data)** — Digital resources for Tangut rhyme dictionaries.
-- **[TangutIDS](https://github.com/JLHwung/TangutIDS)** — Ideographic description sequences for Tangut characters.
+- **[TangutIDS](https://www.babelstone.co.uk/Tangut/TangutIDS.txt) ([see also](https://github.com/JLHwung/TangutIDS))** — Ideographic description sequences for Tangut characters.
 
 Please consult each project's documentation and licensing terms before reusing its data.
 
