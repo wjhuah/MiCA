@@ -53,6 +53,8 @@ The [`corpus/`](corpus/) directory contains 12 open-source digitized Tangut text
 
 The following projects provide additional resources for Tangut research.
 
+- **[Tongyin Lookup](https://www.babelstone.co.uk/Tangut/TongyinLookup.html)**
+- **[Wenhai Lookup](https://www.babelstone.co.uk/Tangut/WenhaiLookup.html)**
 - **[Open Tangut](https://github.com/imlooh/open-tangut)** — Tangut character and multilingual lexical resources.
 - **[Tangut Pronunciation Database](https://github.com/semakosa/tangut-pronunciation-db)** — Historical pronunciation and reconstruction data maintained by Xun Gong.
 - **[Tangut Text](https://github.com/tinbreaker/tangut-text)** — Digitized Tangut textual resources.
