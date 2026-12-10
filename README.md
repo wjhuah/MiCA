@@ -23,6 +23,7 @@ MiCA provides the following resources:
 | `corpus/` | 12 Open-source Tangut texts. |
 | `treebank/` | Universal Dependencies (UD) treebank for Tangut. |
 | `dictionary/` | Dictionary used in UD_Tangut-MiCA. |
+| [`ocr/`](ocr/) | 484 Tangut OCR image–text pairs from the Avataṃsaka Sūtra and the Lotus Sūtra, also contributed to [TangutOCR-Bench](https://huggingface.co/datasets/FlagRain/TangutOCR-Bench). |
 | `MiCA-guideline.md` | Tangut UD annotation guidelines. |
 | `copyright.md` | Source attribution, permissions, and copyright information. |
 
@@ -60,6 +61,7 @@ The following projects provide additional resources for Tangut research.
 - **[Tangut Text](https://github.com/tinbreaker/tangut-text)** — Digitized Tangut textual resources.
 - **[Tangut Rhyme Dictionaries Data](https://github.com/nkay0/Tangut-rhyme-dictionaries-data)** — Digital resources for Tangut rhyme dictionaries.
 - **[TangutIDS](https://www.babelstone.co.uk/Tangut/TangutIDS.txt) ([see also](https://github.com/JLHwung/TangutIDS))** — Ideographic description sequences for Tangut characters.
+- **[Tangut MixOCR](https://github.com/FlagRain/tangut-mixocr)** — OCR tool for Tangut texts.
 
 Please consult each project's documentation and licensing terms before reusing its data.
 
