@@ -40,7 +40,7 @@ If you use the UD v2.19 release of the MiCA treebank, please cite the archived d
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25202557.svg)](https://doi.org/10.5281/zenodo.25202557)
 
 ```bibtex
-@dataset{hua2026mica,
+@dataset{mica,
   author    = {Hua, Wenjie and Lin, Chia-Wei and Zheng, Yuxi
                and Ji, Yue and Zhang, Longyu and Jiang, Zhengshi
                and Zeldes, Amir},
