@@ -33,26 +33,6 @@ Our central component is the development of a UD treebank for Tangut (𗼇𘝞�
 
 Note: The **[official UD treebank repository](https://github.com/UniversalDependencies/UD_Tangut-MiCA)** is the authoritative source for released treebank data.
 
-## Citation
-
-If you use the UD v2.19 release of the MiCA treebank, please cite the archived dataset:
-
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25202557.svg)](https://doi.org/10.5281/zenodo.25202557)
-
-```bibtex
-@dataset{mica,
-  author    = {Hua, Wenjie and Lin, Chia-Wei and Zheng, Yuxi and Ji, Yue and Zhang, Longyu and Jiang, Zhengshi and Zeldes, Amir},
-  title     = {{UD-Tangut-MiCA}},
-  year      = {2026},
-  version   = {2.19},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25202557},
-  url       = {https://doi.org/10.5281/zenodo.25202557}
-}
-```
-
-For bibliography styles that do not support `@dataset`, use `@misc` instead. This DOI covers the released UD treebank, rather than all resources in this repository.
-
 ## Corpus
 
 The [`corpus/`](corpus/) directory contains 12 open-source digitized Tangut texts.
@@ -99,6 +79,24 @@ Please consult each project's documentation and licensing terms before reusing i
 We welcome collaborations! For inquiries or joining us, please contact:
 
 wh583 AT georgetown DOT edu
+
+## Citation
+
+If you find it useful, please feel free to cite ฅ^•ﻌ•^ฅ
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25202557.svg)](https://doi.org/10.5281/zenodo.25202557)
+
+```bibtex
+@dataset{mica,
+  author    = {Hua, Wenjie and Lin, Chia-Wei and Zheng, Yuxi and Ji, Yue and Zhang, Longyu and Jiang, Zhengshi and Zeldes, Amir},
+  title     = {{UD-Tangut-MiCA}},
+  year      = {2026},
+  version   = {2.19},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25202557},
+  url       = {https://doi.org/10.5281/zenodo.25202557}
+}
+```
 
 ## License
 
