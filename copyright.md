@@ -10,7 +10,7 @@ Original dependency annotations © [Mi Corpus Annotation Group (MiCA)], [2026].
 
 - Transcription: We manually transcribed the images of the original manuscripts provided by 陈炳应 (Chen, 1985). (陈炳应. 图解本西夏文〈观音经〉译释[J]. 敦煌研究, 1985(5))
 - Philological references: Chen (1985).
-- Original [Universal Dependency annotations](https://twwspes.github.io/annodoc/saddharmapundarika_sutra/24_tangut): Authorized by the original annotator, Tak Wai Wong (spes@connect.hku.hk). Much appreciation!
+- Original [Universal Dependency annotations](https://twwspes.github.io/annodoc/saddharmapundarika_sutra/24_tangut): Authorized by the original annotator, Tak Wai Wong. Much appreciation!
 - Chinese translation: Publicly circulating edition.
 - English translation: [(Chapter 25) 500 Yojanas](https://www.500yojanas.org/lotus-sutra/chapter25/), licensed under CC BY. 
 
