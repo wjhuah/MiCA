@@ -1,0 +1,1702 @@
+# sent_id = golden_guide_001
+# text_lzh = 天地世界初，日月尔时现。
+# text_en = Heaven [and] earth, [the] world long ago, [The] sun and [the] moon appear [at] that time.
+# text = 𗹦𗼻𗯨𗐯𗂥，𗾔𗼑𗉘𘝨𗜓。
+1	𗹦	𗹦	NOUN	NOUN	_	4	nmod	_	Gloss=sky, heaven|LTranslit=mə̱¹|SpaceAfter=No
+2	𗼻	𗼻	NOUN	NOUN	_	1	conj	_	Gloss=land, soil|LTranslit=lləh²|SpaceAfter=No
+3	𗯨	𗯨	NOUN	NOUN	_	4	compound	_	Gloss=world; the capital of a country|LTranslit=rur¹|SpaceAfter=No
+4	𗐯	𗐯	NOUN	NOUN	_	5	nmod	_	Gloss=boundary|LTranslit=qae̱h²|SpaceAfter=No
+5	𗂥	𗂥	NOUN	NOUN	_	11	obl	_	Gloss=beginning; former time|LTranslit=ne²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗾔	𗾔	NOUN	NOUN	_	11	nsubj	_	Gloss=sun|LTranslit=bi̱²|SpaceAfter=No
+8	𗼑	𗼑	NOUN	NOUN	_	7	conj	_	Gloss=the moon; month|LTranslit=lhih²|SpaceAfter=No
+9	𗉘	𗉘	DET	DET	PronType=Dem	10	det	_	Gloss=pronoun|LTranslit=tśhə¹|SpaceAfter=No
+10	𘝨	𘝨	NOUN	NOUN	_	11	obl	_	Gloss=time|LTranslit=zoh²|SpaceAfter=No
+11	𗜓	𗜓	VERB	VERB	_	0	root	_	Gloss=appear, show|LTranslit=śa²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	11	punct	_	Orig=_
+
+# sent_id = golden_guide_002
+# text_lzh = 明暗左右轉，熱冷上下合。
+# text_en = Light [and] dark, left [and] right turn, Hot [and] cold, up [and] down [in] harmony.
+# text = 𗭼𗤼𗂈𗼛𘚢，𗉅𗎒𗨁𗤢𗖠。
+1	𗭼	𗭼	NOUN	NOUN	_	5	nsubj	_	Gloss=bright, brilliant, light|LTranslit=swi̱w¹|SpaceAfter=No
+2	𗤼	𗤼	NOUN	NOUN	_	1	conj	_	Gloss=darkness|LTranslit=na̱¹|SpaceAfter=No
+3	𗂈	𗂈	NOUN	NOUN	_	5	obl	_	Gloss=the left|LTranslit=ẓaə̱h¹|SpaceAfter=No
+4	𗼛	𗼛	NOUN	NOUN	_	3	conj	_	Gloss=the right|LTranslit=rtṣai̱r¹|SpaceAfter=No
+5	𘚢	𘚢	VERB	VERB	_	0	root	_	Gloss=turn; rotate|LTranslit=dẓae̱²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗉅	𗉅	NOUN	NOUN	_	11	nsubj	_	Gloss=warm|LTranslit=tsa¹|SpaceAfter=No
+8	𗎒	𗎒	NOUN	NOUN	_	7	conj	_	Gloss=cold|LTranslit=da̱h²|SpaceAfter=No
+9	𗨁	𗨁	NOUN	NOUN	_	11	obl	_	Gloss=above, over|LTranslit=phu²|SpaceAfter=No
+10	𗤢	𗤢	NOUN	NOUN	_	9	conj	_	Gloss=below, down, low|LTranslit=bi²|SpaceAfter=No
+11	𗖠	𗖠	ADJ	ADJ	_	5	parataxis	_	Gloss=be in harmony|LTranslit=ŋwe̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_003
+# text_lzh = 諸物能成苗，季節依次列。
+# text_en = Various things can become seedling[s], [The] seasons [and] divisions line [up] in order.
+# text = 𘋠𘔮𗼴𗵆𗩱，𘊡𗑝𘐡𗖵𗣲。
+1	𘋠	𘋠	DET	DET	PronType=Ind	2	det	_	Gloss=kind, sort, type|LTranslit=mə̱²|SpaceAfter=No
+2	𘔮	𘔮	NOUN	NOUN	_	4	nsubj	_	Gloss=wealth, property, thing|LTranslit=rġhwa̱r²|SpaceAfter=No
+3	𗼴	𗼴	NOUN	NOUN	_	4	obj	_	Gloss=seedling|LTranslit=lleh¹|SpaceAfter=No
+4	𗵆	𗵆	VERB	VERB	_	0	root	_	Gloss=accomplish|LTranslit=śeṃ¹|SpaceAfter=No
+5	𗩱	𗩱	AUX	AUX	_	4	aux	_	Gloss=can, be able to|LTranslit=nwi²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	4	punct	_	Orig=_|SpaceAfter=No
+7	𘊡	𘊡	NOUN	NOUN	_	11	nsubj	_	Gloss=season|LTranslit=lu̱²|SpaceAfter=No
+8	𗑝	𗑝	NOUN	NOUN	_	7	conj	_	Gloss=joint; periods of time|LTranslit=rtsi̱wr¹|SpaceAfter=No
+9	𘐡	𘐡	NOUN	NOUN	_	11	obl	_	Gloss=order, sequence|LTranslit=ntśə¹|SpaceAfter=No
+10	𗖵	𗖵	ADP	ADP	_	9	case	_	Gloss=rely, obey; postposition; according to, based on; because of, given that|LTranslit=bu¹|SpaceAfter=No
+11	𗣲	𗣲	VERB	VERB	_	4	parataxis	_	Gloss=line up|LTranslit=bao̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	4	punct	_	Orig=_
+
+# sent_id = golden_guide_004
+# text_lzh = 春開寅卯辰，夏茂巳午未。
+# text_en = Spring opens: tiger, rabbit, dragon, Summer flourishes: snake, horse, sheep.
+# text = 𗸴𗧐𗱈𗍍𗵃，𗴲𘞶𗀋𘆽𘍂。
+1	𗸴	𗸴	NOUN	NOUN	_	2	nsubj	_	Gloss=spring|LTranslit=nwə²|SpaceAfter=No
+2	𗧐	𗧐	VERB	VERB	_	0	root	_	Gloss=open|LTranslit=bai̱²|SpaceAfter=No
+3	𗱈	𗱈	NOUN	NOUN	_	2	parataxis	_	Gloss=tiger; locative particle in (the water)|LTranslit=lli̱²|SpaceAfter=No
+4	𗍍	𗍍	NOUN	NOUN	_	3	conj	_	Gloss=hare|LTranslit=rtsi̱r¹|SpaceAfter=No
+5	𗵃	𗵃	NOUN	NOUN	_	3	conj	_	Gloss=dragon, snake|LTranslit=vwi̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	2	punct	_	Orig=_|SpaceAfter=No
+7	𗴲	𗴲	NOUN	NOUN	_	8	nsubj	_	Gloss=summer|LTranslit=dźwe²|SpaceAfter=No
+8	𘞶	𘞶	ADJ	ADJ	_	2	parataxis	_	Gloss=exuberant, luxuriant|LTranslit=mphu̱²|SpaceAfter=No
+9	𗀋	𗀋	NOUN	NOUN	_	8	parataxis	_	Gloss=snake|LTranslit=phao̱²|SpaceAfter=No
+10	𘆽	𘆽	NOUN	NOUN	_	9	conj	_	Gloss=horse|LTranslit=ge¹|SpaceAfter=No
+11	𘍂	𘍂	NOUN	NOUN	_	9	conj	_	Gloss=sheep|LTranslit=mo²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	2	punct	_	Orig=_
+
+# sent_id = golden_guide_005
+# text_lzh = 秋實申酉戌，冬藏亥子丑。
+# text_en = Fruits [of] fall; monkey, bird, dog, Winter hides; pig, rat, ox.
+# text = 𘌞𗫴𘂶𗿼𗗻，𗈋𗓀𗘅𘋇𗵊。
+1	𘌞	𘌞	NOUN	NOUN	_	2	nsubj	_	Gloss=autumn|LTranslit=tsə̱h¹|SpaceAfter=No
+2	𗫴	𗫴	VERB	VERB	_	0	root	_	Gloss=bear fruit|LTranslit=mma¹|SpaceAfter=No
+3	𘂶	𘂶	NOUN	NOUN	_	2	parataxis	_	Gloss=monkey, beast, animal|LTranslit=vih¹|SpaceAfter=No
+4	𗿼	𗿼	NOUN	NOUN	_	3	conj	_	Gloss=bird; fly|LTranslit=dźwoṃ¹|SpaceAfter=No
+5	𗗻	𗗻	NOUN	NOUN	_	3	conj	_	Gloss=dog|LTranslit=na̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	2	punct	_	Orig=_|SpaceAfter=No
+7	𗈋	𗈋	NOUN	NOUN	_	8	nsubj	_	Gloss=winter|LTranslit=rtsu̱r¹|SpaceAfter=No
+8	𗓀	𗓀	VERB	VERB	_	2	parataxis	_	Gloss=hide, conceal|LTranslit=lu̱¹|SpaceAfter=No
+9	𗘅	𗘅	NOUN	NOUN	_	8	parataxis	_	Gloss=pig, hog|LTranslit=gu¹|SpaceAfter=No
+10	𘋇	𘋇	NOUN	NOUN	_	9	conj	_	Gloss=mouse, rat; shu|LTranslit=fi¹|SpaceAfter=No
+11	𗵊	𗵊	NOUN	NOUN	_	9	conj	_	Gloss=ox|LTranslit=mmu²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	2	punct	_	Orig=_
+
+# sent_id = golden_guide_006
+# text_lzh = 今朝拂曉東，卓午影正南。
+# text_en = This morning, dawn [in the] east, [At] noon, shadows due south.
+# text = 𗟱𗫈𘛺𘋐𘃂，𗾓𘆂𗇮𗹑𗑛。
+1	𗟱	𗟱	NOUN	NOUN	_	2	nmod	_	Gloss=today|LTranslit=pə¹|SpaceAfter=No
+2	𗫈	𗫈	NOUN	NOUN	_	4	nmod	_	Gloss=morning; today, now|LTranslit=se¹|SpaceAfter=No
+3	𘛺	𘛺	NOUN	NOUN	_	4	compound	_	Gloss=before dawn, dawn|LTranslit=be²|SpaceAfter=No
+4	𘋐	𘋐	NOUN	NOUN	_	5	nsubj	_	Gloss=dawn|LTranslit=ġha̱¹|SpaceAfter=No
+5	𘃂	𘃂	NOUN	NOUN	_	0	root	_	Gloss=east|LTranslit=vəh²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗾓	𗾓	NOUN	NOUN	_	8	compound	_	Gloss=noon, midday|LTranslit=lə¹|SpaceAfter=No
+8	𘆂	𘆂	NOUN	NOUN	_	11	obl	_	Gloss=noon|LTranslit=le²|SpaceAfter=No
+9	𗇮	𗇮	NOUN	NOUN	_	11	nsubj	_	Gloss=shadow, reflection|LTranslit=rə̱r²|SpaceAfter=No
+10	𗹑	𗹑	ADJ	ADJ	_	11	amod	_	Gloss=correct, straight|LTranslit=tśeṃ¹|SpaceAfter=No
+11	𗑛	𗑛	NOUN	NOUN	_	5	parataxis	_	Gloss=south|LTranslit=rzər¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_007
+# text_lzh = 晚夕暮昏西，睡臥夜晚北。
+# text_en = Evenings [to the] west, Bedding, night watch, north.
+# text = 𘋔𗪠𘋏𘀎𗂰，𗽷𗱨𘈝𗇡𗈇。
+1	𘋔	𘋔	NOUN	NOUN	_	2	compound	_	Gloss=evening, night|LTranslit=lle̱h²|SpaceAfter=No
+2	𗪠	𗪠	NOUN	NOUN	_	4	nmod	_	Gloss=evening|LTranslit=ġhu̱¹|SpaceAfter=No
+3	𘋏	𘋏	NOUN	NOUN	_	4	nmod	_	Gloss=evening, night|LTranslit=ne̱²|SpaceAfter=No
+4	𘀎	𘀎	NOUN	NOUN	_	5	nsubj	_	Gloss=dark, dim|LTranslit=rmu̱r¹|SpaceAfter=No
+5	𗂰	𗂰	NOUN	NOUN	_	0	root	_	Gloss=west|LTranslit=li²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗽷	𗽷	NOUN	NOUN	_	8	compound	_	Gloss=room|LTranslit=ryawr²|SpaceAfter=No
+8	𗱨	𗱨	NOUN	NOUN	_	10	nmod	_	Gloss=bedding (provided on a train or ship)|LTranslit=nllu²|SpaceAfter=No
+9	𘈝	𘈝	NOUN	NOUN	_	10	compound	_	Gloss=night|LTranslit=śow¹|SpaceAfter=No
+10	𗇡	𗇡	NOUN	NOUN	_	11	nsubj	_	Gloss=night watch|LTranslit=reṃ²|SpaceAfter=No
+11	𗈇	𗈇	NOUN	NOUN	_	5	parataxis	_	Gloss=north|LTranslit=llah¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_008
+# text_lzh = 明日先未過，後日後到來。
+# text_en = Tomorrow has not yet flowed into the past, The day after tomorrow and the day after that came later.
+# text = 𗧣𘌫𗪘𗷝𗦎，𗾥𗨋𗏡𘙇𗄼。
+1	𗧣	𗧣	NOUN	NOUN	_	2	compound	_	Gloss=tomorrow|LTranslit=na̱¹|SpaceAfter=No
+2	𘌫	𘌫	NOUN	NOUN	_	5	nsubj	_	Gloss=tomorrow, the near future|LTranslit=ra̱r²|SpaceAfter=No
+3	𗪘	𗪘	NOUN	NOUN	_	5	obl	_	Gloss=before, former times|LTranslit=śi¹|SpaceAfter=No
+4	𗷝	𗷝	ADV	ADV	Polarity=Neg	5	advmod	_	Gloss=have not; still not|LTranslit=me²|SpaceAfter=No
+5	𗦎	𗦎	VERB	VERB	_	0	root	_	Gloss=flow|LTranslit=ra̱r²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗾥	𗾥	NOUN	NOUN	_	8	compound	_	Gloss=day after tomorrow (component)|LTranslit=sa²|SpaceAfter=No
+8	𗨋	𗨋	NOUN	NOUN	_	11	nsubj	_	Gloss=day after tomorrow (component)|LTranslit=ġhwə̱²|SpaceAfter=No
+9	𗏡	𗏡	NOUN	NOUN	_	11	obl	_	Gloss=behind|LTranslit=qu̱h¹|SpaceAfter=No
+10	𘙇	𘙇	ADV	ADV	_	11	advmod	_	Gloss=verb prefix directional marker - direction not found|LTranslit=rər²|SpaceAfter=No
+11	𗄼	𗄼	VERB	VERB	_	5	parataxis	_	Gloss=come|LTranslit=la¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_009
+# text_lzh = 年日一律有，歲者兩俱同。
+# text_en = Previous days have uniformity, Years are both [?] alike.
+# text = 𗾞𘁇𗈪𗡶𗩍，𗂣𗫂𗍭𗍱𗯮。
+1	𗾞	𗾞	NOUN	NOUN	_	5	nsubj	_	Gloss=sun, day|LTranslit=nnə²|SpaceAfter=No
+2	𘁇	𘁇	ADJ	ADJ	_	1	amod	_	Gloss=last ... (last year, last night)|LTranslit=yə²|SpaceAfter=No
+3	𗈪	𗈪	NUM	NUM	_	4	nummod	_	Gloss=a, one, big; verb prefix directional marker - upwards|LTranslit=a¹|SpaceAfter=No
+4	𗡶	𗡶	NOUN	NOUN	_	5	obj	_	Gloss=accordance|LTranslit=śe¹|SpaceAfter=No
+5	𗩍	𗩍	VERB	VERB	_	0	root	_	Gloss=have; possess|LTranslit=nvwə̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗂣	𗂣	NOUN	NOUN	_	11	nsubj	_	Gloss=year, age|LTranslit=vi¹|SpaceAfter=No
+8	𗫂	𗫂	ADP	ADP	_	7	case	_	Gloss=topic marker 者; as for ...; concerning ...|LTranslit=ta¹|SpaceAfter=No
+9	𗍭	𗍭	ADV	ADV	ExtPos=ADV	11	advmod	_	Gloss=two; both|LTranslit=loṃ²|SpaceAfter=No
+10	𗍱	𗍱	ADV	ADV	_	9	fixed	_	Gloss=two|LTranslit=zəh²|SpaceAfter=No
+11	𗯮	𗯮	ADJ	ADJ	_	5	parataxis	_	Gloss=same, alike (Chinese loanword)|LTranslit=nthwu̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_010
+# text_lzh = 變化時十二，月沒再滿盈。
+# text_en = The times of changes are twelve, The moon wanes, then waxes again.
+# text = 𗯖𗯗𗿳𗰗𗍫，𗷉𗪇𗫸𘏋𗯿。
+1	𗯖	𗯖	NOUN	NOUN	_	2	compound	_	Gloss=change|LTranslit=qhwu̱h²|SpaceAfter=No
+2	𗯗	𗯗	NOUN	NOUN	_	3	nmod	_	Gloss=change, vary|LTranslit=le̱²|SpaceAfter=No
+3	𗿳	𗿳	NOUN	NOUN	_	5	nsubj	_	Gloss=time, days|LTranslit=dzeṃ¹|SpaceAfter=No
+4	𗰗	𗰗	NUM	NUM	_	5	compound	_	Gloss=ten|LTranslit=ġha̱h²|SpaceAfter=No
+5	𗍫	𗍫	NUM	NUM	_	0	root	_	Gloss=two|LTranslit=nnə¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗷉	𗷉	NOUN	NOUN	_	8	nsubj	_	Gloss=the moon|LTranslit=śe¹|SpaceAfter=No
+8	𗪇	𗪇	VERB	VERB	_	5	parataxis	_	Gloss=sink, submerge|LTranslit=bu̱¹|SpaceAfter=No
+9	𗫸	𗫸	ADV	ADV	_	11	advmod	_	Gloss=repeat, duplicate|LTranslit=yih²|SpaceAfter=No
+10	𘏋	𘏋	VERB	VERB	_	11	compound	_	Gloss=wax (component)|LTranslit=sə̱¹|SpaceAfter=No
+11	𗯿	𗯿	VERB	VERB	_	8	conj	_	Gloss=wax (component)|LTranslit=rvwe̱r¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_011
+# text_lzh = 夜晝為年日，腊正舊新逢。
+# text_en = Nights and days comprise years and dates, The last and first months, the old and the new meet.
+# text = 𘈚𗇸𗤒𘜍𗨻，𗎊𗩭𗫿𗆧𘄏。
+1	𘈚	𘈚	NOUN	NOUN	_	5	nsubj	_	Gloss=night|LTranslit=gə²|SpaceAfter=No
+2	𗇸	𗇸	NOUN	NOUN	_	1	conj	_	Gloss=daytime|LTranslit=zəh¹|SpaceAfter=No
+3	𗤒	𗤒	NOUN	NOUN	_	5	obj	_	Gloss=year|LTranslit=kiw¹|SpaceAfter=No
+4	𘜍	𘜍	NOUN	NOUN	_	3	conj	_	Gloss=day|LTranslit=ryawr²|SpaceAfter=No
+5	𗨻	𗨻	VERB	VERB	_	0	root	_	Gloss=do|LTranslit=vwi̱²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗎊	𗎊	NOUN	NOUN	_	11	nsubj	_	Gloss=the twelfth moon|LTranslit=re̱r¹|SpaceAfter=No
+8	𗩭	𗩭	NOUN	NOUN	_	7	conj	_	Gloss=the first moon|LTranslit=tśoṃ¹|SpaceAfter=No
+9	𗫿	𗫿	ADJ	ADJ	_	7	amod	_	Gloss=used, worn, old|LTranslit=kwi¹|SpaceAfter=No
+10	𗆧	𗆧	ADJ	ADJ	_	8	amod	_	Gloss=new, fresh|LTranslit=siw¹|SpaceAfter=No
+11	𘄏	𘄏	VERB	VERB	_	5	parataxis	_	Gloss=meet|LTranslit=dźu²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_012
+# text_lzh = 幼老壽增減，以此定限量。
+# text_en = The change of longevity of the young and the old, Thus limits were measured and settled.
+# text = 𗫏𘒺𘗽𘎲𗟥，𘌽𗳒𗡪𗷳𗅆。
+1	𗫏	𗫏	NOUN	NOUN	_	3	nmod	_	Gloss=young|LTranslit=thwih¹|SpaceAfter=No
+2	𘒺	𘒺	NOUN	NOUN	_	1	conj	_	Gloss=old, aged|LTranslit=rna̱r²|SpaceAfter=No
+3	𘗽	𘗽	NOUN	NOUN	_	4	nsubj	_	Gloss=longevity; life|LTranslit=zoh²|SpaceAfter=No
+4	𘎲	𘎲	VERB	VERB	_	11	advcl	_	Gloss=increase, raise, add|LTranslit=lhu̱¹|SpaceAfter=No
+5	𗟥	𗟥	VERB	VERB	_	4	conj	_	Gloss=reduce, remove|LTranslit=teh¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	4	punct	_	Orig=_|SpaceAfter=No
+7	𘌽	𘌽	PRON	PRON	PronType=Dem	11	obl	_	Gloss=this|LTranslit=thə²|SpaceAfter=No
+8	𗳒	𗳒	ADP	ADP	_	7	case	_	Gloss=auxiliary word - instrumental particle|LTranslit=ŋwu̱²|SpaceAfter=No
+9	𗡪	𗡪	NOUN	NOUN	_	10	compound	_	Gloss=limit|LTranslit=tsi̱w²|SpaceAfter=No
+10	𗷳	𗷳	NOUN	NOUN	_	11	obj	_	Gloss=measure|LTranslit=du̱²|SpaceAfter=No
+11	𗅆	𗅆	VERB	VERB	_	0	root	_	Gloss=settle; determine|LTranslit=deṃ²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	11	punct	_	Orig=_
+
+# sent_id = golden_guide_013
+# text_lzh = 其後智者出，為帝行律則。
+# text_en = After that, the wise (people) arise, And they establish commandments and rites for the emperor.
+# text = 𗋕𗅉𘄡𗇋𗧊，𘋨𘃡𗬩𗅲𗄈。
+1	𗋕	𗋕	PRON	PRON	PronType=Dem	5	obl	_	Gloss=other, else, that|LTranslit=tha¹|SpaceAfter=No
+2	𗅉	𗅉	ADP	ADP	_	1	case	_	Gloss=after|LTranslit=nuo¹|SpaceAfter=No
+3	𘄡	𘄡	NOUN	NOUN	_	4	nmod	_	Gloss=wisdom|LTranslit=seh²|SpaceAfter=No
+4	𗇋	𗇋	NOUN	NOUN	_	5	nsubj	_	Gloss=S/A nominalizer, usually human; -er; the one/those who ...; s/he who ...|LTranslit=rmer²|SpaceAfter=No
+5	𗧊	𗧊	VERB	VERB	_	0	root	_	Gloss=be born; to grow (of plants and trees); to rise (of the sun or moon)|LTranslit=to̱²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘋨	𘋨	NOUN	NOUN	_	11	obl	_	Gloss=emperor|LTranslit=dzwə¹|SpaceAfter=No
+8	𘃡	𘃡	ADP	ADP	_	7	case	_	Gloss=for|LTranslit=vi¹|SpaceAfter=No
+9	𗬩	𗬩	NOUN	NOUN	_	11	obj	_	Gloss=commandment; (Buddhist) discipline|LTranslit=qai̱¹|SpaceAfter=No
+10	𗅲	𗅲	NOUN	NOUN	_	9	conj	_	Gloss=ceremony|LTranslit=teṃh²|SpaceAfter=No
+11	𗄈	𗄈	VERB	VERB	_	5	parataxis	_	Gloss=appear, raise|LTranslit=śow¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_014
+# text_lzh = 嵬名姓類多，人衆父子稠。
+# text_en = The tribes of the Ngwei-mi are myriad; The people are numerous; fathers and sons are packed.
+# text = 𗼨𗆟𗤳𗴮𗮅，𘈑𗫔𗔀𘈷𗆷。
+1	𗼨	𗼨	PROPN	PROPN	_	4	nmod	_	Gloss=surname|LTranslit=ŋwi̱²|SpaceAfter=No
+2	𗆟	𗆟	PROPN	PROPN	_	1	flat	_	Gloss=surname|LTranslit=mi¹|SpaceAfter=No
+3	𗤳	𗤳	NOUN	NOUN	_	4	compound	_	Gloss=surname mei, jin|LTranslit=mə̱²|SpaceAfter=No
+4	𗴮	𗴮	NOUN	NOUN	_	5	nsubj	_	Gloss=kind, type|LTranslit=deh¹|SpaceAfter=No
+5	𗮅	𗮅	ADJ	ADJ	_	0	root	_	Gloss=many, much, more|LTranslit=re̱r²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘈑	𘈑	NOUN	NOUN	_	8	nsubj	_	Gloss=man, nation, people|LTranslit=rmər¹|SpaceAfter=No
+8	𗫔	𗫔	ADJ	ADJ	_	5	parataxis	_	Gloss=many, numerous|LTranslit=yi¹|SpaceAfter=No
+9	𗔀	𗔀	NOUN	NOUN	_	11	nsubj	_	Gloss=father|LTranslit=va¹|SpaceAfter=No
+10	𘈷	𘈷	NOUN	NOUN	_	9	conj	_	Gloss=son, child|LTranslit=gi²|SpaceAfter=No
+11	𗆷	𗆷	ADJ	ADJ	_	5	parataxis	_	Gloss=many, dense|LTranslit=lla̱h²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_015
+# text_lzh = 四海已統領，八山誰與爭？
+# text_en = The four seas are protected; With whom do the eight mountains struggle?
+# text = 𗥃𗗚𘙌𗦳𘓦，𘉋𘑗𗖶𗑠𗉜。
+1	𗥃	𗥃	NUM	NUM	_	2	nummod	_	Gloss=four|LTranslit=rllər¹|SpaceAfter=No
+2	𗗚	𗗚	NOUN	NOUN	_	5	obj	_	Gloss=sea|LTranslit=goṃ²|SpaceAfter=No
+3	𘙌	𘙌	ADV	ADV	_	5	advmod	_	Gloss=verb prefix directional marker - here, inside, closer|LTranslit=kə¹|SpaceAfter=No
+4	𗦳	𗦳	NOUN	NOUN	_	5	compound	_	Gloss=host|LTranslit=dzu²|SpaceAfter=No
+5	𘓦	𘓦	VERB	VERB	_	0	root	_	Gloss=grasp|LTranslit=lleh¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘉋	𘉋	NUM	NUM	_	8	nummod	_	Gloss=eight|LTranslit=ryar¹|SpaceAfter=No
+8	𘑗	𘑗	NOUN	NOUN	_	11	nsubj	_	Gloss=hill, mountain|LTranslit=rŋə̱r¹|SpaceAfter=No
+9	𗖶	𗖶	PRON	PRON	PronType=Int	11	obl	_	Gloss=who|LTranslit=swə¹|SpaceAfter=No
+10	𗑠	𗑠	ADP	ADP	_	9	case	_	Gloss=same, and; comitative particle with|LTranslit=rir²|SpaceAfter=No
+11	𗉜	𗉜	VERB	VERB	_	5	parataxis	_	Gloss=contend, debate|LTranslit=ndze̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_016
+# text_lzh = 治國習學業，王臣大小分。
+# text_en = Administration of the nation is taught, skills are learned; The ruler and his ministers clarify [matters?] large and small.
+# text = 𗂧𘇚𘞂𘝦𗫦，𘟙𗂸𗣫𗿒𗏴。
+1	𗂧	𗂧	NOUN	NOUN	_	2	compound	_	Gloss=country, national|LTranslit=lheh²|SpaceAfter=No
+2	𘇚	𘇚	NOUN	NOUN	_	3	obj	_	Gloss=administer, manage|LTranslit=mmi²|SpaceAfter=No
+3	𘞂	𘞂	VERB	VERB	_	0	root	_	Gloss=teach; practise|LTranslit=ndzə²|SpaceAfter=No
+4	𘝦	𘝦	NOUN	NOUN	_	5	obj	_	Gloss=skill, art; ergative marker|LTranslit=dźə?|SpaceAfter=No
+5	𗫦	𗫦	VERB	VERB	_	3	conj	_	Gloss=study, learn|LTranslit=ġhai̱w¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	3	punct	_	Orig=_|SpaceAfter=No
+7	𘟙	𘟙	NOUN	NOUN	_	11	nsubj	_	Gloss=king, monarch|LTranslit=ne²|SpaceAfter=No
+8	𗂸	𗂸	NOUN	NOUN	_	7	conj	_	Gloss=prime minister (in ancient China); official|LTranslit=bi²|SpaceAfter=No
+9	𗣫	𗣫	NOUN	NOUN	_	10	compound	_	Gloss=small, little, young|LTranslit=tse̱ṃ¹|SpaceAfter=No
+10	𗿒	𗿒	NOUN	NOUN	_	11	obj	_	Gloss=big, large|LTranslit=qhwe̱²|SpaceAfter=No
+11	𗏴	𗏴	VERB	VERB	_	3	parataxis	_	Gloss=show, appear|LTranslit=dźu¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	3	punct	_	Orig=_
+
+# sent_id = golden_guide_017
+# text_lzh = 頭戴雲冠美，身服腰帶纏。
+# text_en = The cloud hat worn on top is beautiful. Wrapping clothing around the body and tying belts around the waist.
+# text = 𗵣𗵡𗋑𗃡𗵽，𘛽𗓈𘗴𘒰𗥕。
+1	𗵣	𗵣	NOUN	NOUN	_	2	obl	_	Gloss=top|LTranslit=tśiw²|SpaceAfter=No
+2	𗵡	𗵡	VERB	VERB	_	4	acl	_	Gloss=wear|LTranslit=tṣae̱²|SpaceAfter=No
+3	𗋑	𗋑	NOUN	NOUN	_	4	compound	_	Gloss=cloud|LTranslit=deṃh²|SpaceAfter=No
+4	𗃡	𗃡	NOUN	NOUN	_	5	nsubj	_	Gloss=hat|LTranslit=puh²|SpaceAfter=No
+5	𗵽	𗵽	ADJ	ADJ	_	0	root	_	Gloss=beautiful|LTranslit=nllu²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘛽	𘛽	NOUN	NOUN	_	11	obl	_	Gloss=body|LTranslit=lluh²|SpaceAfter=No
+8	𗓈	𗓈	NOUN	NOUN	_	11	obj	_	Gloss=clothes, clothing|LTranslit=lhwu̱¹|SpaceAfter=No
+9	𘗴	𘗴	NOUN	NOUN	_	10	nmod	_	Gloss=waist|LTranslit=rkir²|SpaceAfter=No
+10	𘒰	𘒰	NOUN	NOUN	_	8	conj	_	Gloss=cloak|LTranslit=nzi̱w²|SpaceAfter=No
+11	𗥕	𗥕	VERB	VERB	_	5	parataxis	_	Gloss=tie up|LTranslit=zu̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_018
+# text_lzh = 內宮贊聖光，殿堂坐御位。
+# text_en = The inner palace propagates the light of the sages, The emperor sits on the imperial throne in the palace hall.
+# text = 𗪒𘓹𗼃𘉍𗪛，𗃵𗝂𗾈𘛃𗶠。
+1	𗪒	𗪒	NOUN	NOUN	_	2	compound	_	Gloss=inner, within, inside|LTranslit=qu̱h²|SpaceAfter=No
+2	𘓹	𘓹	NOUN	NOUN	_	5	nsubj	_	Gloss=palace|LTranslit=vwa̱h²|SpaceAfter=No
+3	𗼃	𗼃	NOUN	NOUN	_	4	nmod	_	Gloss=sage; able and virtuous person|LTranslit=śeṃ²|SpaceAfter=No
+4	𘉍	𘉍	NOUN	NOUN	_	5	obj	_	Gloss=light, ray|LTranslit=bi¹|SpaceAfter=No
+5	𗪛	𗪛	VERB	VERB	_	0	root	_	Gloss=publicise, propagate|LTranslit=dźwoṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗃵	𗃵	NOUN	NOUN	_	8	compound	_	Gloss=palace|LTranslit=puh²|SpaceAfter=No
+8	𗝂	𗝂	NOUN	NOUN	_	11	obl	_	Gloss=central room|LTranslit=rər²|SpaceAfter=No
+9	𗾈	𗾈	ADJ	ADJ	_	10	amod	_	Gloss=worthy, virtue|LTranslit=mmi̱²|SpaceAfter=No
+10	𘛃	𘛃	NOUN	NOUN	_	11	obl	_	Gloss=seat, place|LTranslit=lu̱²|SpaceAfter=No
+11	𗶠	𗶠	VERB	VERB	_	5	parataxis	_	Gloss=sit|LTranslit=ndzu̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_019
+# text_lzh = 皇后後宮居，太子樓閣戲。
+# text_en = The emperor and empress live in the inner court, The crown prince plays in the tower.
+# text = 𘓺𘜹𗛛𗎭𗫻，𘜶𗸱𗹶𗘲𗰘。
+1	𘓺	𘓺	NOUN	NOUN	_	5	nsubj	_	Gloss=emperor|LTranslit=rŋwə̱r¹|SpaceAfter=No
+2	𘜹	𘜹	NOUN	NOUN	_	1	conj	_	Gloss=empress|LTranslit=dzo̱ṃ¹|SpaceAfter=No
+3	𗛛	𗛛	NOUN	NOUN	_	4	compound	_	Gloss=central room|LTranslit=qu̱h²|SpaceAfter=No
+4	𗎭	𗎭	NOUN	NOUN	_	5	obl	_	Gloss=house, residence|LTranslit=mmi¹|SpaceAfter=No
+5	𗫻	𗫻	VERB	VERB	_	0	root	_	Gloss=live, stay, exist, to be found|LTranslit=ndźe¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘜶	𘜶	ADJ	ADJ	_	8	amod	_	Gloss=big, great, large|LTranslit=lleh²|SpaceAfter=No
+8	𗸱	𗸱	NOUN	NOUN	_	11	nsubj	_	Gloss=son|LTranslit=no̱²|SpaceAfter=No
+9	𗹶	𗹶	NOUN	NOUN	_	10	compound	_	Gloss=a storied building|LTranslit=du̱¹|SpaceAfter=No
+10	𗘲	𗘲	NOUN	NOUN	_	11	obl	_	Gloss=a building of two or more storeys|LTranslit=reṃ²|SpaceAfter=No
+11	𗰘	𗰘	VERB	VERB	_	5	parataxis	_	Gloss=play|LTranslit=wu̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_020
+# text_lzh = 謀臣先聞奏，官人敕諭旨。
+# text_en = Ministers report their plans before (the emperor) and listen (to him), The ruler (or official?) pronounces the words of an imperial edict.
+# text = 𗂅𗦢𗙼𘖉𗓁，𗼞𗐱𗿢𗑾𗙈。
+1	𗂅	𗂅	NOUN	NOUN	_	5	nsubj	_	Gloss=prime minister, government officials|LTranslit=rmer²|SpaceAfter=No
+2	𗦢	𗦢	NOUN	NOUN	_	4	obj	_	Gloss=plan|LTranslit=dza̱²|SpaceAfter=No
+3	𗙼	𗙼	NOUN	NOUN	_	4	obl	_	Gloss=front, forward|LTranslit=yu²|SpaceAfter=No
+4	𘖉	𘖉	VERB	VERB	_	5	advcl	_	Gloss=present; report|LTranslit=khe²|SpaceAfter=No
+5	𗓁	𗓁	VERB	VERB	_	0	root	_	Gloss=listen, hear|LTranslit=mi¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗼞	𗼞	NOUN	NOUN	_	8	compound	_	Gloss=government officer|LTranslit=qo̱ṃ²|SpaceAfter=No
+8	𗐱	𗐱	NOUN	NOUN	_	11	nsubj	_	Gloss=person (nominal suffix)|LTranslit=ni²|SpaceAfter=No
+9	𗿢	𗿢	NOUN	NOUN	_	10	compound	_	Gloss=imperial edict, instruct|LTranslit=rzu̱r²|SpaceAfter=No
+10	𗑾	𗑾	NOUN	NOUN	_	11	obj	_	Gloss=speech, word|LTranslit=ŋŋwu̱¹|SpaceAfter=No
+11	𗙈	𗙈	VERB	VERB	_	5	parataxis	_	Gloss=say; pronounce|LTranslit=vah¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_021
+# text_lzh = 中邊設拘司，諸城抽商稅。
+# text_en = At the centre and on the borders, offices for detention are established; taxes on trade are collected from all cities.
+# text = 𘇂𗎘𘌥𗅂𘇡，𗱕𗍁𗗥𘎵𘖗。
+1	𘇂	𘇂	NOUN	NOUN	_	5	obl	_	Gloss=middle, among|LTranslit=ġu̱²|SpaceAfter=No
+2	𗎘	𗎘	NOUN	NOUN	_	1	conj	_	Gloss=border|LTranslit=bau̱²|SpaceAfter=No
+3	𘌥	𘌥	NOUN	NOUN	_	4	compound	_	Gloss=tie, arrest, detain|LTranslit=be̱¹|SpaceAfter=No
+4	𗅂	𗅂	NOUN	NOUN	_	5	obj	_	Gloss=manage|LTranslit=rar¹|SpaceAfter=No
+5	𘇡	𘇡	VERB	VERB	_	0	root	_	Gloss=set up, build|LTranslit=thu̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗱕	𗱕	DET	DET	PronType=Tot	8	det	_	Gloss=all, various|LTranslit=rur¹|SpaceAfter=No
+8	𗍁	𗍁	NOUN	NOUN	_	11	obl	_	Gloss=wall, city, castle|LTranslit=vwi̱²|SpaceAfter=No
+9	𗗥	𗗥	NOUN	NOUN	_	10	nmod	_	Gloss=market, sell, marry|LTranslit=źi²|SpaceAfter=No
+10	𘎵	𘎵	NOUN	NOUN	_	11	obj	_	Gloss=tax, duty|LTranslit=zeh²|SpaceAfter=No
+11	𘖗	𘖗	VERB	VERB	_	5	parataxis	_	Gloss=pull up, rescue|LTranslit=dźə?|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_022
+# text_lzh = 爵位文中書，軍馬武樞密。
+# text_en = The eloquence of officials and nobles; the palace secretary, The secret strategem of army horse combat.
+# text = 𘉀𘛅𗤮𗹍𗑗，𘒏𘆝𗔼𗤱𗓦。
+1	𘉀	𘉀	NOUN	NOUN	_	2	compound	_	Gloss=government official|LTranslit=rtser¹|SpaceAfter=No
+2	𘛅	𘛅	NOUN	NOUN	_	3	nmod	_	Gloss=official title, the rank of nobility|LTranslit=dzəh²|SpaceAfter=No
+3	𗤮	𗤮	NOUN	NOUN	_	0	root	_	Gloss=eloquence|LTranslit=nwə?|SpaceAfter=No
+4	𗹍	𗹍	NOUN	NOUN	_	3	conj	_	Gloss=official title|LTranslit=mih²|SpaceAfter=No
+5	𗑗	𗑗	ADJ	ADJ	_	4	amod	_	Gloss=clean, quiet|LTranslit=se̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	3	punct	_	Orig=_|SpaceAfter=No
+7	𘒏	𘒏	NOUN	NOUN	_	8	compound	_	Gloss=army, weapons, soldier|LTranslit=ga¹|SpaceAfter=No
+8	𘆝	𘆝	NOUN	NOUN	_	9	nmod	_	Gloss=horse|LTranslit=rer¹|SpaceAfter=No
+9	𗔼	𗔼	NOUN	NOUN	_	10	nmod	_	Gloss=struggle, fight|LTranslit=ġhwe̱¹|SpaceAfter=No
+10	𗤱	𗤱	NOUN	NOUN	_	11	nsubj	_	Gloss=scheme, stratagem|LTranslit=reṃ²|SpaceAfter=No
+11	𗓦	𗓦	ADJ	ADJ	_	3	parataxis	_	Gloss=secret, clandestine|LTranslit=ndwu̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	3	punct	_	Orig=_
+
+# sent_id = golden_guide_023
+# text_lzh = 宰相裁公堂，御史斷常務。
+# text_en = The prime minster judges at court, Clearing away, diligent, resolving matters.
+# text = 𘎮𗍷𗦬𘒎𗧤，𘚭𗹗𗸐𘅣𗒍。
+1	𘎮	𘎮	NOUN	NOUN	_	2	compound	_	Gloss=to discuss|LTranslit=pih¹|SpaceAfter=No
+2	𗍷	𗍷	NOUN	NOUN	_	5	nsubj	_	Gloss=judge, decide|LTranslit=dzeṃ²|SpaceAfter=No
+3	𗦬	𗦬	ADJ	ADJ	_	4	amod	_	Gloss=common, general|LTranslit=ġu̱²|SpaceAfter=No
+4	𘒎	𘒎	NOUN	NOUN	_	5	obl	_	Gloss=place, area|LTranslit=rlhor¹|SpaceAfter=No
+5	𗧤	𗧤	VERB	VERB	_	0	root	_	Gloss=break off, sever|LTranslit=pha¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘚭	𘚭	VERB	VERB	_	8	compound	_	Gloss=clear away|LTranslit=vwo̱h¹|SpaceAfter=No
+8	𗹗	𗹗	VERB	VERB	_	11	advcl	_	Gloss=cleaning|LTranslit=ġo̱²|SpaceAfter=No
+9	𗸐	𗸐	ADV	ADV	_	11	advmod	_	Gloss=diligently|LTranslit=ryər²|SpaceAfter=No
+10	𘅣	𘅣	NOUN	NOUN	_	11	obj	_	Gloss=matter, affair, thing|LTranslit=da̱h²|SpaceAfter=No
+11	𗒍	𗒍	VERB	VERB	_	5	parataxis	_	Gloss=resolve|LTranslit=dzwə²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_024
+# text_lzh = 取舍磨堪事，牧農二司管。
+# text_en = Discarding, investigating, managing, In charge of herding and farming.
+# text = 𗫢𘅯𗺎𗍋𘅫，𘓉𗽈𘛔𘏆𗧗。
+1	𗫢	𗫢	VERB	VERB	_	2	compound	_	Gloss=to cast, to throw; LFW has de on top RHS|LTranslit=bə̱¹|SpaceAfter=No
+2	𘅯	𘅯	VERB	VERB	_	0	root	_	Gloss=lose|LTranslit=dzə¹|SpaceAfter=No
+3	𗺎	𗺎	VERB	VERB	_	4	compound	_	Gloss=examine|LTranslit=ntśhə¹|SpaceAfter=No
+4	𗍋	𗍋	VERB	VERB	_	2	conj	_	Gloss=gather|LTranslit=ŋkhə¹|SpaceAfter=No
+5	𘅫	𘅫	VERB	VERB	_	2	conj	_	Gloss=do, work|LTranslit=tśu¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	2	punct	_	Orig=_|SpaceAfter=No
+7	𘓉	𘓉	NOUN	NOUN	_	11	obj	_	Gloss=herd, tend|LTranslit=lhi̱w¹|SpaceAfter=No
+8	𗽈	𗽈	NOUN	NOUN	_	7	conj	_	Gloss=till, cultivate|LTranslit=llih¹|SpaceAfter=No
+9	𘛔	𘛔	NOUN	NOUN	_	7	conj	_	Gloss=herd, tend|LTranslit=nwə̱²|SpaceAfter=No
+10	𘏆	𘏆	NOUN	NOUN	_	7	conj	_	Gloss=agriculture, farming|LTranslit=soh¹|SpaceAfter=No
+11	𗧗	𗧗	VERB	VERB	_	2	parataxis	_	Gloss=manage; oversee|LTranslit=tśhweṃ¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	2	punct	_	Orig=_
+
+# sent_id = golden_guide_025
+# text_lzh = 賞罰行正平，萬民無不服。
+# text_en = Rewards and punishments are carried out in a virtuous and fair fashion, There were none among the myriad masses who did not submit.
+# text = 𗙀𘊆𗣼𗳦𗭍，𗕑𘂀𗅋𗛮𗤋。
+1	𗙀	𗙀	NOUN	NOUN	_	5	obj	_	Gloss=award|LTranslit=mbu²|SpaceAfter=No
+2	𘊆	𘊆	NOUN	NOUN	_	1	conj	_	Gloss=punish, penalise|LTranslit=bo²|SpaceAfter=No
+3	𗣼	𗣼	ADV	ADV	_	4	compound	_	Gloss=fairly (component)|LTranslit=tśha²|SpaceAfter=No
+4	𗳦	𗳦	ADV	ADV	_	5	advmod	_	Gloss=fairly (component)|LTranslit=qa̱¹|SpaceAfter=No
+5	𗭍	𗭍	VERB	VERB	_	0	root	_	Gloss=go, send|LTranslit=dźeh¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗕑	𗕑	NUM	NUM	_	8	nummod	_	Gloss=ten thousand|LTranslit=khə²|SpaceAfter=No
+8	𘂀	𘂀	NOUN	NOUN	_	10	nsubj	_	Gloss=man, person, people|LTranslit=se²|SpaceAfter=No
+9	𗅋	𗅋	PART	PART	Polarity=Neg	10	advmod	_	Gloss=no, not|LTranslit=mi¹|SpaceAfter=No
+10	𗛮	𗛮	VERB	VERB	_	11	csubj	_	Gloss=bend over; resign oneself to, submit to|LTranslit=nvwə̱¹|SpaceAfter=No
+11	𗤋	𗤋	VERB	VERB	Polarity=Neg	5	parataxis	_	Gloss=not, nothing, to not have|LTranslit=me¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_026
+# text_lzh = 貞臥乃咩布，藥乜墨令介。
+# text_en = Che'on, De, Mepu Ewde, Be, Lheke.
+# text = 𗱗𗼚𘏪𘚿𗌰，𗰔𗣠𗣵𗨞𗪐。
+1	𗱗	𗱗	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=tśeh¹|SpaceAfter=No
+2	𗼚	𗼚	PROPN	PROPN	_	1	flat	_	Gloss=surname ao, wo|LTranslit=wo̱ṃ²|SpaceAfter=No
+3	𘏪	𘏪	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=de̱h²|SpaceAfter=No
+4	𘚿	𘚿	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=me²|SpaceAfter=No
+5	𗌰	𗌰	PROPN	PROPN	_	4	flat	_	Gloss=family-name component|LTranslit=pu̱h²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗰔	𗰔	PROPN	PROPN	_	1	conj	_	Gloss=surname you|LTranslit=yiw²|SpaceAfter=No
+8	𗣠	𗣠	PROPN	PROPN	_	7	flat	_	Gloss=surname|LTranslit=deh¹|SpaceAfter=No
+9	𗣵	𗣵	PROPN	PROPN	_	1	conj	_	Gloss=surname - mai|LTranslit=bae̱¹|SpaceAfter=No
+10	𗨞	𗨞	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=lheh²|SpaceAfter=No
+11	𗪐	𗪐	PROPN	PROPN	_	10	flat	_	Gloss=family-name component|LTranslit=qae̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_027
+# text_lzh = 只移賀蘭勢，居地河水樂。
+# text_en = The power of Hinlan of Chyzwi, The pleasure of the waters of the river of the Gwydi.
+# text = 𗬑𗪉𗲡𗝢𘏐，𗬢𗤂𗲌𗋽𗫉。
+1	𗬑	𗬑	PROPN	PROPN	_	3	nmod	_	Gloss=surname|LTranslit=tśə¹|SpaceAfter=No
+2	𗪉	𗪉	PROPN	PROPN	_	1	flat	_	Gloss=family-name component|LTranslit=zwih¹|SpaceAfter=No
+3	𗲡	𗲡	PROPN	PROPN	_	5	nmod	_	Gloss=Helan (place-name component)|LTranslit=hi̱ṃ²|SpaceAfter=No
+4	𗝢	𗝢	PROPN	PROPN	_	3	flat	_	Gloss=Helan (place-name component)|LTranslit=la̱ṃ¹|SpaceAfter=No
+5	𘏐	𘏐	NOUN	NOUN	_	0	root	_	Gloss=power, force, influence|LTranslit=ġhwai̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗬢	𗬢	PROPN	PROPN	_	9	nmod	_	Gloss=family-name component|LTranslit=gwə¹|SpaceAfter=No
+8	𗤂	𗤂	PROPN	PROPN	_	7	flat	_	Gloss=family-name component|LTranslit=di²|SpaceAfter=No
+9	𗲌	𗲌	NOUN	NOUN	_	10	nmod	_	Gloss=river|LTranslit=ma¹|SpaceAfter=No
+10	𗋽	𗋽	NOUN	NOUN	_	11	nmod	_	Gloss=water; river|LTranslit=rzər²|SpaceAfter=No
+11	𗫉	𗫉	NOUN	NOUN	_	5	parataxis	_	Gloss=amusement, happy|LTranslit=mbae̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_028
+# text_lzh = 六𰈒梁千辣，息齊野余多。
+# text_en = Rurdu, Lon, Vi, La, (or Rurdu, Lon people, La), Sidzi, Ya, Yur, Ton.
+# text = 𘏻𗱲𗃛𗣆𗡰，𗩿𗡧𘁂𗔴𗸰。
+1	𘏻	𘏻	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=rur²|SpaceAfter=No
+2	𗱲	𗱲	PROPN	PROPN	_	1	flat	_	Gloss=surname|LTranslit=duh¹|SpaceAfter=No
+3	𗃛	𗃛	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=loṃ¹|SpaceAfter=No
+4	𗣆	𗣆	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=tsha²|SpaceAfter=No
+5	𗡰	𗡰	PROPN	PROPN	_	1	conj	_	Gloss=surname la|LTranslit=nlla¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗩿	𗩿	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=si²|SpaceAfter=No
+8	𗡧	𗡧	PROPN	PROPN	_	7	flat	_	Gloss=family-name component|LTranslit=ndzi²|SpaceAfter=No
+9	𘁂	𘁂	PROPN	PROPN	_	1	conj	_	Gloss=surname ye|LTranslit=ya²|SpaceAfter=No
+10	𗔴	𗔴	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ryur²|SpaceAfter=No
+11	𗸰	𗸰	PROPN	PROPN	_	1	conj	_	Gloss=surname duo, dong, dang|LTranslit=to̱ṃ¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_029
+# text_lzh = 瓔玉浪勿即，骨婢雙麻尚。
+# text_en = Yegu, Lhorn, Vydzon, Khypi, Kir, Masho.
+# text = 𗥬𘀄𗙹𗋙𘝙，𗥵𗬆𗰰𗓚𗊻。
+1	𗥬	𗥬	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=ye¹|SpaceAfter=No
+2	𘀄	𘀄	PROPN	PROPN	_	1	flat	_	Gloss=family-name component|LTranslit=ŋgu²|SpaceAfter=No
+3	𗙹	𗙹	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=ro̱ṃr²|SpaceAfter=No
+4	𗋙	𗋙	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=və²|SpaceAfter=No
+5	𘝙	𘝙	PROPN	PROPN	_	4	flat	_	Gloss=surname|LTranslit=dzo̱ṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗥵	𗥵	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=qhə̱²|SpaceAfter=No
+8	𗬆	𗬆	PROPN	PROPN	_	7	flat	_	Gloss=surname|LTranslit=phi̱¹|SpaceAfter=No
+9	𗰰	𗰰	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=rkir²|SpaceAfter=No
+10	𗓚	𗓚	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=ma̱²|SpaceAfter=No
+11	𗊻	𗊻	PROPN	PROPN	_	10	flat	_	Gloss=family-name component|LTranslit=śo²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_030
+# text_lzh = 乃令臥衛慕，連奴攝勒囉。
+# text_en = Denlen, Von, Vibu, Ladu, Shy, Lhyrar.
+# text = 𘅚𗯦𗁠𘃣𗆌，𗥰𗥝𗤦𗤿𗙴。
+1	𘅚	𘅚	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=de̱ṃ¹|SpaceAfter=No
+2	𗯦	𗯦	PROPN	PROPN	_	1	flat	_	Gloss=surname|LTranslit=leṃ²|SpaceAfter=No
+3	𗁠	𗁠	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=vwo̱ṃ²|SpaceAfter=No
+4	𘃣	𘃣	PROPN	PROPN	_	1	conj	_	Gloss=surname wei|LTranslit=vi²|SpaceAfter=No
+5	𗆌	𗆌	PROPN	PROPN	_	4	flat	_	Gloss=surname|LTranslit=bu̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗥰	𗥰	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=la²|SpaceAfter=No
+8	𗥝	𗥝	PROPN	PROPN	_	7	flat	_	Gloss=family-name component|LTranslit=ndu̱¹|SpaceAfter=No
+9	𗤦	𗤦	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ṣaə̱²|SpaceAfter=No
+10	𗤿	𗤿	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=lhə¹|SpaceAfter=No
+11	𗙴	𗙴	PROPN	PROPN	_	10	flat	_	Gloss=patriarchal clan; surname|LTranslit=ra̱r¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_031
+# text_lzh = ？？然羅跡，芭里𠵴西壁。
+# text_en = Jikhew, Shar, Lontsi, Phali, Be, Sypi.
+# text = 𘊕𘎙𗦰𘂠𗣹，𘜻𘞰𘛀𗸹𗭫。
+1	𘊕	𘊕	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=dźe|SpaceAfter=No
+2	𘎙	𘎙	PROPN	PROPN	_	1	flat	_	Gloss=surname|LTranslit=qhai̱w²|SpaceAfter=No
+3	𗦰	𗦰	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=rṣaa̱r¹|SpaceAfter=No
+4	𘂠	𘂠	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=llo̱ṃ¹|SpaceAfter=No
+5	𗣹	𗣹	PROPN	PROPN	_	4	flat	_	Gloss=surname|LTranslit=tsi²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𘜻	𘜻	PROPN	PROPN	_	1	conj	_	Gloss=surname ba, bao, pa|LTranslit=phaa̱¹|SpaceAfter=No
+8	𘞰	𘞰	PROPN	PROPN	_	7	flat	_	Gloss=surname li|LTranslit=li²|SpaceAfter=No
+9	𘛀	𘛀	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=mbe²|SpaceAfter=No
+10	𗸹	𗸹	PROPN	PROPN	_	1	conj	_	Gloss=surname xian, xin|LTranslit=sə²|SpaceAfter=No
+11	𗭫	𗭫	PROPN	PROPN	_	10	flat	_	Gloss=surname|LTranslit=pi¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_032
+# text_lzh = 鋪藥乃沒年，味奴？？齊。
+# text_en = Bughu, Ne, Byne, Badu, Ma, Kwydzi.
+# text = 𗁍𗤹𘝕𗑫𘔒，𘚦𗣑𗯶𗨵𗣱。
+1	𗁍	𗁍	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=bau̱¹|SpaceAfter=No
+2	𗤹	𗤹	PROPN	PROPN	_	1	flat	_	Gloss=surname|LTranslit=ghu¹|SpaceAfter=No
+3	𘝕	𘝕	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ne̱²|SpaceAfter=No
+4	𗑫	𗑫	PROPN	PROPN	_	1	conj	_	Gloss=transliteration|LTranslit=bə̱¹|SpaceAfter=No
+5	𘔒	𘔒	PROPN	PROPN	_	4	flat	_	Gloss=surname|LTranslit=ne²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𘚦	𘚦	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ba²|SpaceAfter=No
+8	𗣑	𗣑	PROPN	PROPN	_	7	flat	_	Gloss=surname|LTranslit=du̱²|SpaceAfter=No
+9	𗯶	𗯶	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ma̱²|SpaceAfter=No
+10	𗨵	𗨵	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=kwəh¹|SpaceAfter=No
+11	𗣱	𗣱	PROPN	PROPN	_	10	flat	_	Gloss=cover, surname|LTranslit=dzih²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_033
+# text_lzh = ？？什兀罨，野隆床𠼪青。
+# text_en = Joror, Shyr, Ngwygha, Yrur, Chho, Zyrtshe.
+# text = 𘜈𘑼𗒅𗥺𗓧，𗒑𗂩𘜇𘉘𗓔。
+1	𘜈	𘜈	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=dẓao̱¹|SpaceAfter=No
+2	𘑼	𘑼	PROPN	PROPN	_	1	flat	_	Gloss=surname luo|LTranslit=ro̱r²|SpaceAfter=No
+3	𗒅	𗒅	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=rśər¹|SpaceAfter=No
+4	𗥺	𗥺	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=ŋŋwə̱¹|SpaceAfter=No
+5	𗓧	𗓧	PROPN	PROPN	_	4	flat	_	Gloss=surname|LTranslit=ġha̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗒑	𗒑	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=yə²|SpaceAfter=No
+8	𗂩	𗂩	PROPN	PROPN	_	7	flat	_	Gloss=surname|LTranslit=ru̱r¹|SpaceAfter=No
+9	𘜇	𘜇	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=tṣhao̱¹|SpaceAfter=No
+10	𘉘	𘉘	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=rzə̱r²|SpaceAfter=No
+11	𗓔	𗓔	PROPN	PROPN	_	10	flat	_	Gloss=surname|LTranslit=tshe¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_034
+# text_lzh = 拽稅坡叔蒼，良玉來臥利。
+# text_en = Ershwi, Phon, Shontshon, Lhon'gu, Le, Ngonrir.
+# text = 𗔹𗮖𗫃𘋺𗛹，𗹸𘕼𘅊𗒔𗎁。
+1	𗔹	𗔹	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=ryer¹|SpaceAfter=No
+2	𗮖	𗮖	PROPN	PROPN	_	1	flat	_	Gloss=surname|LTranslit=świ²|SpaceAfter=No
+3	𗫃	𗫃	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=pho̱ṃ¹|SpaceAfter=No
+4	𘋺	𘋺	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=śuo¹|SpaceAfter=No
+5	𗛹	𗛹	PROPN	PROPN	_	4	flat	_	Gloss=family-name component|LTranslit=tsho̱ṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗹸	𗹸	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=lhuo¹|SpaceAfter=No
+8	𘕼	𘕼	PROPN	PROPN	_	7	flat	_	Gloss=surname|LTranslit=gu²|SpaceAfter=No
+9	𘅊	𘅊	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=le̱¹|SpaceAfter=No
+10	𗒔	𗒔	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=goṃ²|SpaceAfter=No
+11	𗎁	𗎁	PROPN	PROPN	_	10	flat	_	Gloss=surname|LTranslit=rir²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_035
+# text_lzh = 魯贊藥格契，𠼪訛永勿泥。
+# text_en = Lutsan, On, Mikhe, Zwiswe, Ve, Vudi.
+# text = 𗥡𗤕𘉗𗢻𗫲，𗥚𗳩𗍾𗎯𘑻。
+1	𗥡	𗥡	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=lu̱²|SpaceAfter=No
+2	𗤕	𗤕	PROPN	PROPN	_	1	flat	_	Gloss=family-name component|LTranslit=tsa̱ṃ¹|SpaceAfter=No
+3	𘉗	𘉗	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=yuo¹|SpaceAfter=No
+4	𗢻	𗢻	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=mi̱²|SpaceAfter=No
+5	𗫲	𗫲	PROPN	PROPN	_	4	flat	_	Gloss=surname xie, qie|LTranslit=khe¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗥚	𗥚	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=zwih²|SpaceAfter=No
+8	𗳩	𗳩	PROPN	PROPN	_	7	flat	_	Gloss=surname|LTranslit=wo̱¹|SpaceAfter=No
+9	𗍾	𗍾	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ve²|SpaceAfter=No
+10	𗎯	𗎯	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=vu²|SpaceAfter=No
+11	𘑻	𘑻	PROPN	PROPN	_	10	flat	_	Gloss=surname|LTranslit=dih²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_036
+# text_lzh = 鋪主閼女斗，特吳五柳來。
+# text_en = Khechu, Ga, Mytew, Shonghu? / Dyghu?, Gu, Lewla.
+# text = 𗩙𘄀𗸟𗩫𗂓，𗣡𗍀𘛯𗑐𗒉。
+1	𗩙	𗩙	PROPN	PROPN	_	0	root	_	Gloss=surname pu, bu|LTranslit=phu̱¹|SpaceAfter=No
+2	𘄀	𘄀	PROPN	PROPN	_	1	flat	_	Gloss=surname zhu|LTranslit=tśu¹|SpaceAfter=No
+3	𗸟	𗸟	PROPN	PROPN	_	1	conj	_	Gloss=see 555 - surname ao|LTranslit=ŋġa̱¹|SpaceAfter=No
+4	𗩫	𗩫	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=mmə¹|SpaceAfter=No
+5	𗂓	𗂓	PROPN	PROPN	_	4	flat	_	Gloss=surname|LTranslit=ti̱w¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗣡	𗣡	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=thə²|SpaceAfter=No
+8	𗍀	𗍀	PROPN	PROPN	_	7	flat	_	Gloss=surname|LTranslit=ġhu̱²|SpaceAfter=No
+9	𘛯	𘛯	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ŋġu̱¹|SpaceAfter=No
+10	𗑐	𗑐	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=li̱w²|SpaceAfter=No
+11	𗒉	𗒉	PROPN	PROPN	_	10	flat	_	Gloss=surname lao, lou, la|LTranslit=la̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_037
+# text_lzh = 操𠼪小狗白，冷寧妙訛黑。
+# text_en = Tshazi; a white puppy; Lwyrde; Lu; black Va.
+# text = 𗯒𘂋𗃞𗗿𗴂，𗧇𗿿𗏥𘎧𗰞。
+1	𗯒	𗯒	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=tsha̱²|SpaceAfter=No
+2	𘂋	𘂋	PROPN	PROPN	_	1	flat	_	Gloss=surname|LTranslit=zi̱²|SpaceAfter=No
+3	𗃞	𗃞	NOUN	NOUN	_	4	compound	_	Gloss=puppy|LTranslit=qə̱¹|SpaceAfter=No
+4	𗗿	𗗿	NOUN	NOUN	_	1	conj	_	Gloss=dog|LTranslit=ta̱¹|SpaceAfter=No
+5	𗴂	𗴂	ADJ	ADJ	_	4	amod	_	Gloss=white|LTranslit=phao̱ṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗧇	𗧇	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=rlwə̱r²|SpaceAfter=No
+8	𗿿	𗿿	PROPN	PROPN	_	7	flat	_	Gloss=family-name component|LTranslit=de¹|SpaceAfter=No
+9	𗏥	𗏥	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=nllu²|SpaceAfter=No
+10	𘎧	𘎧	PROPN	PROPN	_	1	conj	_	Gloss=transliteration|LTranslit=vwa̱¹|SpaceAfter=No
+11	𗰞	𗰞	ADJ	ADJ	_	10	amod	_	Gloss=dark; black|LTranslit=naw¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_038
+# text_lzh = 桑羅耨阿香，播杯乃兒童。
+# text_en = Solwo, De and Ahon; Babi, Dew and a child.
+# text = 𗦗𗰦𗹿𗥼𗐐，𘄍𘇜𗹻𘖌𘁛。
+1	𗦗	𗦗	PROPN	PROPN	_	0	root	_	Gloss=family-name component|LTranslit=so̱²|SpaceAfter=No
+2	𗰦	𗰦	PROPN	PROPN	_	1	flat	_	Gloss=family-name component|LTranslit=lwo̱¹|SpaceAfter=No
+3	𗹿	𗹿	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=de̱¹|SpaceAfter=No
+4	𗥼	𗥼	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=a¹|SpaceAfter=No
+5	𗐐	𗐐	PROPN	PROPN	_	4	flat	_	Gloss=family-name component|LTranslit=hoṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𘄍	𘄍	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ba̱²|SpaceAfter=No
+8	𘇜	𘇜	PROPN	PROPN	_	7	flat	_	Gloss=surname|LTranslit=bi̱²|SpaceAfter=No
+9	𗹻	𗹻	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=di̱w¹|SpaceAfter=No
+10	𘖌	𘖌	NOUN	NOUN	_	11	compound	_	Gloss=child, lad|LTranslit=mə²|SpaceAfter=No
+11	𘁛	𘁛	NOUN	NOUN	_	1	conj	_	Gloss=children|LTranslit=zəh¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_039
+# text_lzh = 彌藥勇健行，契丹步履緩。
+# text_en = The brave and strong Tangut (Minya) go on parade; The Khitan walk slowly.
+# text = 𗼎𗾧𗹡𗄎𘕂，𗚷𗟓𗭞𗄖𘙊。
+1	𗼎	𗼎	NOUN	NOUN	_	2	compound	_	Gloss=surname mi 弥, 弭|LTranslit=mə²|SpaceAfter=No
+2	𗾧	𗾧	NOUN	NOUN	_	5	nsubj	_	Gloss=surname|LTranslit=naw²|SpaceAfter=No
+3	𗹡	𗹡	ADJ	ADJ	_	4	compound	_	Gloss=brave, courageous|LTranslit=rkir¹|SpaceAfter=No
+4	𗄎	𗄎	ADJ	ADJ	_	2	amod	_	Gloss=brave|LTranslit=llih²|SpaceAfter=No
+5	𘕂	𘕂	VERB	VERB	_	0	root	_	Gloss=go, parade|LTranslit=dźe¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗚷	𗚷	NOUN	NOUN	_	8	compound	_	Gloss=surname|LTranslit=tśhə¹|SpaceAfter=No
+8	𗟓	𗟓	NOUN	NOUN	_	10	nsubj	_	Gloss=a transliteration - dan|LTranslit=ta̱ṃ¹|SpaceAfter=No
+9	𗭞	𗭞	NOUN	NOUN	_	10	obl	_	Gloss=step, pace|LTranslit=bi²|SpaceAfter=No
+10	𗄖	𗄖	VERB	VERB	_	5	parataxis	_	Gloss=go|LTranslit=dźa?|SpaceAfter=No
+11	𘙊	𘙊	ADV	ADV	_	10	advmod	_	Gloss=slowly|LTranslit=llwi̱h²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_040
+# text_lzh = 羌多敬佛僧，漢皆愛俗文。
+# text_en = Many Tibetans revere the Buddha and the monastic community; the Chinese all delight in secular writings.
+# text = 𘐀𘜗𗢳𗗆𗴢，𘂜𗄊𗪙𘝞𘟠。
+1	𘐀	𘐀	NOUN	NOUN	_	5	nsubj	_	Gloss=Tibetan|LTranslit=phə̱¹|SpaceAfter=No
+2	𘜗	𘜗	ADJ	ADJ	_	1	amod	_	Gloss=many, more|LTranslit=mma²|SpaceAfter=No
+3	𗢳	𗢳	NOUN	NOUN	_	5	obj	_	Gloss=Buddha|LTranslit=tha̱¹|SpaceAfter=No
+4	𗗆	𗗆	NOUN	NOUN	_	3	conj	_	Gloss=Buddhist monk|LTranslit=si̱ṃ¹|SpaceAfter=No
+5	𗴢	𗴢	VERB	VERB	_	0	root	_	Gloss=respect, revere|LTranslit=mbu¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘂜	𘂜	NOUN	NOUN	_	11	nsubj	_	Gloss=Han (surname)|LTranslit=rza̱r¹|SpaceAfter=No
+8	𗄊	𗄊	ADV	ADV	_	11	advmod	_	Gloss=all|LTranslit=zi²|SpaceAfter=No
+9	𗪙	𗪙	ADJ	ADJ	_	10	amod	_	Gloss=vulgar|LTranslit=rmu̱r¹|SpaceAfter=No
+10	𘝞	𘝞	NOUN	NOUN	_	11	obj	_	Gloss=writing|LTranslit=rywər²|SpaceAfter=No
+11	𘟠	𘟠	VERB	VERB	_	5	parataxis	_	Gloss=love, like|LTranslit=dzu̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_041
+# text_lzh = 回鶻飲乳漿，山訛嗜蕎餅。
+# text_en = The Uyghur drink whey, The Shan-O are addicted to buckwheat cakes.
+# text = 𗬋𗬊𗌙𗤰𗋁，𗄽𗱀𘌄𗦿𗠼。
+1	𗬋	𗬋	NOUN	NOUN	_	2	compound	_	Gloss=surname|LTranslit=ġhwe̱¹|SpaceAfter=No
+2	𗬊	𗬊	NOUN	NOUN	_	5	nsubj	_	Gloss=surname|LTranslit=ġhwə̱¹|SpaceAfter=No
+3	𗌙	𗌙	NOUN	NOUN	_	4	compound	_	Gloss=milk|LTranslit=lhu¹|SpaceAfter=No
+4	𗤰	𗤰	NOUN	NOUN	_	5	obj	_	Gloss=vinegar; sour|LTranslit=rtśhwər²|SpaceAfter=No
+5	𗋁	𗋁	VERB	VERB	_	0	root	_	Gloss=drink|LTranslit=de²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗄽	𗄽	NOUN	NOUN	_	8	compound	_	Gloss=hill, mountain|LTranslit=ṣaa̱ṃ¹|SpaceAfter=No
+8	𗱀	𗱀	NOUN	NOUN	_	11	nsubj	_	Gloss=host, seller, master|LTranslit=wo̱¹|SpaceAfter=No
+9	𘌄	𘌄	NOUN	NOUN	_	10	compound	_	Gloss=buckwheat|LTranslit=ġho̱ṃ¹|SpaceAfter=No
+10	𗦿	𗦿	NOUN	NOUN	_	11	obj	_	Gloss=cake|LTranslit=peṃ¹|SpaceAfter=No
+11	𗠼	𗠼	VERB	VERB	_	5	parataxis	_	Gloss=tasty, hobby|LTranslit=nlle²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_042
+# text_lzh = 張王任鐘季，李趙劉黎夏。
+# text_en = Chon, Von, Zhin, Chon, Kwi, Li, Chhew, Lew, Li, Ha.
+# text = 𘑲𗷮𗕌𗤛𘅧，𘝾𘕹𘛫𘄊𘒂。
+1	𘑲	𘑲	PROPN	PROPN	_	0	root	_	Gloss=surname|LTranslit=tśoṃ¹|SpaceAfter=No
+2	𗷮	𗷮	PROPN	PROPN	_	1	conj	_	Gloss=surname - wang|LTranslit=vwo̱ṃ¹|SpaceAfter=No
+3	𗕌	𗕌	PROPN	PROPN	_	1	conj	_	Gloss=surname - ren|LTranslit=źiṃ¹|SpaceAfter=No
+4	𗤛	𗤛	PROPN	PROPN	_	1	conj	_	Gloss=surname zhong, zhang|LTranslit=tśoṃ¹|SpaceAfter=No
+5	𘅧	𘅧	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=kwi¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𘝾	𘝾	PROPN	PROPN	_	1	conj	_	Gloss=surname li|LTranslit=li²|SpaceAfter=No
+8	𘕹	𘕹	PROPN	PROPN	_	1	conj	_	Gloss=surname zhao 趙, 兆|LTranslit=tśhiw¹|SpaceAfter=No
+9	𘛫	𘛫	PROPN	PROPN	_	1	conj	_	Gloss=transliteration liu|LTranslit=liw¹|SpaceAfter=No
+10	𘄊	𘄊	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=li¹|SpaceAfter=No
+11	𘒂	𘒂	PROPN	PROPN	_	1	conj	_	Gloss=transliteration xia, xiao|LTranslit=haa̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_043
+# text_lzh = 田狄褚唐秦，溫武邢袁枝。
+# text_en = Then, Thi, Chhu, Thon, Tshin, Vin, U, He, Ghwan, Chi.
+# text = 𘄱𗶩𗳷𗁬𗣭，𗩇𘈫𗵸𗤩𗶃。
+1	𘄱	𘄱	PROPN	PROPN	_	0	root	_	Gloss=surname tian|LTranslit=theṃ¹|SpaceAfter=No
+2	𗶩	𗶩	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=thi²|SpaceAfter=No
+3	𗳷	𗳷	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=tṣhau̱h¹|SpaceAfter=No
+4	𗁬	𗁬	PROPN	PROPN	_	1	conj	_	Gloss=surname tang|LTranslit=tho̱ṃ¹|SpaceAfter=No
+5	𗣭	𗣭	PROPN	PROPN	_	1	conj	_	Gloss=surname; Qin|LTranslit=tshiṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗩇	𗩇	PROPN	PROPN	_	1	conj	_	Gloss=surname wen|LTranslit=vwi̱ṃ¹|SpaceAfter=No
+8	𘈫	𘈫	PROPN	PROPN	_	1	conj	_	Gloss=surname wu|LTranslit=wu̱²|SpaceAfter=No
+9	𗵸	𗵸	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=he¹|SpaceAfter=No
+10	𗤩	𗤩	PROPN	PROPN	_	1	conj	_	Gloss=surname yuan|LTranslit=ghwaṃ¹|SpaceAfter=No
+11	𗶃	𗶃	PROPN	PROPN	_	1	conj	_	Gloss=transliteration zhi|LTranslit=tśi²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_044
+# text_lzh = 金嚴陶蕭甄，胡白邵封崔。
+# text_en = Kin, Gin, Tha, Sew, Chi, Hu, Phe, Shew, Hwin, Tshwe.
+# text = 𗷭𗷲𗁬𗼽𗑃，𗶡𗥻𗱭𗞖𘐤。
+1	𗷭	𗷭	PROPN	PROPN	_	0	root	_	Gloss=surname - jin|LTranslit=kiṃ¹|SpaceAfter=No
+2	𗷲	𗷲	PROPN	PROPN	_	1	conj	_	Gloss=surname, transliteration yin, yan|LTranslit=giṃ¹|SpaceAfter=No
+3	𗁬	𗁬	PROPN	PROPN	_	1	conj	_	Gloss=surname tang|LTranslit=tho̱ṃ¹|SpaceAfter=No
+4	𗼽	𗼽	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=si̱w²|SpaceAfter=No
+5	𗑃	𗑃	PROPN	PROPN	_	1	conj	_	Gloss=transliteration - zheng|LTranslit=tśiṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗶡	𗶡	PROPN	PROPN	_	1	conj	_	Gloss=transliteration hu|LTranslit=hu̱¹|SpaceAfter=No
+8	𗥻	𗥻	PROPN	PROPN	_	1	conj	_	Gloss=surname bai 白|LTranslit=phai̱¹|SpaceAfter=No
+9	𗱭	𗱭	PROPN	PROPN	_	1	conj	_	Gloss=transliteration shou, shao, xiu, zhao|LTranslit=śiw²|SpaceAfter=No
+10	𗞖	𗞖	PROPN	PROPN	_	1	conj	_	Gloss=place name - fen|LTranslit=fiṃ¹|SpaceAfter=No
+11	𘐤	𘐤	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=tshwe̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_045
+# text_lzh = 息傳范廉羅，司段薄徐婁。
+# text_en = Si, Chhwan, Hwan, Len, Lo, Sy, Thwan, Pu (Pho?), Su, Lew.
+# text = 𗜫𗊧𗏆𘍑𗓽，𗬐𗌔𘀏𗍏𗜪。
+1	𗜫	𗜫	PROPN	PROPN	_	0	root	_	Gloss=family-name component|LTranslit=si¹|SpaceAfter=No
+2	𗊧	𗊧	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=tśhwaṃ¹|SpaceAfter=No
+3	𗏆	𗏆	PROPN	PROPN	_	1	conj	_	Gloss=transliteration; Sanskrit|LTranslit=hwaa̱ṃ¹|SpaceAfter=No
+4	𘍑	𘍑	PROPN	PROPN	_	1	conj	_	Gloss=transliteration lin, ling|LTranslit=leṃ¹|SpaceAfter=No
+5	𗓽	𗓽	PROPN	PROPN	_	1	conj	_	Gloss=transliteration; (sound) lang|LTranslit=lo̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗬐	𗬐	PROPN	PROPN	_	1	conj	_	Gloss=transliteration si, shi|LTranslit=sə̱¹|SpaceAfter=No
+8	𗌔	𗌔	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=thwa̱ṃ²|SpaceAfter=No
+9	𘀏	𘀏	PROPN	PROPN	_	1	conj	_	Gloss=surname - bu|LTranslit=pu̱¹|SpaceAfter=No
+10	𗍏	𗍏	PROPN	PROPN	_	1	conj	_	Gloss=transliteration su, xu|LTranslit=su²|SpaceAfter=No
+11	𗜪	𗜪	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=li̱w¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_046
+# text_lzh = 江南蔡子高，羊鞠錢伯萬。
+# text_en = Kon, Nan, Tshe, Tsy, Kew, Yon, Ku, Tshen, Pi, Van.
+# text = 𗽕𗽮𗑰𘕘𗣛，𗭯𗕾𗂎𘌜𗩩。
+1	𗽕	𗽕	PROPN	PROPN	_	0	root	_	Gloss=family-name component|LTranslit=qao̱ṃ²|SpaceAfter=No
+2	𗽮	𗽮	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=na̱¹|SpaceAfter=No
+3	𗑰	𗑰	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=tshe̱¹|SpaceAfter=No
+4	𘕘	𘕘	PROPN	PROPN	_	1	conj	_	Gloss=transliteration zi|LTranslit=tsə̱¹|SpaceAfter=No
+5	𗣛	𗣛	PROPN	PROPN	_	1	conj	_	Gloss=surname Gao|LTranslit=qi̱w¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗭯	𗭯	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=yoṃ¹|SpaceAfter=No
+8	𗕾	𗕾	PROPN	PROPN	_	1	conj	_	Gloss=surname ju, jiao; placename|LTranslit=ku¹|SpaceAfter=No
+9	𗂎	𗂎	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=tsheṃ²|SpaceAfter=No
+10	𘌜	𘌜	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=pai̱¹|SpaceAfter=No
+11	𗩩	𗩩	PROPN	PROPN	_	1	conj	_	Gloss=transliteration|LTranslit=vaṃ²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_047
+# text_lzh = 董隋賈迺卓，韓石方穆回。
+# text_en = Tun, Wei, Jia, Nai, Zhuo, Han, Shi, Feng/Fang/Xiang, Mu, Hui.
+# text = 𗌃𗣟𗗧𗃠𗰍，𘂦𗫍𗼵𗽰𗦃。
+1	𗌃	𗌃	PROPN	PROPN	_	0	root	_	Gloss=family-name component|LTranslit=tu̱ṃh¹|SpaceAfter=No
+2	𗣟	𗣟	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=rver¹|SpaceAfter=No
+3	𗗧	𗗧	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=qaa̱¹|SpaceAfter=No
+4	𗃠	𗃠	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=nne̱²|SpaceAfter=No
+5	𗰍	𗰍	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=dẓai̱w¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𘂦	𘂦	PROPN	PROPN	_	1	conj	_	Gloss=transliteration|LTranslit=ha̱ṃ¹|SpaceAfter=No
+8	𗫍	𗫍	PROPN	PROPN	_	1	conj	_	Gloss=transliteration - shi|LTranslit=śi¹|SpaceAfter=No
+9	𗼵	𗼵	PROPN	PROPN	_	1	conj	_	Gloss=transliteration fang|LTranslit=hoṃ²|SpaceAfter=No
+10	𗽰	𗽰	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=mbu̱²|SpaceAfter=No
+11	𗦃	𗦃	PROPN	PROPN	_	1	conj	_	Gloss=surname hui|LTranslit=hwe̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_048
+# text_lzh = 解周燕商龔，何傅兒奚德。
+# text_en = Xie, Zhou, Yan, Shang/Chang, Gong/Jiang, He, Fu, Er, Xi, De.
+# text = 𗺁𗉔𘓾𘊇𗌵，𗰂𗥑𗄋𘍨𗷌。
+1	𗺁	𗺁	PROPN	PROPN	_	0	root	_	Gloss=surname - hao|LTranslit=hae̱ṃ²|SpaceAfter=No
+2	𗉔	𗉔	PROPN	PROPN	_	1	conj	_	Gloss=transliteration - zhou, zhao|LTranslit=tśiw¹|SpaceAfter=No
+3	𘓾	𘓾	PROPN	PROPN	_	1	conj	_	Gloss=surname yan|LTranslit=yaṃ¹|SpaceAfter=No
+4	𘊇	𘊇	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=śoṃ¹|SpaceAfter=No
+5	𗌵	𗌵	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=koṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗰂	𗰂	PROPN	PROPN	_	1	conj	_	Gloss=transliteration huo, he, huang|LTranslit=ho̱²|SpaceAfter=No
+8	𗥑	𗥑	PROPN	PROPN	_	1	conj	_	Gloss=surname fu|LTranslit=hu̱¹|SpaceAfter=No
+9	𗄋	𗄋	PROPN	PROPN	_	1	conj	_	Gloss=transliteration er|LTranslit=źi¹|SpaceAfter=No
+10	𘍨	𘍨	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=hi¹|SpaceAfter=No
+11	𗷌	𗷌	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=ti̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_049
+# text_lzh = 耿郭君邱鐵，史申嵇孫合。
+# text_en = Geng, Guo, Jun, Qiu, Tie, Shi, Shen, Ji, Sun/Song, He.
+# text = 𗑌𘝻𗑪𗴼𗇊，𘏸𗨝𘎫𗐾𗊡。
+1	𗑌	𗑌	PROPN	PROPN	_	0	root	_	Gloss=family-name component|LTranslit=qae̱¹|SpaceAfter=No
+2	𘝻	𘝻	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=qwo̱¹|SpaceAfter=No
+3	𗑪	𗑪	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=kwiṃ¹|SpaceAfter=No
+4	𗴼	𗴼	PROPN	PROPN	_	1	conj	_	Gloss=transliteration|LTranslit=khiw²|SpaceAfter=No
+5	𗇊	𗇊	PROPN	PROPN	_	1	conj	_	Gloss=transliteration ding, ting, die|LTranslit=the²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𘏸	𘏸	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=ṣaə̱¹|SpaceAfter=No
+8	𗨝	𗨝	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=śiṃ¹|SpaceAfter=No
+9	𘎫	𘎫	PROPN	PROPN	_	1	conj	_	Gloss=transliteration - ji|LTranslit=ki¹|SpaceAfter=No
+10	𗐾	𗐾	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=swi̱ṃ¹|SpaceAfter=No
+11	𗊡	𗊡	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ha̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_050
+# text_lzh = 曹陸倪蘇姚，渾酒和殷陳。
+# text_en = Cao, Lu, Ni, Su, Yao, Hui, Jiu, He, Yin, Chen.
+# text = 𗊛𗚿𗤡𗫐𘝗，𘟒𗜀𗊺𘃻𘔜。
+1	𗊛	𗊛	PROPN	PROPN	_	0	root	_	Gloss=transliteration|LTranslit=tshi̱w¹|SpaceAfter=No
+2	𗚿	𗚿	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=liw²|SpaceAfter=No
+3	𗤡	𗤡	PROPN	PROPN	_	1	conj	_	Gloss=surname yi 義|LTranslit=ŋgi¹|SpaceAfter=No
+4	𗫐	𗫐	PROPN	PROPN	_	1	conj	_	Gloss=surname - su|LTranslit=su̱¹|SpaceAfter=No
+5	𘝗	𘝗	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=yiw¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𘟒	𘟒	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=hi̱²|SpaceAfter=No
+8	𗜀	𗜀	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=tsi̱w¹|SpaceAfter=No
+9	𗊺	𗊺	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ha̱²|SpaceAfter=No
+10	𘃻	𘃻	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=yiṃ¹|SpaceAfter=No
+11	𘔜	𘔜	PROPN	PROPN	_	1	conj	_	Gloss=surname - chen|LTranslit=tśhiṃ¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_051
+# text_lzh = 牛杨孟杜家，吕马杞不华。
+# text_en = Niu, Yang, Meng, Du, Jia, Lü, Ma, Qi, Bu, Hua.
+# text = 𗒫𗭴𗪨𘊴𗋖，𘚥𘓣𗒯𗦵𗨍。
+1	𗒫	𗒫	PROPN	PROPN	_	0	root	_	Gloss=transliteration - niu|LTranslit=ŋgiw¹|SpaceAfter=No
+2	𗭴	𗭴	PROPN	PROPN	_	1	conj	_	Gloss=surname yang|LTranslit=yoṃ¹|SpaceAfter=No
+3	𗪨	𗪨	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=mae̱²|SpaceAfter=No
+4	𘊴	𘊴	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=thu̱¹|SpaceAfter=No
+5	𗋖	𗋖	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=qaa̱²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𘚥	𘚥	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=lu²|SpaceAfter=No
+8	𘓣	𘓣	PROPN	PROPN	_	1	conj	_	Gloss=surname ma|LTranslit=mbaa̱²|SpaceAfter=No
+9	𗒯	𗒯	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=khi¹|SpaceAfter=No
+10	𗦵	𗦵	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=pə̱¹|SpaceAfter=No
+11	𗨍	𗨍	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=hwaa̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_052
+# text_lzh = 寇婴宗许虞，韦翟权薛安。
+# text_en = Kou, Yi(ng?), Zong, Jiang, Yu, Wei, Zhai, Quan, Xue, An.
+# text = 𗽭𗱒𗜰𗾶𗘼，𗳟𗳶𗓷𘑣𗐹。
+1	𗽭	𗽭	PROPN	PROPN	_	0	root	_	Gloss=family-name component|LTranslit=qhi̱w²|SpaceAfter=No
+2	𗱒	𗱒	PROPN	PROPN	_	1	conj	_	Gloss=place name|LTranslit=ŋġae̱¹|SpaceAfter=No
+3	𗜰	𗜰	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=tsu̱ṃ¹|SpaceAfter=No
+4	𗾶	𗾶	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=hu¹|SpaceAfter=No
+5	𗘼	𗘼	PROPN	PROPN	_	1	conj	_	Gloss=transliteration|LTranslit=ŋgu¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗳟	𗳟	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=vwe̱ṃ¹|SpaceAfter=No
+8	𗳶	𗳶	PROPN	PROPN	_	1	conj	_	Gloss=surname, transliteration|LTranslit=tṣhai̱¹|SpaceAfter=No
+9	𗓷	𗓷	PROPN	PROPN	_	1	conj	_	Gloss=surname qun|LTranslit=khwaṃ¹|SpaceAfter=No
+10	𘑣	𘑣	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=se²|SpaceAfter=No
+11	𗐹	𗐹	PROPN	PROPN	_	1	conj	_	Gloss=surname; (sound) an|LTranslit=a̱ṃ¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_053
+# text_lzh = 吴九邹聂丁，侯窦左糜潘。
+# text_en = Wu, Jiu, Zou, Nie and Ding; Hou, Dou, Zuo, Mi and Pan.
+# text = 𘅰𘃳𗟤𗬭𗊄，𗺹𗁪𗰹𗳣𗦺。
+1	𘅰	𘅰	PROPN	PROPN	_	0	root	_	Gloss=surname 吴|LTranslit=ġhu̱¹|SpaceAfter=No
+2	𘃳	𘃳	PROPN	PROPN	_	1	conj	_	Gloss=transliteration|LTranslit=kiw¹|SpaceAfter=No
+3	𗟤	𗟤	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=tṣai̱w¹|SpaceAfter=No
+4	𗬭	𗬭	PROPN	PROPN	_	1	conj	_	Gloss=surname|LTranslit=ndźa²|SpaceAfter=No
+5	𗊄	𗊄	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=teṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗺹	𗺹	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=hi̱w¹|SpaceAfter=No
+8	𗁪	𗁪	PROPN	PROPN	_	1	conj	_	Gloss=transliteration dou|LTranslit=thi̱w²|SpaceAfter=No
+9	𗰹	𗰹	PROPN	PROPN	_	1	conj	_	Gloss=surname zuo, cuo 左, 撮|LTranslit=tso̱ṃ²|SpaceAfter=No
+10	𗳣	𗳣	PROPN	PROPN	_	1	conj	_	Gloss=family-name component|LTranslit=mbi²|SpaceAfter=No
+11	𗦺	𗦺	PROPN	PROPN	_	1	conj	_	Gloss=surname pan, ba 盤, 潘, 跋|LTranslit=pha̱ṃ¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_054
+# text_lzh = 为婚是旧仪，亲戚从今非。
+# text_en = Marriage is an old ceremony; from now on they are not close kin.
+# text = 𘄋𘗧𗖏𗨤𘟂，𗶚𗼍𘖏𗩹𗅔。
+1	𘄋	𘄋	NOUN	NOUN	_	2	compound	_	Gloss=marry|LTranslit=ghə¹|SpaceAfter=No
+2	𘗧	𘗧	NOUN	NOUN	_	4	nsubj	_	Gloss=marriage|LTranslit=zwih¹|SpaceAfter=No
+3	𗖏	𗖏	ADJ	ADJ	_	4	amod	_	Gloss=former times|LTranslit=nwo²|SpaceAfter=No
+4	𗨤	𗨤	NOUN	NOUN	_	0	root	_	Gloss=ceremony|LTranslit=dzo²|SpaceAfter=No
+5	𘟂	𘟂	AUX	AUX	_	4	cop	_	Gloss=right; to be (LFW08)|LTranslit=ŋwu̱²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	4	punct	_	Orig=_|SpaceAfter=No
+7	𗶚	𗶚	NOUN	NOUN	_	8	compound	_	Gloss=relation; near|LTranslit=ne¹|SpaceAfter=No
+8	𗼍	𗼍	NOUN	NOUN	_	4	parataxis	_	Gloss=close kin|LTranslit=nsa̱¹|SpaceAfter=No
+9	𘖏	𘖏	ADV	ADV	ExtPos=ADV	8	advmod	_	Gloss=now, this moment|LTranslit=mə¹|SpaceAfter=No
+10	𗩹	𗩹	ADV	ADV	_	9	fixed	_	Gloss=now, this moment|LTranslit=yi¹|SpaceAfter=No
+11	𗅔	𗅔	AUX	AUX	Polarity=Neg	8	cop	_	Gloss=be not|LTranslit=naw²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	4	punct	_	Orig=_
+
+# sent_id = golden_guide_055
+# text_lzh = 媒人奉承美，集体问姿容。
+# text_en = Matchmakers offer flattering words; together they ask about a good appearance.
+# text = 𗦡𗷾𗣃𘒥𗷇，𘁶𗜌𗩨𘄽𗤄。
+1	𗦡	𗦡	NOUN	NOUN	_	2	compound	_	Gloss=kinsfolk|LTranslit=yoṃ²|SpaceAfter=No
+2	𗷾	𗷾	NOUN	NOUN	_	5	nsubj	_	Gloss=wait upon|LTranslit=lleh¹|SpaceAfter=No
+3	𗣃	𗣃	NOUN	NOUN	_	5	obj	_	Gloss=word, phrase|LTranslit=gwi²|SpaceAfter=No
+4	𘒥	𘒥	VERB	VERB	_	5	compound	_	Gloss=flatter|LTranslit=mphə¹|SpaceAfter=No
+5	𗷇	𗷇	VERB	VERB	_	0	root	_	Gloss=flatter, fawn|LTranslit=mphi²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘁶	𘁶	ADV	ADV	_	8	compound	_	Gloss=together (component)|LTranslit=dzə¹|SpaceAfter=No
+8	𗜌	𗜌	ADV	ADV	_	11	advmod	_	Gloss=together (component)|LTranslit=?|SpaceAfter=No
+9	𗩨	𗩨	NOUN	NOUN	_	11	obj	_	Gloss=colour|LTranslit=tsə̱h¹|SpaceAfter=No
+10	𘄽	𘄽	ADJ	ADJ	_	9	amod	_	Gloss=good, kind|LTranslit=ŋa̱h²|SpaceAfter=No
+11	𗤄	𗤄	VERB	VERB	_	5	parataxis	_	Gloss=ask, inquire|LTranslit=ryər¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_056
+# text_lzh = 贫富福高低，吃穿处处至。
+# text_en = The fortunes of the poor and rich are high or low; food and clothing reach every place.
+# text = 𘔫𗴽𗼕𘋟𘋻，𗁜𗍂𗄑𘋩𗫡。
+1	𘔫	𘔫	NOUN	NOUN	_	3	nmod	_	Gloss=poor; needy; impoverished|LTranslit=llu̱h²|SpaceAfter=No
+2	𗴽	𗴽	NOUN	NOUN	_	1	conj	_	Gloss=rich|LTranslit=loṃ?|SpaceAfter=No
+3	𗼕	𗼕	NOUN	NOUN	_	4	nsubj	_	Gloss=good fortune|LTranslit=lo¹|SpaceAfter=No
+4	𘋟	𘋟	ADJ	ADJ	_	0	root	_	Gloss=high|LTranslit=ri̱wr²|SpaceAfter=No
+5	𘋻	𘋻	ADJ	ADJ	_	4	conj	_	Gloss=low|LTranslit=ẓau̱²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	4	punct	_	Orig=_|SpaceAfter=No
+7	𗁜	𗁜	NOUN	NOUN	_	11	nsubj	_	Gloss=food|LTranslit=rvor¹|SpaceAfter=No
+8	𗍂	𗍂	NOUN	NOUN	_	7	conj	_	Gloss=clothing|LTranslit=nwe¹|SpaceAfter=No
+9	𗄑	𗄑	PRON	PRON	PronType=Tot	11	obl	_	Gloss=every|LTranslit=rŋo̱ṃr²|SpaceAfter=No
+10	𘋩	𘋩	ADP	ADP	_	9	case	_	Gloss=allative particle to; in|LTranslit=do̱²|SpaceAfter=No
+11	𗫡	𗫡	VERB	VERB	_	4	parataxis	_	Gloss=arrive|LTranslit=nə²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	4	punct	_	Orig=_
+
+# sent_id = golden_guide_057
+# text_lzh = 民庶男女混，衣食己方谋。
+# text_en = Common people, men and women, mingle; each must exert themselves for food and clothing.
+# text = 𗚉𘛢𗾖𗡸𗋅，𗡄𘋳𘝵𗯩𘋦。
+1	𗚉	𗚉	NOUN	NOUN	_	2	compound	_	Gloss=people, person, man|LTranslit=yu²|SpaceAfter=No
+2	𘛢	𘛢	NOUN	NOUN	_	5	nsubj	_	Gloss=soldier, private, person; RHS change to malace in LFW2008|LTranslit=rmer¹|SpaceAfter=No
+3	𗾖	𗾖	NOUN	NOUN	_	2	conj	_	Gloss=man, male|LTranslit=rgor¹|SpaceAfter=No
+4	𗡸	𗡸	NOUN	NOUN	_	2	conj	_	Gloss=son's wife; woman|LTranslit=si²|SpaceAfter=No
+5	𗋅	𗋅	VERB	VERB	_	0	root	_	Gloss=mix, blend|LTranslit=lwu̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗡄	𗡄	NOUN	NOUN	_	11	obj	_	Gloss=diet, drink, eat, food|LTranslit=dzi²|SpaceAfter=No
+8	𘋳	𘋳	NOUN	NOUN	_	7	conj	_	Gloss=clothing, clothes, garment|LTranslit=gwi²|SpaceAfter=No
+9	𘝵	𘝵	PRON	PRON	PronType=Prs|Reflex=Yes	11	nsubj	_	Gloss=self, oneself (reflexive pronoun)|LTranslit=ye¹|SpaceAfter=No
+10	𗯩	𗯩	ADV	ADV	_	11	advmod	_	Gloss=each|LTranslit=twu̱h¹|SpaceAfter=No
+11	𘋦	𘋦	VERB	VERB	_	5	parataxis	_	Gloss=exert (oneself)|LTranslit=nẓaa̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_058
+# text_lzh = 爹爹子孙颂，娘娘女妹惜。
+# text_en = Fathers praise sons and grandsons; mothers cherish daughters and younger sisters.
+# text = 𗴟𗐎𘄄𘃾𗖍，𗴺𘖖𗕪𗧎𘇒。
+1	𗴟	𗴟	NOUN	NOUN	_	2	compound	_	Gloss=father|LTranslit=pa¹|SpaceAfter=No
+2	𗐎	𗐎	NOUN	NOUN	_	5	nsubj	_	Gloss=father|LTranslit=pə¹|SpaceAfter=No
+3	𘄄	𘄄	NOUN	NOUN	_	5	obj	_	Gloss=son|LTranslit=zi¹|SpaceAfter=No
+4	𘃾	𘃾	NOUN	NOUN	_	3	conj	_	Gloss=grandson|LTranslit=lhə¹|SpaceAfter=No
+5	𗖍	𗖍	VERB	VERB	_	0	root	_	Gloss=praise|LTranslit=nlla¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗴺	𗴺	NOUN	NOUN	_	8	compound	_	Gloss=mother|LTranslit=ma¹|SpaceAfter=No
+8	𘖖	𘖖	NOUN	NOUN	_	11	nsubj	_	Gloss=mother|LTranslit=mə¹|SpaceAfter=No
+9	𗕪	𗕪	NOUN	NOUN	_	11	obj	_	Gloss=daughter|LTranslit=meh¹|SpaceAfter=No
+10	𗧎	𗧎	NOUN	NOUN	_	9	conj	_	Gloss=sister|LTranslit=qae̱h¹|SpaceAfter=No
+11	𘇒	𘇒	VERB	VERB	_	5	parataxis	_	Gloss=cherish, treasure; favourite|LTranslit=rvwai̱r¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_059
+# text_lzh = 迎媳婆母安，得婿岳公喜。
+# text_en = On welcoming a daughter-in-law, the mother-in-law is at peace; on obtaining a son-in-law, the father-in-law rejoices.
+# text = 𗃆𘔯𘊻𗓢𘗕，𗑇𗀇𗓉𗵑𗖭。
+1	𗃆	𗃆	NOUN	NOUN	_	2	obj	_	Gloss=son's wife|LTranslit=ryar¹|SpaceAfter=No
+2	𘔯	𘔯	VERB	VERB	_	5	advcl	_	Gloss=greet|LTranslit=ŋqhau̱¹|SpaceAfter=No
+3	𘊻	𘊻	NOUN	NOUN	_	4	compound	_	Gloss=husband's mother, wife's mother|LTranslit=nə¹|SpaceAfter=No
+4	𗓢	𗓢	NOUN	NOUN	_	5	nsubj	_	Gloss=mother-in-law|LTranslit=və¹|SpaceAfter=No
+5	𘗕	𘗕	ADJ	ADJ	_	0	root	_	Gloss=be at peace|LTranslit=rẓae̱r²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗑇	𗑇	NOUN	NOUN	_	8	obj	_	Gloss=son-in-law, husband|LTranslit=ma̱h¹|SpaceAfter=No
+8	𗀇	𗀇	VERB	VERB	_	11	advcl	_	Gloss=obtain|LTranslit=goṃ¹|SpaceAfter=No
+9	𗓉	𗓉	NOUN	NOUN	_	10	compound	_	Gloss=father-in-law|LTranslit=kə¹|SpaceAfter=No
+10	𗵑	𗵑	NOUN	NOUN	_	11	nsubj	_	Gloss=ancestors|LTranslit=wo̱¹|SpaceAfter=No
+11	𗖭	𗖭	ADJ	ADJ	_	5	parataxis	_	Gloss=happy|LTranslit=nnu²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_060
+# text_lzh = 门下妇人知，外情夫君管。
+# text_en = Women know the affairs within the household; husbands manage matters outside.
+# text = 𘗠𗯴𘓐𗿦𗄻，𗞝𘒣𗔒𗪯𗋳。
+1	𘗠	𘗠	NOUN	NOUN	_	5	obl	_	Gloss=door, gate, room|LTranslit=ġha̱¹|SpaceAfter=No
+2	𗯴	𗯴	ADP	ADP	_	1	case	_	Gloss=locative particle under, below, beneath|LTranslit=khu¹|SpaceAfter=No
+3	𘓐	𘓐	NOUN	NOUN	_	4	compound	_	Gloss=man|LTranslit=dzwo²|SpaceAfter=No
+4	𗿦	𗿦	NOUN	NOUN	_	5	nsubj	_	Gloss=female|LTranslit=ma¹|SpaceAfter=No
+5	𗄻	𗄻	VERB	VERB	_	0	root	_	Gloss=know, realise|LTranslit=nwə̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗞝	𗞝	NOUN	NOUN	_	8	nmod	_	Gloss=outside|LTranslit=ge²|SpaceAfter=No
+8	𘒣	𘒣	NOUN	NOUN	_	11	obj	_	Gloss=speech, word|LTranslit=da̱h²|SpaceAfter=No
+9	𗔒	𗔒	NOUN	NOUN	_	10	compound	_	Gloss=husband|LTranslit=vwə̱¹|SpaceAfter=No
+10	𗪯	𗪯	NOUN	NOUN	_	11	nsubj	_	Gloss=wife|LTranslit=gi²|SpaceAfter=No
+11	𗋳	𗋳	VERB	VERB	_	5	parataxis	_	Gloss=manage|LTranslit=qwa̱ṃ¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_061
+# text_lzh = 家内狗守护，家外盗贼离。
+# text_en = Dogs guard the inside of the house; thieves and robbers keep away from the outside.
+# text = 𗗌𗅁𗘂𗍟𗙿，𗫌𗬫𘝚𗵢𘀂。
+1	𗗌	𗗌	NOUN	NOUN	_	5	obl	_	Gloss=house|LTranslit=ġo̱¹|SpaceAfter=No
+2	𗅁	𗅁	ADP	ADP	_	1	case	_	Gloss=inner, inside, locative particle in (the garden)|LTranslit=wu̱²|SpaceAfter=No
+3	𗘂	𗘂	NOUN	NOUN	_	5	nsubj	_	Gloss=dog|LTranslit=khwə¹|SpaceAfter=No
+4	𗍟	𗍟	VERB	VERB	_	5	compound	_	Gloss=defend|LTranslit=də²|SpaceAfter=No
+5	𗙿	𗙿	VERB	VERB	_	0	root	_	Gloss=guard, defend|LTranslit=yu²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗫌	𗫌	NOUN	NOUN	_	11	obl	_	Gloss=family, stable|LTranslit=ni¹|SpaceAfter=No
+8	𗬫	𗬫	ADP	ADP	_	7	case	_	Gloss=outside|LTranslit=rdər²|SpaceAfter=No
+9	𘝚	𘝚	NOUN	NOUN	_	10	compound	_	Gloss=steal, pilfer, bottom LHS has two extra strokes filled in LFW|LTranslit=rkwər¹|SpaceAfter=No
+10	𗵢	𗵢	NOUN	NOUN	_	11	nsubj	_	Gloss=robber (component)|LTranslit=yu²|SpaceAfter=No
+11	𘀂	𘀂	VERB	VERB	_	5	parataxis	_	Gloss=keep away|LTranslit=qhu̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_062
+# text_lzh = 贷支手勿入，禁亦不可偏。
+# text_en = Keep your hands out of loans and disbursements; do not permit prohibitions to be bent.
+# text = 𗟀𘏒𗁅𘅇𗋐，𘑄𘂆𘋫𘖑𗳢。
+1	𗟀	𗟀	NOUN	NOUN	_	5	obl	_	Gloss=mortgage, pawn|LTranslit=ra̱r²|SpaceAfter=No
+2	𘏒	𘏒	NOUN	NOUN	_	1	conj	_	Gloss=untie, undo|LTranslit=phai̱²|SpaceAfter=No
+3	𗁅	𗁅	NOUN	NOUN	_	5	nsubj	_	Gloss=hand|LTranslit=lla̱h¹|SpaceAfter=No
+4	𘅇	𘅇	PART	PART	Polarity=Neg	5	advmod	_	Gloss=do not|LTranslit=ti¹|SpaceAfter=No
+5	𗋐	𗋐	VERB	VERB	_	0	root	_	Gloss=enter|LTranslit=tśhu¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘑄	𘑄	NOUN	NOUN	_	9	nsubj	_	Gloss=ban, prohibit, resist|LTranslit=du̱¹|SpaceAfter=No
+8	𘂆	𘂆	ADV	ADV	_	11	advmod	_	Gloss=small, little, too|LTranslit=tsə¹|SpaceAfter=No
+9	𘋫	𘋫	VERB	VERB	_	11	ccomp	_	Gloss=be biased|LTranslit=tśa¹|SpaceAfter=No
+10	𘖑	𘖑	PART	PART	Polarity=Neg	11	advmod	_	Gloss=no, not; no need|LTranslit=mə¹|SpaceAfter=No
+11	𗳢	𗳢	VERB	VERB	_	5	parataxis	_	Gloss=agree, consent|LTranslit=dźe?|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_063
+# text_lzh = 增者足加倍，获利独满贯。
+# text_en = What increases is fully doubled; having gained a profit, one alone fills a string of cash.
+# text = 𘒹𘍞𗣷𘞙𘞚，𘞙𗂆𘞫𘃸𘘘。
+1	𘒹	𘒹	VERB	VERB	_	2	acl	_	Gloss=increase, add|LTranslit=lhu̱²|SpaceAfter=No
+2	𘍞	𘍞	PRON	PRON	PronType=Tot	5	nsubj	_	Gloss=all; those|LTranslit=wo̱h¹|SpaceAfter=No
+3	𗣷	𗣷	ADV	ADV	_	5	advmod	_	Gloss=fully|LTranslit=lhə?|SpaceAfter=No
+4	𘞙	𘞙	VERB	VERB	_	5	compound	_	Gloss=add (component)|LTranslit=geh¹|SpaceAfter=No
+5	𘞚	𘞚	VERB	VERB	_	0	root	_	Gloss=double (component)|LTranslit=mbe¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘞙	𘞙	NOUN	NOUN	_	8	obj	_	Gloss=profit, benefit|LTranslit=geh¹|SpaceAfter=No
+8	𗂆	𗂆	VERB	VERB	_	10	advcl	_	Gloss=gain|LTranslit=zeh¹|SpaceAfter=No
+9	𘞫	𘞫	ADV	ADV	_	10	advmod	_	Gloss=alone|LTranslit=rgiwr²|SpaceAfter=No
+10	𘃸	𘃸	ADJ	ADJ	_	5	parataxis	_	Gloss=full|LTranslit=lleh¹|SpaceAfter=No
+11	𘘘	𘘘	NOUN	NOUN	_	10	obl	_	Gloss=a currency unit|LTranslit=sa̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_064
+# text_lzh = 搅海寻珊瑚，选择串璎络。
+# text_en = Stir the sea to seek coral; select beads and thread necklaces.
+# text = 𗃰𘐾𗻤𗅎𗖤，𘏲𗧛𗡦𗙲𘏠。
+1	𗃰	𗃰	NOUN	NOUN	_	2	obj	_	Gloss=sea|LTranslit=he̱¹|SpaceAfter=No
+2	𘐾	𘐾	VERB	VERB	_	5	advcl	_	Gloss=stir, mix, twist|LTranslit=qa̱¹|SpaceAfter=No
+3	𗻤	𗻤	NOUN	NOUN	_	4	compound	_	Gloss=coral|LTranslit=ṣwaə̱¹|SpaceAfter=No
+4	𗅎	𗅎	NOUN	NOUN	_	5	obj	_	Gloss=coral|LTranslit=qhwaə̱¹|SpaceAfter=No
+5	𗖤	𗖤	VERB	VERB	_	0	root	_	Gloss=look for|LTranslit=ntu̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘏲	𘏲	VERB	VERB	_	8	compound	_	Gloss=select, choose, pick|LTranslit=rtser¹|SpaceAfter=No
+8	𗧛	𗧛	VERB	VERB	_	11	advcl	_	Gloss=select, choose|LTranslit=geh¹|SpaceAfter=No
+9	𗡦	𗡦	NOUN	NOUN	_	10	compound	_	Gloss=a string of beads|LTranslit=ryər²|SpaceAfter=No
+10	𗙲	𗙲	NOUN	NOUN	_	11	obj	_	Gloss=trap|LTranslit=ri̱r²|SpaceAfter=No
+11	𘏠	𘏠	VERB	VERB	_	5	parataxis	_	Gloss=string together, piece through|LTranslit=tsoh²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_065
+# text_lzh = 钿珠玉耳环，钗箄簪腕钏。
+# text_en = Inlays, pearls, jade and earrings; hairpins, combs, clasps and bracelets.
+# text = 𗵁𗊏𗲈𗐴𘍧，𗳔𗶧𗳑𘑢𗔨。
+1	𗵁	𗵁	NOUN	NOUN	_	0	root	_	Gloss=inlay|LTranslit=qhu̱¹|SpaceAfter=No
+2	𗊏	𗊏	NOUN	NOUN	_	1	conj	_	Gloss=pearl|LTranslit=nwih²|SpaceAfter=No
+3	𗲈	𗲈	NOUN	NOUN	_	1	conj	_	Gloss=jade|LTranslit=ghiw²|SpaceAfter=No
+4	𗐴	𗐴	NOUN	NOUN	_	5	compound	_	Gloss=ear|LTranslit=nu¹|SpaceAfter=No
+5	𘍧	𘍧	NOUN	NOUN	_	1	conj	_	Gloss=earrings|LTranslit=ma¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗳔	𗳔	NOUN	NOUN	_	1	conj	_	Gloss=hairpin|LTranslit=dźwa¹|SpaceAfter=No
+8	𗶧	𗶧	NOUN	NOUN	_	1	conj	_	Gloss=comb|LTranslit=dźwi²|SpaceAfter=No
+9	𗳑	𗳑	NOUN	NOUN	_	1	conj	_	Gloss=hair clasp|LTranslit=bi̱h¹|SpaceAfter=No
+10	𘑢	𘑢	NOUN	NOUN	_	11	compound	_	Gloss=wrist|LTranslit=khwə¹|SpaceAfter=No
+11	𗔨	𗔨	NOUN	NOUN	_	1	conj	_	Gloss=bracelet (component)|LTranslit=tṣaə̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_066
+# text_lzh = 金银珍宝多，价高库进出。
+# text_en = Gold, silver and precious treasures abound; prices are high, and goods enter the storehouse and are stored.
+# text = 𗵒𘊟𘀭𘏨𗿷，𗆄𗹭𗔇𗜦𗔠。
+1	𗵒	𗵒	NOUN	NOUN	_	5	nsubj	_	Gloss=gold|LTranslit=qai̱h¹|SpaceAfter=No
+2	𘊟	𘊟	NOUN	NOUN	_	1	conj	_	Gloss=silver (Ag)|LTranslit=ŋwo̱²|SpaceAfter=No
+3	𘀭	𘀭	ADJ	ADJ	_	4	amod	_	Gloss=true|LTranslit=qwae̱²|SpaceAfter=No
+4	𘏨	𘏨	NOUN	NOUN	_	1	conj	_	Gloss=treasure|LTranslit=llaə̱h¹|SpaceAfter=No
+5	𗿷	𗿷	VERB	VERB	_	0	root	_	Gloss=have, possess|LTranslit=dźe²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗆄	𗆄	NOUN	NOUN	_	8	nsubj	_	Gloss=measure, price|LTranslit=puh¹|SpaceAfter=No
+8	𗹭	𗹭	ADJ	ADJ	_	5	parataxis	_	Gloss=tall|LTranslit=be²|SpaceAfter=No
+9	𗔇	𗔇	NOUN	NOUN	_	10	obl	_	Gloss=storehouse, warehouse|LTranslit=wu̱h²|SpaceAfter=No
+10	𗜦	𗜦	VERB	VERB	_	5	parataxis	_	Gloss=enter, sink into, place under|LTranslit=llwih¹|SpaceAfter=No
+11	𗔠	𗔠	VERB	VERB	_	10	conj	_	Gloss=store, lay by|LTranslit=su¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_067
+# text_lzh = 绫罗锦褐裹，召工裁画缝。
+# text_en = Wrap in silk, satin, brocade and coarse cloth; summon workers to cut, mark and sew.
+# text = 𗭄𗭀𗬻𘖙𗒜，𗍅𗾤𗅭𘅤𗂶。
+1	𗭄	𗭄	NOUN	NOUN	_	5	obl	_	Gloss=satin|LTranslit=teṃh¹|SpaceAfter=No
+2	𗭀	𗭀	NOUN	NOUN	_	1	conj	_	Gloss=silk, satin|LTranslit=reṃ²|SpaceAfter=No
+3	𗬻	𗬻	NOUN	NOUN	_	1	conj	_	Gloss=brocade|LTranslit=rkor¹|SpaceAfter=No
+4	𘖙	𘖙	NOUN	NOUN	_	1	conj	_	Gloss=coarse cloth|LTranslit=no̱²|SpaceAfter=No
+5	𗒜	𗒜	VERB	VERB	_	0	root	_	Gloss=wrap|LTranslit=dźwa¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗍅	𗍅	NOUN	NOUN	_	8	obj	_	Gloss=worker|LTranslit=rkər¹|SpaceAfter=No
+8	𗾤	𗾤	VERB	VERB	_	5	parataxis	_	Gloss=ask, call|LTranslit=ghu¹|SpaceAfter=No
+9	𗅭	𗅭	VERB	VERB	_	8	conj	_	Gloss=chop, break|LTranslit=rŋi̱wr¹|SpaceAfter=No
+10	𘅤	𘅤	VERB	VERB	_	8	conj	_	Gloss=write|LTranslit=rar¹|SpaceAfter=No
+11	𗂶	𗂶	VERB	VERB	_	8	conj	_	Gloss=stitch, sew|LTranslit=rə̱r¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_068
+# text_lzh = 襖子短小合，裙裤长宽宜。
+# text_en = Jackets are narrow, short and well fitting; skirts and trousers are long, wide and suitable.
+# text = 𗵩𗊬𗨬𘖎𘝇，𘗷𘅸𘙲𘌅𗵐。
+1	𗵩	𗵩	NOUN	NOUN	_	2	compound	_	Gloss=cotton-padded jacket|LTranslit=llo̱ṃ²|SpaceAfter=No
+2	𗊬	𗊬	NOUN	NOUN	_	3	nsubj	_	Gloss=lining, inside, answer|LTranslit=qu̱h²|SpaceAfter=No
+3	𗨬	𗨬	ADJ	ADJ	_	0	root	_	Gloss=narrow|LTranslit=ru̱r¹|SpaceAfter=No
+4	𘖎	𘖎	ADJ	ADJ	_	3	conj	_	Gloss=short, brief|LTranslit=veh¹|SpaceAfter=No
+5	𘝇	𘝇	ADJ	ADJ	_	3	conj	_	Gloss=well fitting|LTranslit=nśi²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	3	punct	_	Orig=_|SpaceAfter=No
+7	𘗷	𘗷	NOUN	NOUN	_	9	nsubj	_	Gloss=skirt|LTranslit=ṇə¹|SpaceAfter=No
+8	𘅸	𘅸	NOUN	NOUN	_	7	conj	_	Gloss=trousers, pants|LTranslit=nlli¹|SpaceAfter=No
+9	𘙲	𘙲	ADJ	ADJ	_	3	parataxis	_	Gloss=long|LTranslit=dźo¹|SpaceAfter=No
+10	𘌅	𘌅	ADJ	ADJ	_	9	conj	_	Gloss=extensive, wide, vast|LTranslit=ze¹|SpaceAfter=No
+11	𗵐	𗵐	ADJ	ADJ	_	9	conj	_	Gloss=suitable|LTranslit=ne̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	3	punct	_	Orig=_
+
+# sent_id = golden_guide_069
+# text_lzh = 兜肚围胸肋，鞋袜套脚胫。
+# text_en = Waistcloths encircle the belly, chest and ribs; shoes, socks and boots are coverings for the feet.
+# text = 𗏩𘄚𗏘𗅾𗹰，𗭓𗺏𘅗𗭒𘋯。
+1	𗏩	𗏩	NOUN	NOUN	_	5	nsubj	_	Gloss=waistcloth|LTranslit=bə̱²|SpaceAfter=No
+2	𘄚	𘄚	NOUN	NOUN	_	5	obj	_	Gloss=belly|LTranslit=du̱²|SpaceAfter=No
+3	𗏘	𗏘	NOUN	NOUN	_	2	conj	_	Gloss=chest, thorax|LTranslit=rġha̱r²|SpaceAfter=No
+4	𗅾	𗅾	NOUN	NOUN	_	2	conj	_	Gloss=rib|LTranslit=no̱¹|SpaceAfter=No
+5	𗹰	𗹰	VERB	VERB	_	0	root	_	Gloss=round, around|LTranslit=tṣaə̱h¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗭓	𗭓	NOUN	NOUN	_	11	nsubj	_	Gloss=shoes|LTranslit=ġhae̱¹|SpaceAfter=No
+8	𗺏	𗺏	NOUN	NOUN	_	7	conj	_	Gloss=socks, stockings|LTranslit=yeṃ²|SpaceAfter=No
+9	𘅗	𘅗	NOUN	NOUN	_	7	conj	_	Gloss=boots|LTranslit=zih¹|SpaceAfter=No
+10	𗭒	𗭒	NOUN	NOUN	_	11	compound	_	Gloss=foot|LTranslit=khə¹|SpaceAfter=No
+11	𘋯	𘋯	NOUN	NOUN	_	5	parataxis	_	Gloss=bag, sack|LTranslit=yeṃ²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_070
+# text_lzh = 寒裘皮？？，雨披毯褐衫。
+# text_en = Warm fur coats, leather cloaks and hides; rain coverings, blankets and coarse shirts.
+# text = 𗀐𘙧𘘤𗓺𘇞，𗼮𗬟𗻡𗓴𗓶。
+1	𗀐	𗀐	ADJ	ADJ	_	2	amod	_	Gloss=cold|LTranslit=dźe¹|SpaceAfter=No
+2	𘙧	𘙧	NOUN	NOUN	_	0	root	_	Gloss=fur coat|LTranslit=gwi¹|SpaceAfter=No
+3	𘘤	𘘤	NOUN	NOUN	_	4	nmod	_	Gloss=skin|LTranslit=dźə¹|SpaceAfter=No
+4	𗓺	𗓺	NOUN	NOUN	_	2	conj	_	Gloss=cape, cloak|LTranslit=vwə̱¹|SpaceAfter=No
+5	𘇞	𘇞	NOUN	NOUN	_	2	conj	_	Gloss=skin|LTranslit=bi̱²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	2	punct	_	Orig=_|SpaceAfter=No
+7	𗼮	𗼮	NOUN	NOUN	_	8	compound	_	Gloss=rain|LTranslit=dzuh²|SpaceAfter=No
+8	𗬟	𗬟	NOUN	NOUN	_	2	conj	_	Gloss=sunshade, umbrella|LTranslit=rzi̱r²|SpaceAfter=No
+9	𗻡	𗻡	NOUN	NOUN	_	2	conj	_	Gloss=blanket|LTranslit=lho̱ṃh¹|SpaceAfter=No
+10	𗓴	𗓴	NOUN	NOUN	_	11	compound	_	Gloss=brown shirt|LTranslit=phə̱²|SpaceAfter=No
+11	𗓶	𗓶	NOUN	NOUN	_	2	conj	_	Gloss=shirt|LTranslit=lo̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	2	punct	_	Orig=_
+
+# sent_id = golden_guide_071
+# text_lzh = 绵麻线袋细，毛毡褐囊粗。
+# text_en = Bags of soft thread are fine; bags of hair, felt and rough material are coarse.
+# text = 𗐲𗳀𘇹𘑒𗡱，𗁲𘁀𘉷𘀿𘐊。
+1	𗐲	𗐲	ADJ	ADJ	_	2	compound	_	Gloss=soft|LTranslit=bə̱¹|SpaceAfter=No
+2	𗳀	𗳀	ADJ	ADJ	_	3	amod	_	Gloss=soft|LTranslit=me̱²|SpaceAfter=No
+3	𘇹	𘇹	NOUN	NOUN	_	4	nmod	_	Gloss=thread|LTranslit=ṣaə̱¹|SpaceAfter=No
+4	𘑒	𘑒	NOUN	NOUN	_	5	nsubj	_	Gloss=sack, pouch|LTranslit=qə̱¹|SpaceAfter=No
+5	𗡱	𗡱	ADJ	ADJ	_	0	root	_	Gloss=thin, tiny|LTranslit=se¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗁲	𗁲	NOUN	NOUN	_	8	nmod	_	Gloss=hair|LTranslit=me̱²|SpaceAfter=No
+8	𘁀	𘁀	NOUN	NOUN	_	10	nmod	_	Gloss=woollen|LTranslit=rkir¹|SpaceAfter=No
+9	𘉷	𘉷	ADJ	ADJ	_	10	amod	_	Gloss=rough|LTranslit=rkwər¹|SpaceAfter=No
+10	𘀿	𘀿	NOUN	NOUN	_	11	nsubj	_	Gloss=bag, sack|LTranslit=nno̱²|SpaceAfter=No
+11	𘐊	𘐊	ADJ	ADJ	_	5	parataxis	_	Gloss=wide, thick|LTranslit=tshu̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_072
+# text_lzh = 断树斧斤头，芟割壮工镰。
+# text_en = Axe heads for cutting trees; sickles for reaping and cutting, worked by human strength.
+# text = 𘕰𗰸𗃔𘟬𗥦，𘎬𘗋𗆨𗪺𘞯。
+1	𘕰	𘕰	NOUN	NOUN	_	2	obj	_	Gloss=tree|LTranslit=phu̱²|SpaceAfter=No
+2	𗰸	𗰸	VERB	VERB	_	5	acl	_	Gloss=cut, break|LTranslit=khwə¹|SpaceAfter=No
+3	𗃔	𗃔	NOUN	NOUN	_	4	compound	_	Gloss=axe, hatchet|LTranslit=rtsi̱wr²|SpaceAfter=No
+4	𘟬	𘟬	NOUN	NOUN	_	5	nmod	_	Gloss=axe, hatchet|LTranslit=vih¹|SpaceAfter=No
+5	𗥦	𗥦	NOUN	NOUN	_	0	root	_	Gloss=head|LTranslit=ġhu̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘎬	𘎬	VERB	VERB	_	8	compound	_	Gloss=pick, mine, gather|LTranslit=kwih²|SpaceAfter=No
+8	𘗋	𘗋	VERB	VERB	_	11	acl	_	Gloss=cut, clip, shave|LTranslit=geh¹|SpaceAfter=No
+9	𗆨	𗆨	NOUN	NOUN	_	10	compound	_	Gloss=labourer|LTranslit=meh²|SpaceAfter=No
+10	𗪺	𗪺	NOUN	NOUN	_	11	nmod	_	Gloss=power, strength|LTranslit=ġhai̱¹|SpaceAfter=No
+11	𘞯	𘞯	NOUN	NOUN	_	5	parataxis	_	Gloss=sickle|LTranslit=dźih²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_073
+# text_lzh = 烧瓦要沙著，洗麻须杖敲。
+# text_en = Firing tiles requires sand to be applied; washing cloth requires beating with a stick.
+# text = 𗽁𗚜𗉺𘂯𘄴，𗇈𗰷𘐬𗜽𗋂。
+1	𗽁	𗽁	NOUN	NOUN	_	2	obj	_	Gloss=tile, pottery|LTranslit=ghəh¹|SpaceAfter=No
+2	𗚜	𗚜	VERB	VERB	_	5	advcl	_	Gloss=burn, kindle|LTranslit=pu²|SpaceAfter=No
+3	𗉺	𗉺	NOUN	NOUN	_	5	obj	_	Gloss=sand|LTranslit=ṣaa̱¹|SpaceAfter=No
+4	𘂯	𘂯	VERB	VERB	_	5	xcomp	_	Gloss=adhere; apply|LTranslit=mbo̱²|SpaceAfter=No
+5	𘄴	𘄴	VERB	VERB	_	0	root	_	Gloss=want, ask, important|LTranslit=tshi¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗇈	𗇈	NOUN	NOUN	_	8	obj	_	Gloss=cloth|LTranslit=qhwa̱²|SpaceAfter=No
+8	𗰷	𗰷	VERB	VERB	_	11	advcl	_	Gloss=sash, cleanse|LTranslit=rzwə̱r¹|SpaceAfter=No
+9	𘐬	𘐬	NOUN	NOUN	_	10	obl	_	Gloss=cane, stick|LTranslit=bo̱²|SpaceAfter=No
+10	𗜽	𗜽	VERB	VERB	_	11	xcomp	_	Gloss=flog, torture|LTranslit=rər¹|SpaceAfter=No
+11	𗋂	𗋂	VERB	VERB	_	5	parataxis	_	Gloss=need, want|LTranslit=śwow¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_074
+# text_lzh = 铛鼎器皿盔，碗匙筷子勺。
+# text_en = Pans, tripods, utensils, vessels and bowls; bowls, spoons, chopsticks and scoops.
+# text = 𘖯𘗂𘛈𘛇𗜆，𗝎𘐋𘏹𗜻𗜾。
+1	𘖯	𘖯	NOUN	NOUN	_	0	root	_	Gloss=griddle|LTranslit=rər²|SpaceAfter=No
+2	𘗂	𘗂	NOUN	NOUN	_	1	conj	_	Gloss=an ancient cooking vessel with two loop handles and three or four legs, tripod|LTranslit=tsho̱ṃ²|SpaceAfter=No
+3	𘛈	𘛈	NOUN	NOUN	_	4	compound	_	Gloss=household utensils|LTranslit=qaa̱¹|SpaceAfter=No
+4	𘛇	𘛇	NOUN	NOUN	_	1	conj	_	Gloss=utensil|LTranslit=gu²|SpaceAfter=No
+5	𗜆	𗜆	NOUN	NOUN	_	1	conj	_	Gloss=bowl|LTranslit=lheh¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	1	punct	_	Orig=_|SpaceAfter=No
+7	𗝎	𗝎	NOUN	NOUN	_	1	conj	_	Gloss=bowl|LTranslit=qhu̱¹|SpaceAfter=No
+8	𘐋	𘐋	NOUN	NOUN	_	1	conj	_	Gloss=ladle, scoop|LTranslit=vuh¹|SpaceAfter=No
+9	𘏹	𘏹	NOUN	NOUN	_	10	compound	_	Gloss=chopsticks|LTranslit=tsə̱h¹|SpaceAfter=No
+10	𗜻	𗜻	NOUN	NOUN	_	1	conj	_	Gloss=chopsticks|LTranslit=dwu̱²|SpaceAfter=No
+11	𗜾	𗜾	NOUN	NOUN	_	1	conj	_	Gloss=ladle, scoop|LTranslit=yih¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	1	punct	_	Orig=_
+
+# sent_id = golden_guide_075
+# text_lzh = 姻友茶酒先，近食米面堪。
+# text_en = Tea and wine come first for relatives and friends; rice and flour make suitable food for close kin.
+# text = 𗿅𗑟𗟇𗊖𗪟，𘚕𗠇𘌐𘌕𗰁。
+1	𗿅	𗿅	NOUN	NOUN	_	2	compound	_	Gloss=marriage, wedding, matchmaker|LTranslit=yə¹|SpaceAfter=No
+2	𗑟	𗑟	NOUN	NOUN	_	5	obl	_	Gloss=relative|LTranslit=vih¹|SpaceAfter=No
+3	𗟇	𗟇	NOUN	NOUN	_	5	nsubj	_	Gloss=tea|LTranslit=tsə̱h¹|SpaceAfter=No
+4	𗊖	𗊖	NOUN	NOUN	_	3	conj	_	Gloss=wine|LTranslit=wo̱²|SpaceAfter=No
+5	𗪟	𗪟	NOUN	NOUN	_	0	root	_	Gloss=beginning|LTranslit=ġhu̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘚕	𘚕	NOUN	NOUN	_	11	obl	_	Gloss=relation|LTranslit=llo̱ṃ²|SpaceAfter=No
+8	𗠇	𗠇	NOUN	NOUN	_	9	nmod	_	Gloss=eat, food|LTranslit=tih¹|SpaceAfter=No
+9	𘌐	𘌐	NOUN	NOUN	_	11	nsubj	_	Gloss=rice|LTranslit=qhai̱²|SpaceAfter=No
+10	𘌕	𘌕	NOUN	NOUN	_	9	conj	_	Gloss=wheat flour, flour|LTranslit=dźuo²|SpaceAfter=No
+11	𗰁	𗰁	ADJ	ADJ	_	5	parataxis	_	Gloss=suitable|LTranslit=dźuo²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_076
+# text_lzh = 盐巴椒芜荑，酥油菜乳酪。
+# text_en = Salt, pepper and herbal seasoning; butter, oil, vegetables and dairy foods.
+# text = 𗰃𗆀𘟌𗜨𗟑，𘟡𘝖𗒞𗢫𗌘。
+1	𗰃	𗰃	NOUN	NOUN	_	2	compound	_	Gloss=salt|LTranslit=tshə²|SpaceAfter=No
+2	𗆀	𗆀	NOUN	NOUN	_	0	root	_	Gloss=salt|LTranslit=wu̱²|SpaceAfter=No
+3	𘟌	𘟌	NOUN	NOUN	_	2	conj	_	Gloss=chilli|LTranslit=rtsa̱r¹|SpaceAfter=No
+4	𗜨	𗜨	NOUN	NOUN	_	5	compound	_	Gloss=plant|LTranslit=mə̱²|SpaceAfter=No
+5	𗟑	𗟑	NOUN	NOUN	_	2	conj	_	Gloss=weed|LTranslit=yi¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	2	punct	_	Orig=_|SpaceAfter=No
+7	𘟡	𘟡	NOUN	NOUN	_	8	compound	_	Gloss=butter, cheese|LTranslit=lhǝ|SpaceAfter=No
+8	𘝖	𘝖	NOUN	NOUN	_	2	conj	_	Gloss=oil, fat, grease|LTranslit=yiw¹|SpaceAfter=No
+9	𗒞	𗒞	NOUN	NOUN	_	2	conj	_	Gloss=vegetable, greens|LTranslit=nna̱²|SpaceAfter=No
+10	𗢫	𗢫	NOUN	NOUN	_	11	compound	_	Gloss=cheese|LTranslit=lhə¹|SpaceAfter=No
+11	𗌘	𗌘	NOUN	NOUN	_	2	conj	_	Gloss=butter|LTranslit=nwə¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	2	punct	_	Orig=_
+
+# sent_id = golden_guide_077
+# text_lzh = 耕牛遣僮喂，碓硙使仆槌。
+# text_en = Send a servant to feed the plough ox; have a servant work the pounding and grinding equipment.
+# text = 𗞣𘁐𗷬𘆤𘃝，𘅮𗲳𗸳𗷆𘜬。
+1	𗞣	𗞣	NOUN	NOUN	_	2	compound	_	Gloss=lever|LTranslit=ghə¹|SpaceAfter=No
+2	𘁐	𘁐	NOUN	NOUN	_	4	obj	_	Gloss=ox|LTranslit=bu²|SpaceAfter=No
+3	𗷬	𗷬	NOUN	NOUN	_	5	obj	_	Gloss=servant|LTranslit=rtśhwor²|SpaceAfter=No
+4	𘆤	𘆤	VERB	VERB	_	5	xcomp	_	Gloss=raise|LTranslit=śuo¹|SpaceAfter=No
+5	𘃝	𘃝	VERB	VERB	_	0	root	_	Gloss=spend, dispatch, benefit from|LTranslit=vi¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘅮	𘅮	NOUN	NOUN	_	8	compound	_	Gloss=hulling rice|LTranslit=rtso̱ṃr¹|SpaceAfter=No
+8	𗲳	𗲳	NOUN	NOUN	_	11	obj	_	Gloss=mill, millstones|LTranslit=rdźwər¹|SpaceAfter=No
+9	𗸳	𗸳	NOUN	NOUN	_	10	obj	_	Gloss=servant|LTranslit=la̱ṃ¹|SpaceAfter=No
+10	𗷆	𗷆	VERB	VERB	_	5	parataxis	_	Gloss=send, tell somebody|LTranslit=mphi¹|SpaceAfter=No
+11	𘜬	𘜬	VERB	VERB	_	10	xcomp	_	Gloss=send, work (an animal)|LTranslit=qae̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_078
+# text_lzh = 和尚诵经契，斋毕待布施。
+# text_en = Monks recite the sutras; when the fast is over, they await alms.
+# text = 𗇇𗀒𗖰𗚩𗗈，𗡚𘃪𗅖𘈈𗭻。
+1	𗇇	𗇇	NOUN	NOUN	_	2	compound	_	Gloss=monk (component)|LTranslit=hwa̱¹|SpaceAfter=No
+2	𗀒	𗀒	NOUN	NOUN	_	5	nsubj	_	Gloss=Buddhist monk|LTranslit=śoṃ²|SpaceAfter=No
+3	𗖰	𗖰	NOUN	NOUN	_	4	compound	_	Gloss=sutra|LTranslit=rlwə̱r²|SpaceAfter=No
+4	𗚩	𗚩	NOUN	NOUN	_	5	obj	_	Gloss=road, way|LTranslit=re̱r²|SpaceAfter=No
+5	𗗈	𗗈	VERB	VERB	_	0	root	_	Gloss=read|LTranslit=do̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗡚	𗡚	NOUN	NOUN	_	8	nsubj	_	Gloss=fast|LTranslit=tsi̱w²|SpaceAfter=No
+8	𘃪	𘃪	VERB	VERB	_	11	advcl	_	Gloss=finish|LTranslit=dźwa¹|SpaceAfter=No
+9	𗅖	𗅖	NOUN	NOUN	_	10	compound	_	Gloss=alms (component)|LTranslit=zi¹|SpaceAfter=No
+10	𘈈	𘈈	NOUN	NOUN	_	11	obj	_	Gloss=alms (component)|LTranslit=mmi¹|SpaceAfter=No
+11	𗭻	𗭻	VERB	VERB	_	5	parataxis	_	Gloss=wait, await|LTranslit=nlle²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_079
+# text_lzh = 道士祷星神，唱名示边隅。
+# text_en = Religious practitioners pray to the star deities; chanting names, they indicate the directions and corners.
+# text = 𗥞𗹙𗵫𗼈𗴿，𗦻𗖟𗏣𘕴𘈨。
+1	𗥞	𗥞	NOUN	NOUN	_	2	compound	_	Gloss=relieve, save|LTranslit=ŋgu²|SpaceAfter=No
+2	𗹙	𗹙	NOUN	NOUN	_	5	nsubj	_	Gloss=law|LTranslit=rtser¹|SpaceAfter=No
+3	𗵫	𗵫	NOUN	NOUN	_	4	nmod	_	Gloss=constellation|LTranslit=geh¹|SpaceAfter=No
+4	𗼈	𗼈	NOUN	NOUN	_	5	obj	_	Gloss=god, deity|LTranslit=nah¹|SpaceAfter=No
+5	𗴿	𗴿	VERB	VERB	_	0	root	_	Gloss=pray|LTranslit=kuh¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗦻	𗦻	NOUN	NOUN	_	8	obj	_	Gloss=name; reputation|LTranslit=mme²|SpaceAfter=No
+8	𗖟	𗖟	VERB	VERB	_	11	advcl	_	Gloss=song, sing|LTranslit=qaa̱h¹|SpaceAfter=No
+9	𗏣	𗏣	NOUN	NOUN	_	10	compound	_	Gloss=in the direction of, towards; side|LTranslit=rer²|SpaceAfter=No
+10	𘕴	𘕴	NOUN	NOUN	_	11	obj	_	Gloss=corner|LTranslit=dzeṃ²|SpaceAfter=No
+11	𘈨	𘈨	VERB	VERB	_	5	parataxis	_	Gloss=indicate, guide|LTranslit=rnu̱r¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_080
+# text_lzh = 筵上乐人呼，丧葬巫客侍。
+# text_en = Musicians are summoned to the feast; shaman guests attend the funeral.
+# text = 𘛡𗀔𗐽𗸦𘗒，𗴨𘐩𗼡𗦹𘒇。
+1	𘛡	𘛡	NOUN	NOUN	_	5	obl	_	Gloss=fete, feast, banquet|LTranslit=dźih¹|SpaceAfter=No
+2	𗀔	𗀔	ADP	ADP	_	1	case	_	Gloss=upper; locative particle on|LTranslit=tśhaw¹|SpaceAfter=No
+3	𗐽	𗐽	NOUN	NOUN	_	4	compound	_	Gloss=music|LTranslit=tsho̱ṃ¹|SpaceAfter=No
+4	𗸦	𗸦	NOUN	NOUN	_	5	obj	_	Gloss=man|LTranslit=dźwu¹|SpaceAfter=No
+5	𘗒	𘗒	VERB	VERB	_	0	root	_	Gloss=call, summon, invite|LTranslit=bu²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗴨	𗴨	NOUN	NOUN	_	8	compound	_	Gloss=death (component)|LTranslit=səh¹|SpaceAfter=No
+8	𘐩	𘐩	NOUN	NOUN	_	11	obl	_	Gloss=funeral (component)|LTranslit=phə¹|SpaceAfter=No
+9	𗼡	𗼡	NOUN	NOUN	_	10	compound	_	Gloss=wizard|LTranslit=peh¹|SpaceAfter=No
+10	𗦹	𗦹	NOUN	NOUN	_	11	nsubj	_	Gloss=visitor, guest|LTranslit=vi¹|SpaceAfter=No
+11	𘒇	𘒇	VERB	VERB	_	5	parataxis	_	Gloss=wait upon, attend upon|LTranslit=tshi²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_081
+# text_lzh = 珂贝鞍桥买，帐幕马毡寻。
+# text_en = Buy shell ornaments, bridles and saddles; seek tents and felt coverings for horses.
+# text = 𗣂𗾿𘆻𘜯𗗣，𗸺𗤞𘗶𗶤𗓨。
+1	𗣂	𗣂	NOUN	NOUN	_	2	compound	_	Gloss=a kind of shell which looks like jade; dress and personal adornment|LTranslit=lhə¹|SpaceAfter=No
+2	𗾿	𗾿	NOUN	NOUN	_	5	obj	_	Gloss=a kind of shell which looks like jade; dress and personal adornment|LTranslit=rir²|SpaceAfter=No
+3	𘆻	𘆻	NOUN	NOUN	_	2	conj	_	Gloss=bridle|LTranslit=tshi̱w²|SpaceAfter=No
+4	𘜯	𘜯	NOUN	NOUN	_	2	conj	_	Gloss=saddle|LTranslit=yih²|SpaceAfter=No
+5	𗗣	𗗣	VERB	VERB	_	0	root	_	Gloss=buy|LTranslit=lwə̱²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗸺	𗸺	NOUN	NOUN	_	8	compound	_	Gloss=blanket|LTranslit=swə²|SpaceAfter=No
+8	𗤞	𗤞	NOUN	NOUN	_	11	obj	_	Gloss=tent|LTranslit=peṃ¹|SpaceAfter=No
+9	𘗶	𘗶	NOUN	NOUN	_	10	nmod	_	Gloss=horse|LTranslit=rar²|SpaceAfter=No
+10	𗶤	𗶤	NOUN	NOUN	_	8	conj	_	Gloss=felt, rug|LTranslit=lu¹|SpaceAfter=No
+11	𗓨	𗓨	VERB	VERB	_	5	parataxis	_	Gloss=seek, look for|LTranslit=bi̱h²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_082
+# text_lzh = 弓箭刀剑执，伴导运输往。
+# text_en = Hold bows, arrows, knives and swords; escorts and guides go on the journey.
+# text = 𘎗𗮆𘟞𘟫𗜈，𗳳𗀚𗩵𘕿𗶷。
+1	𘎗	𘎗	NOUN	NOUN	_	5	obj	_	Gloss=bow|LTranslit=lhəh¹|SpaceAfter=No
+2	𗮆	𗮆	NOUN	NOUN	_	1	conj	_	Gloss=arrow|LTranslit=llih¹|SpaceAfter=No
+3	𘟞	𘟞	NOUN	NOUN	_	1	conj	_	Gloss=knife, sword|LTranslit=rbər¹|SpaceAfter=No
+4	𘟫	𘟫	NOUN	NOUN	_	1	conj	_	Gloss=sword, sabre, weapon|LTranslit=ġha̱h¹|SpaceAfter=No
+5	𗜈	𗜈	VERB	VERB	_	0	root	_	Gloss=hold, grasp; (Kepping) to follow, to go|LTranslit=zo̱ṃ²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗳳	𗳳	NOUN	NOUN	_	8	compound	_	Gloss=guide|LTranslit=ṣaə̱¹|SpaceAfter=No
+8	𗀚	𗀚	NOUN	NOUN	_	11	nsubj	_	Gloss=guide, lead|LTranslit=ṣao̱¹|SpaceAfter=No
+9	𗩵	𗩵	NOUN	NOUN	_	11	obl	_	Gloss=journey; transport|LTranslit=bə̱²|SpaceAfter=No
+10	𘕿	𘕿	ADP	ADP	_	9	case	_	Gloss=locative particle in (the sky, the heart); on, around|LTranslit=ġha̱²|SpaceAfter=No
+11	𗶷	𗶷	VERB	VERB	_	5	parataxis	_	Gloss=go, toward|LTranslit=śə¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_083
+# text_lzh = 来牟豆长大，粟黍秫熟迟，
+# text_en = Barley, wheat and beans grow large; millets and sorghum ripen late.
+# text = 𗻧𘌋𘌙𘞵𗧪，𘌑𘌉𘌖𘇲𗏻。
+1	𗻧	𗻧	NOUN	NOUN	_	4	nsubj	_	Gloss=barley|LTranslit=śe¹|SpaceAfter=No
+2	𘌋	𘌋	NOUN	NOUN	_	1	conj	_	Gloss=wheat|LTranslit=lhih¹|SpaceAfter=No
+3	𘌙	𘌙	NOUN	NOUN	_	1	conj	_	Gloss=legume, bean|LTranslit=dwu̱²|SpaceAfter=No
+4	𘞵	𘞵	VERB	VERB	_	0	root	_	Gloss=grow|LTranslit=dza¹|SpaceAfter=No
+5	𗧪	𗧪	ADJ	ADJ	_	4	xcomp	_	Gloss=large|LTranslit=pe̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	4	punct	_	Orig=_|SpaceAfter=No
+7	𘌑	𘌑	NOUN	NOUN	_	10	nsubj	_	Gloss=millet|LTranslit=so̱²|SpaceAfter=No
+8	𘌉	𘌉	NOUN	NOUN	_	7	conj	_	Gloss=broomcorn millet|LTranslit=qwo̱¹|SpaceAfter=No
+9	𘌖	𘌖	NOUN	NOUN	_	7	conj	_	Gloss=husked sorghum|LTranslit=rźwər¹|SpaceAfter=No
+10	𘇲	𘇲	ADJ	ADJ	_	4	parataxis	_	Gloss=ripe|LTranslit=vwi̱¹|SpaceAfter=No
+11	𗏻	𗏻	ADV	ADV	_	10	advmod	_	Gloss=late|LTranslit=rdźər²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	4	punct	_	Orig=_
+
+# sent_id = golden_guide_084
+# text_lzh = 斛豆衡斗升，鍮铁称斤两。
+# text_en = Measure grain in dou and sheng; weigh copper and iron in jin and liang.
+# text = 𗵞𘌎𘘔𗝏𗚻，𘖾𘟪𘏬𗰚𗍬。
+1	𗵞	𗵞	NOUN	NOUN	_	3	obj	_	Gloss=millet; paddy|LTranslit=śuo¹|SpaceAfter=No
+2	𘌎	𘌎	NOUN	NOUN	_	1	conj	_	Gloss=cereal, grain|LTranslit=śi²|SpaceAfter=No
+3	𘘔	𘘔	VERB	VERB	_	0	root	_	Gloss=measure|LTranslit=dźaw¹|SpaceAfter=No
+4	𗝏	𗝏	NOUN	NOUN	_	3	obl	_	Gloss=decalitre|LTranslit=du̱h²|SpaceAfter=No
+5	𗚻	𗚻	NOUN	NOUN	_	4	conj	_	Gloss=litre|LTranslit=śeṃ²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	3	punct	_	Orig=_|SpaceAfter=No
+7	𘖾	𘖾	NOUN	NOUN	_	9	obj	_	Gloss=a kind of mineral to smelt copper|LTranslit=rŋu̱r¹|SpaceAfter=No
+8	𘟪	𘟪	NOUN	NOUN	_	7	conj	_	Gloss=iron (Fe)|LTranslit=śoṃ¹|SpaceAfter=No
+9	𘏬	𘏬	VERB	VERB	_	3	parataxis	_	Gloss=weigh|LTranslit=ŋqa̱r¹|SpaceAfter=No
+10	𗰚	𗰚	NOUN	NOUN	_	9	obl	_	Gloss=a unit of weight|LTranslit=nllə¹|SpaceAfter=No
+11	𗍬	𗍬	NOUN	NOUN	_	10	conj	_	Gloss=a unit of weight|LTranslit=lu²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	3	punct	_	Orig=_
+
+# sent_id = golden_guide_085
+# text_lzh = 褐绢量尺寸，大数估算得。
+# text_en = Measure coarse cloth and silk in chi and cun; calculate large quantities and obtain the result.
+# text = 𘇽𗬼𗁞𗀻𘑐，𗫤𘜔𗄾𗪕𘏫。
+1	𘇽	𘇽	NOUN	NOUN	_	5	obj	_	Gloss=coarse cloth|LTranslit=nno̱²|SpaceAfter=No
+2	𗬼	𗬼	NOUN	NOUN	_	1	conj	_	Gloss=spun silk|LTranslit=ryər²|SpaceAfter=No
+3	𗁞	𗁞	NOUN	NOUN	_	5	obl	_	Gloss=a unit of length (= 1/2 metre)|LTranslit=tśhaw²|SpaceAfter=No
+4	𗀻	𗀻	NOUN	NOUN	_	3	conj	_	Gloss=cun, a traditional unit of length|LTranslit=tshwiṃ¹|SpaceAfter=No
+5	𘑐	𘑐	VERB	VERB	_	0	root	_	Gloss=measure|LTranslit=rer²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗫤	𗫤	ADJ	ADJ	_	8	amod	_	Gloss=many, much|LTranslit=nu²|SpaceAfter=No
+8	𘜔	𘜔	NOUN	NOUN	_	10	obj	_	Gloss=number, numeral, plural indicator; several|LTranslit=rŋi̱wr²|SpaceAfter=No
+9	𗄾	𗄾	VERB	VERB	_	10	compound	_	Gloss=calculate, reckon|LTranslit=se̱¹|SpaceAfter=No
+10	𗪕	𗪕	VERB	VERB	_	5	parataxis	_	Gloss=count|LTranslit=mbi²|SpaceAfter=No
+11	𘏫	𘏫	VERB	VERB	_	10	conj	_	Gloss=obtain the result|LTranslit=haa̱²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_086
+# text_lzh = 分别号独一，结合千百亿。
+# text_en = Distinguish and name the single one; combine thousands, hundreds and hundred-millions.
+# text = 𘁟𗂙𗿸𘞪𘈩，𗌾𗏱𗡞𘊝𗦲。
+1	𘁟	𘁟	VERB	VERB	_	2	compound	_	Gloss=distinguish (component)|LTranslit=do̱²|SpaceAfter=No
+2	𗂙	𗂙	VERB	VERB	_	3	advcl	_	Gloss=distinguish (component)|LTranslit=pha̱¹|SpaceAfter=No
+3	𗿸	𗿸	VERB	VERB	_	0	root	_	Gloss=name|LTranslit=vwi̱²|SpaceAfter=No
+4	𘞪	𘞪	ADJ	ADJ	_	5	amod	_	Gloss=only, unique; one|LTranslit=teh¹|SpaceAfter=No
+5	𘈩	𘈩	NUM	NUM	_	3	xcomp	_	Gloss=one|LTranslit=li̱w¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	3	punct	_	Orig=_|SpaceAfter=No
+7	𗌾	𗌾	VERB	VERB	_	8	compound	_	Gloss=combine, concentrate|LTranslit=thwə²|SpaceAfter=No
+8	𗏱	𗏱	VERB	VERB	_	3	parataxis	_	Gloss=combine, gather|LTranslit=llih²|SpaceAfter=No
+9	𗡞	𗡞	NUM	NUM	_	8	obj	_	Gloss=thousand|LTranslit=tu̱h¹|SpaceAfter=No
+10	𘊝	𘊝	NUM	NUM	_	9	conj	_	Gloss=hundred|LTranslit=ryir²|SpaceAfter=No
+11	𗦲	𗦲	NUM	NUM	_	9	conj	_	Gloss=a hundred million|LTranslit=rir²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	3	punct	_	Orig=_
+
+# sent_id = golden_guide_087
+# text_lzh = 熊罴食血肉，狐狸寻茅草。
+# text_en = Bears and other beasts eat flesh and blood; foxes seek stalks and grass.
+# text = 𘃃𘃁𗁮𗊴𗠣，𗗶𗗱𗝚𗉝𘕤。
+1	𘃃	𘃃	NOUN	NOUN	_	5	nsubj	_	Gloss=leopard, panther|LTranslit=rzi̱wr²|SpaceAfter=No
+2	𘃁	𘃁	NOUN	NOUN	_	1	conj	_	Gloss=bear|LTranslit=reṃ²|SpaceAfter=No
+3	𗁮	𗁮	NOUN	NOUN	_	5	obj	_	Gloss=meat|LTranslit=tśhi¹|SpaceAfter=No
+4	𗊴	𗊴	NOUN	NOUN	_	3	conj	_	Gloss=blood|LTranslit=se¹|SpaceAfter=No
+5	𗠣	𗠣	VERB	VERB	_	0	root	_	Gloss=eat|LTranslit=bo̱ṃh²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗗶	𗗶	NOUN	NOUN	_	8	compound	_	Gloss=tail|LTranslit=nə̱²|SpaceAfter=No
+8	𗗱	𗗱	NOUN	NOUN	_	11	nsubj	_	Gloss=fox|LTranslit=dẓaə̱¹|SpaceAfter=No
+9	𗝚	𗝚	NOUN	NOUN	_	11	obj	_	Gloss=firewood, faggot|LTranslit=sə¹|SpaceAfter=No
+10	𗉝	𗉝	NOUN	NOUN	_	9	conj	_	Gloss=straw, grass|LTranslit=śih²|SpaceAfter=No
+11	𘕤	𘕤	VERB	VERB	_	5	parataxis	_	Gloss=seek, look for, search|LTranslit=yu²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_088
+# text_lzh = 鹿獐树深逃，山羊见而出。
+# text_en = Deer flee into the deep woods; mountain goats come out after seeing.
+# text = 𗰆𘖂𗝠𗓰𘄔，𗲞𗅺𘟀𗈱𗣈。
+1	𗰆	𗰆	NOUN	NOUN	_	5	nsubj	_	Gloss=deer|LTranslit=lha¹|SpaceAfter=No
+2	𘖂	𘖂	NOUN	NOUN	_	1	conj	_	Gloss=river deer|LTranslit=rŋi̱wr²|SpaceAfter=No
+3	𗝠	𗝠	NOUN	NOUN	_	5	obl	_	Gloss=tree|LTranslit=si¹|SpaceAfter=No
+4	𗓰	𗓰	ADJ	ADJ	_	3	amod	_	Gloss=deep|LTranslit=na̱¹|SpaceAfter=No
+5	𘄔	𘄔	VERB	VERB	_	0	root	_	Gloss=flee, escape|LTranslit=pae̱ṃ²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗲞	𗲞	NOUN	NOUN	_	8	compound	_	Gloss=hill, mountain|LTranslit=ra̱r¹|SpaceAfter=No
+8	𗅺	𗅺	NOUN	NOUN	_	11	nsubj	_	Gloss=goat|LTranslit=tshə¹|SpaceAfter=No
+9	𘟀	𘟀	VERB	VERB	_	11	advcl	_	Gloss=see|LTranslit=le²|SpaceAfter=No
+10	𗈱	𗈱	ADV	ADV	_	11	advmod	_	Gloss=auxiliary word; in the distance|LTranslit=rar¹|SpaceAfter=No
+11	𗣈	𗣈	VERB	VERB	_	5	parataxis	_	Gloss=come; to exit|LTranslit=lhow?|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_089
+# text_lzh = 泉源兽奔绕，渠井牲畜饮。
+# text_en = Wild animals run around the springs; domestic animals drink at canals and wells.
+# text = 𗣎𗊓𗌹𘚽𗳪，𘕺𗊯𗫑𗣖𗠰。
+1	𗣎	𗣎	NOUN	NOUN	_	2	compound	_	Gloss=spring (water)|LTranslit=ra̱r²|SpaceAfter=No
+2	𗊓	𗊓	NOUN	NOUN	_	5	obl	_	Gloss=spring, fountainhead|LTranslit=mə̱²|SpaceAfter=No
+3	𗌹	𗌹	NOUN	NOUN	_	5	nsubj	_	Gloss=wild animal|LTranslit=rner¹|SpaceAfter=No
+4	𘚽	𘚽	VERB	VERB	_	5	compound	_	Gloss=run, speed|LTranslit=llwəh¹|SpaceAfter=No
+5	𗳪	𗳪	VERB	VERB	_	0	root	_	Gloss=run around (component)|LTranslit=rzi̱r²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘕺	𘕺	NOUN	NOUN	_	11	obl	_	Gloss=canal, ditch|LTranslit=gu¹|SpaceAfter=No
+8	𗊯	𗊯	NOUN	NOUN	_	7	conj	_	Gloss=well|LTranslit=kha²|SpaceAfter=No
+9	𗫑	𗫑	NOUN	NOUN	_	10	compound	_	Gloss=livestock, domestic animal|LTranslit=nu²|SpaceAfter=No
+10	𗣖	𗣖	NOUN	NOUN	_	11	nsubj	_	Gloss=familiar|LTranslit=śuo¹|SpaceAfter=No
+11	𗠰	𗠰	VERB	VERB	_	5	parataxis	_	Gloss=drink|LTranslit=thi¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_090
+# text_lzh = 釐牛射杀难，羖𦍠屠宰易。
+# text_en = Shooting and killing yaks is difficult; slaughtering sheep is easy.
+# text = 𗗵𗅠𗜍𗁷𗣓，𗅻𗂽𘙣𗈶𗧙。
+1	𗗵	𗗵	NOUN	NOUN	_	2	compound	_	Gloss=yak|LTranslit=qhai̱²|SpaceAfter=No
+2	𗅠	𗅠	NOUN	NOUN	_	4	obj	_	Gloss=ox, cattle|LTranslit=rġu̱r¹|SpaceAfter=No
+3	𗜍	𗜍	VERB	VERB	_	4	compound	_	Gloss=kill, slaughter|LTranslit=sa¹|SpaceAfter=No
+4	𗁷	𗁷	VERB	VERB	_	5	csubj	_	Gloss=shoot, fire|LTranslit=qhaa̱¹|SpaceAfter=No
+5	𗣓	𗣓	ADJ	ADJ	_	0	root	_	Gloss=hard, difficult|LTranslit=ġai̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗅻	𗅻	NOUN	NOUN	_	8	compound	_	Gloss=lamb|LTranslit=tshə¹|SpaceAfter=No
+8	𗂽	𗂽	NOUN	NOUN	_	10	obj	_	Gloss=sheep|LTranslit=ye²|SpaceAfter=No
+9	𘙣	𘙣	VERB	VERB	_	10	compound	_	Gloss=kill, to slaughter animals|LTranslit=nśi¹|SpaceAfter=No
+10	𗈶	𗈶	VERB	VERB	_	11	csubj	_	Gloss=die|LTranslit=sə¹|SpaceAfter=No
+11	𗧙	𗧙	ADJ	ADJ	_	5	parataxis	_	Gloss=easy|LTranslit=llə²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_091
+# text_lzh = 运货驼骆强，驮重毛驴弱。
+# text_en = Camels are strong at carrying goods; donkeys are weak at bearing heavy loads.
+# text = 𘆮𗔩𘃿𘀤𗸆，𘆦𘊹𗫾𗽜𗤨。
+1	𘆮	𘆮	NOUN	NOUN	_	2	obj	_	Gloss=impedimenta|LTranslit=tśih²|SpaceAfter=No
+2	𗔩	𗔩	VERB	VERB	_	4	acl	_	Gloss=transport, carriage|LTranslit=ġhae̱h²|SpaceAfter=No
+3	𘃿	𘃿	NOUN	NOUN	_	4	compound	_	Gloss=camel|LTranslit=la̱²|SpaceAfter=No
+4	𘀤	𘀤	NOUN	NOUN	_	5	nsubj	_	Gloss=camel|LTranslit=də²|SpaceAfter=No
+5	𗸆	𗸆	ADJ	ADJ	_	0	root	_	Gloss=strong, powerful|LTranslit=khoṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘆦	𘆦	VERB	VERB	_	10	acl	_	Gloss=carry|LTranslit=ndze̱¹|SpaceAfter=No
+8	𘊹	𘊹	NOUN	NOUN	_	7	obj	_	Gloss=heavy load|LTranslit=kaw¹|SpaceAfter=No
+9	𗫾	𗫾	NOUN	NOUN	_	10	compound	_	Gloss=hare, donkey|LTranslit=lləh²|SpaceAfter=No
+10	𗽜	𗽜	NOUN	NOUN	_	11	nsubj	_	Gloss=donkey|LTranslit=vwi̱²|SpaceAfter=No
+11	𗤨	𗤨	ADJ	ADJ	_	5	parataxis	_	Gloss=timid, weak|LTranslit=dźu²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_092
+# text_lzh = 鹰雕羽翼窄，顽羊角牴宽。
+# text_en = Birds of prey have narrow wings; wild goats have broad horn bases.
+# text = 𘓸𘝆𘝁𘝍𗇅，𗇼𗈟𗅡𗖚𘞤。
+1	𘓸	𘓸	NOUN	NOUN	_	4	nmod	_	Gloss=vulture|LTranslit=rghər¹|SpaceAfter=No
+2	𘝆	𘝆	NOUN	NOUN	_	1	conj	_	Gloss=vulture; falcon|LTranslit=lla̱h¹|SpaceAfter=No
+3	𘝁	𘝁	NOUN	NOUN	_	4	compound	_	Gloss=wing|LTranslit=thə̱²|SpaceAfter=No
+4	𘝍	𘝍	NOUN	NOUN	_	5	nsubj	_	Gloss=wing|LTranslit=tśuh²|SpaceAfter=No
+5	𗇅	𗇅	ADJ	ADJ	_	0	root	_	Gloss=narrow|LTranslit=tśhə¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗇼	𗇼	NOUN	NOUN	_	8	compound	_	Gloss=goat|LTranslit=gwaṃ²|SpaceAfter=No
+8	𗈟	𗈟	NOUN	NOUN	_	10	nmod	_	Gloss=goat, wild goat|LTranslit=te²|SpaceAfter=No
+9	𗅡	𗅡	NOUN	NOUN	_	10	compound	_	Gloss=horn|LTranslit=qhwaə̱¹|SpaceAfter=No
+10	𗖚	𗖚	NOUN	NOUN	_	11	nsubj	_	Gloss=horn base (interpretation)|LTranslit=sa̱²|SpaceAfter=No
+11	𘞤	𘞤	ADJ	ADJ	_	5	parataxis	_	Gloss=wide, vast|LTranslit=lo̱ṃ²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_093
+# text_lzh = 鼠狼唇尖细，口巧齿牙灵。
+# text_en = Mice and wolves have pointed, fine lips; mouths are dexterous and teeth are nimble.
+# text = 𗺱𗗺𗠉𗽿𗉖，𗢸𘐙𘘄𘟗𗹠。
+1	𗺱	𗺱	NOUN	NOUN	_	3	nmod	_	Gloss=mouse, rat|LTranslit=ṣwaə̱¹|SpaceAfter=No
+2	𗗺	𗗺	NOUN	NOUN	_	1	conj	_	Gloss=wolf|LTranslit=nllə¹|SpaceAfter=No
+3	𗠉	𗠉	NOUN	NOUN	_	4	nsubj	_	Gloss=lip|LTranslit=rmə̱r¹|SpaceAfter=No
+4	𗽿	𗽿	ADJ	ADJ	_	0	root	_	Gloss=pointed|LTranslit=dzu̱²|SpaceAfter=No
+5	𗉖	𗉖	ADJ	ADJ	_	4	conj	_	Gloss=small, thin|LTranslit=tsheṃ¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	4	punct	_	Orig=_|SpaceAfter=No
+7	𗢸	𗢸	NOUN	NOUN	_	8	nsubj	_	Gloss=mouth|LTranslit=llaw²|SpaceAfter=No
+8	𘐙	𘐙	ADJ	ADJ	_	4	parataxis	_	Gloss=dexterous|LTranslit=dzwə̱¹|SpaceAfter=No
+9	𘘄	𘘄	NOUN	NOUN	_	10	compound	_	Gloss=tooth|LTranslit=świ¹|SpaceAfter=No
+10	𘟗	𘟗	NOUN	NOUN	_	11	nsubj	_	Gloss=tooth|LTranslit=rqo̱ṃr²|SpaceAfter=No
+11	𗹠	𗹠	ADJ	ADJ	_	4	parataxis	_	Gloss=skillful, ingenious|LTranslit=rer¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	4	punct	_	Orig=_
+
+# sent_id = golden_guide_094
+# text_lzh = 索借贷归还，给予实接受。
+# text_en = Borrow, demand, lend and return; give, and truly take and receive.
+# text = 𗔓𗀓𗟫𘆏𗆮，𗞞𘓯𗌮𗝿𗒐。
+1	𗔓	𗔓	VERB	VERB	_	2	compound	_	Gloss=borrow money|SpaceAfter=No
+2	𗀓	𗀓	VERB	VERB	_	0	root	_	Gloss=demand|LTranslit=śe²|SpaceAfter=No
+3	𗟫	𗟫	VERB	VERB	_	2	conj	_	Gloss=borrow, loan|LTranslit=rnir²|SpaceAfter=No
+4	𘆏	𘆏	VERB	VERB	_	5	compound	_	Gloss=suppress; back|LTranslit=nllaə̱¹|SpaceAfter=No
+5	𗆮	𗆮	VERB	VERB	_	2	conj	_	Gloss=return, retreat|LTranslit=lhow¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	2	punct	_	Orig=_|SpaceAfter=No
+7	𗞞	𗞞	ADV	ADV	_	8	advmod	_	Gloss=as; verb prefix directional marker - away from the speaker|LTranslit=da²|SpaceAfter=No
+8	𘓯	𘓯	VERB	VERB	_	2	parataxis	_	Gloss=give, grant|LTranslit=khoṃ¹|SpaceAfter=No
+9	𗌮	𗌮	ADV	ADV	_	11	advmod	_	Gloss=truth|LTranslit=rmor¹|SpaceAfter=No
+10	𗝿	𗝿	VERB	VERB	_	11	compound	_	Gloss=hold, grasp; to take away|LTranslit=tśhe¹|SpaceAfter=No
+11	𗒐	𗒐	VERB	VERB	_	8	conj	_	Gloss=receive, accept|LTranslit=ġhwae̱¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	2	punct	_	Orig=_
+
+# sent_id = golden_guide_095
+# text_lzh = 诉状陈告故，情愿令卜筮。
+# text_en = After presenting a petition and making an accusation, have divination performed at one's request.
+# text = 𗃮𗖖𗅮𗢴𗌭，𗹬𘓟𗏶𘓤𗟻。
+1	𗃮	𗃮	NOUN	NOUN	_	2	obj	_	Gloss=petition; certificate|LTranslit=ṇao̱ṃ²|SpaceAfter=No
+2	𗖖	𗖖	VERB	VERB	_	10	advcl	_	Gloss=tell, inform|LTranslit=nəh¹|SpaceAfter=No
+3	𗅮	𗅮	VERB	VERB	_	2	conj	_	Gloss=go to the law against somebody, tell|LTranslit=du¹|SpaceAfter=No
+4	𗢴	𗢴	VERB	VERB	_	2	conj	_	Gloss=shout|LTranslit=rer²|SpaceAfter=No
+5	𗌭	𗌭	SCONJ	SCONJ	_	2	mark	_	Gloss=so; conditional conjunction|LTranslit=qu̱¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	2	punct	_	Orig=_|SpaceAfter=No
+7	𗹬	𗹬	NOUN	NOUN	_	8	compound	_	Gloss=passion, know|LTranslit=se²|SpaceAfter=No
+8	𘓟	𘓟	NOUN	NOUN	_	10	obl	_	Gloss=faith, trust|LTranslit=dẓae̱²|SpaceAfter=No
+9	𗏶	𗏶	NOUN	NOUN	_	10	obj	_	Gloss=divination scapula|LTranslit=pho¹|SpaceAfter=No
+10	𘓤	𘓤	VERB	VERB	_	0	root	_	Gloss=perform divination|LTranslit=vwa̱h²|SpaceAfter=No
+11	𗟻	𗟻	AUX	AUX	_	10	aux	_	Gloss=make; marker of causative construction|LTranslit=phi¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	10	punct	_	Orig=_
+
+# sent_id = golden_guide_096
+# text_lzh = 准备对答时，指示催促？。
+# text_en = When prepared to answer, give directions and urge matters on urgently.
+# text = 𗱽𘞹𗕹𗷾𘅍，𘒩𗠪𗖜𘔨𗴐。
+1	𗱽	𗱽	VERB	VERB	_	2	compound	_	Gloss=prepare, get ready|LTranslit=dzə¹|SpaceAfter=No
+2	𘞹	𘞹	VERB	VERB	_	4	advcl	_	Gloss=prepare|LTranslit=də²|SpaceAfter=No
+3	𗕹	𗕹	VERB	VERB	_	4	compound	_	Gloss=answer|LTranslit=tah¹|SpaceAfter=No
+4	𗷾	𗷾	VERB	VERB	_	5	acl	_	Gloss=wait upon|LTranslit=lleh¹|SpaceAfter=No
+5	𘅍	𘅍	NOUN	NOUN	_	8	obl	_	Gloss=time, times|LTranslit=zeh¹|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘒩	𘒩	VERB	VERB	_	8	compound	_	Gloss=indicate|LTranslit=dzu¹|SpaceAfter=No
+8	𗠪	𗠪	VERB	VERB	_	0	root	_	Gloss=command, directive|LTranslit=bi²|SpaceAfter=No
+9	𗖜	𗖜	VERB	VERB	_	10	compound	_	Gloss=force, compel|LTranslit=tah¹|SpaceAfter=No
+10	𘔨	𘔨	VERB	VERB	_	8	conj	_	Gloss=force, compel, coerce|LTranslit=ne²|SpaceAfter=No
+11	𗴐	𗴐	ADV	ADV	_	10	advmod	_	Gloss=urgently|LTranslit=rġha̱r¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	8	punct	_	Orig=_
+
+# sent_id = golden_guide_097
+# text_lzh = 点集速予贿，注册重分别。
+# text_en = Announce and assemble, swiftly offer gifts; enter them in the register and carefully distinguish them.
+# text = 𘄇𗄭𘜤𘊐𗴛，𘍴𗏫𘞌𗠷[𗷎]。
+1	𘄇	𘄇	VERB	VERB	_	2	compound	_	Gloss=inform|LTranslit=mih¹|SpaceAfter=No
+2	𗄭	𗄭	VERB	VERB	_	5	advcl	_	Gloss=gather|LTranslit=dzəh²|SpaceAfter=No
+3	𘜤	𘜤	ADV	ADV	_	5	advmod	_	Gloss=very fast, rapid|LTranslit=ha¹|SpaceAfter=No
+4	𘊐	𘊐	ADV	ADV	_	5	advmod	_	Gloss=respectfully, near, close; top LHS different in LFW; verb prefix optative marker - here, inside, closer|LTranslit=ke¹|SpaceAfter=No
+5	𗴛	𗴛	VERB	VERB	_	0	root	_	Gloss=consecrate|LTranslit=tśoṃ²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𘍴	𘍴	NOUN	NOUN	_	8	compound	_	Gloss=sink (lapse) into|LTranslit=llih¹|SpaceAfter=No
+8	𗏫	𗏫	NOUN	NOUN	_	12	obj	_	Gloss=register (component)|LTranslit=llu̱h²|SpaceAfter=No
+9	𘞌	𘞌	ADV	ADV	_	12	advmod	_	Gloss=solid, true; serious|LTranslit=rźər¹|SpaceAfter=No
+10	𗠷	𗠷	VERB	VERB	_	12	compound	_	Gloss=distinguish, differentiate|LTranslit=pho²|SpaceAfter=No
+11	[	[	PUNCT	PUNCT	_	12	punct	_	Orig=_|SpaceAfter=No
+12	𗷎	𗷎	VERB	VERB	_	5	parataxis	_	Gloss=separate, difference|LTranslit=rqa̱r²|Note=ConjecturalRestoration|SpaceAfter=No
+13	]	]	PUNCT	PUNCT	_	12	punct	_	Orig=_|SpaceAfter=No
+14	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_098
+# text_lzh = 成色虽迷惑，价钱参差明。
+# text_en = Although appearances and colours may be confusing, differences between prices are clear.
+# text = 𘂱𘂁𗏺𗮒𗕽，𗗦𘔭𗉡𗆊𗘢。
+1	𘂱	𘂱	NOUN	NOUN	_	2	compound	_	Gloss=look, appearance|LTranslit=mbo̱¹|SpaceAfter=No
+2	𘂁	𘂁	NOUN	NOUN	_	5	nsubj	_	Gloss=colour|LTranslit=ṣai̱w²|SpaceAfter=No
+3	𗏺	𗏺	AUX	AUX	_	5	aux	_	Gloss=auxiliary verb; verb prefix optative marker - direction not found|LTranslit=rer²|SpaceAfter=No
+4	𗮒	𗮒	VERB	VERB	_	5	compound	_	Gloss=puzzle, confuse, not know|LTranslit=mə¹|SpaceAfter=No
+5	𗕽	𗕽	VERB	VERB	_	11	advcl	_	Gloss=error, puzzled|LTranslit=da̱h²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗗦	𗗦	NOUN	NOUN	_	8	compound	_	Gloss=price, value|LTranslit=phə̱¹|SpaceAfter=No
+8	𘔭	𘔭	NOUN	NOUN	_	10	nmod	_	Gloss=money|LTranslit=dzeṃ¹|SpaceAfter=No
+9	𗉡	𗉡	NOUN	NOUN	_	10	compound	_	Gloss=difference (component)|LTranslit=qai̱w²|SpaceAfter=No
+10	𗆊	𗆊	NOUN	NOUN	_	11	nsubj	_	Gloss=difference (component)|LTranslit=qaa̱¹|SpaceAfter=No
+11	𗘢	𗘢	ADJ	ADJ	_	0	root	_	Gloss=clear|LTranslit=tśheṃ¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	11	punct	_	Orig=_
+
+# sent_id = golden_guide_099
+# text_lzh = 官吏亦搜求，官册本当置。
+# text_en = Officials should search and investigate; official registers should be properly kept.
+# text = 𘗜𗫞𗘯𗡢𗡠，𗹳𗁦𗺉𘗐𘐏。
+1	𘗜	𘗜	NOUN	NOUN	_	2	compound	_	Gloss=official (component)|LTranslit=goṃ²|SpaceAfter=No
+2	𗫞	𗫞	NOUN	NOUN	_	5	nsubj	_	Gloss=official (component)|LTranslit=dzih²|SpaceAfter=No
+3	𗘯	𗘯	AUX	AUX	_	5	aux	_	Gloss=verb prefix optative marker - there, outside, further|LTranslit=ve²|SpaceAfter=No
+4	𗡢	𗡢	VERB	VERB	_	5	compound	_	Gloss=look for, seek|LTranslit=nto¹|SpaceAfter=No
+5	𗡠	𗡠	VERB	VERB	_	0	root	_	Gloss=seek|LTranslit=rmer²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗹳	𗹳	NOUN	NOUN	_	8	compound	_	Gloss=official register (component)|LTranslit=dźe²|SpaceAfter=No
+8	𗁦	𗁦	NOUN	NOUN	_	11	obj	_	Gloss=official register (component)|LTranslit=beh¹|SpaceAfter=No
+9	𗺉	𗺉	ADV	ADV	_	11	advmod	_	Gloss=properly|LTranslit=tśhi²|SpaceAfter=No
+10	𘗐	𘗐	AUX	AUX	_	11	aux	_	Gloss=optative verb prefix: DA- and DƏ- series; durative imperative prefix|LTranslit=de²|SpaceAfter=No
+11	𘐏	𘐏	VERB	VERB	_	5	parataxis	_	Gloss=place, put, set up|LTranslit=tih¹|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	5	punct	_	Orig=_
+
+# sent_id = golden_guide_100
+# text_lzh = 倘若有住滞，敬相守护之。
+# text_en = If anything remains delayed or unresolved, attend to it respectfully and protect one another.
+# text = 𘎤𗓱𗋸𘚌𗃣，𗴒𘟣𘎆𗶅𗓑。
+1	𘎤	𘎤	SCONJ	SCONJ	ExtPos=SCONJ	5	mark	_	Gloss=if, supposing; one|LTranslit=tə¹|SpaceAfter=No
+2	𗓱	𗓱	SCONJ	SCONJ	_	1	fixed	_	Gloss=if, perhaps|LTranslit=te¹|SpaceAfter=No
+3	𗋸	𗋸	AUX	AUX	_	5	aux	_	Gloss=auxiliary verb; hypothetical mood indicator|LTranslit=ma¹|SpaceAfter=No
+4	𘚌	𘚌	VERB	VERB	_	5	compound	_	Gloss=stop, stagnate|LTranslit=re̱r²|SpaceAfter=No
+5	𗃣	𗃣	VERB	VERB	_	11	advcl	_	Gloss=stagnate, leave over|LTranslit=rir²|SpaceAfter=No
+6	，	，	PUNCT	PUNCT	_	5	punct	_	Orig=_|SpaceAfter=No
+7	𗴒	𗴒	NOUN	NOUN	_	8	obj	_	Gloss=reverence|LTranslit=kah¹|SpaceAfter=No
+8	𘟣	𘟣	VERB	VERB	_	11	advcl	_	Gloss=have, possess|LTranslit=du¹|SpaceAfter=No
+9	𘎆	𘎆	ADV	ADV	_	11	advmod	_	Gloss=mutually|LTranslit=dźwə¹|SpaceAfter=No
+10	𗶅	𗶅	VERB	VERB	_	11	compound	_	Gloss=guard, defend|LTranslit=tṣau̱h¹|SpaceAfter=No
+11	𗓑	𗓑	VERB	VERB	_	0	root	_	Gloss=guard, defend|LTranslit=rġhwe̱r²|SpaceAfter=No
+12	。	。	PUNCT	PUNCT	_	11	punct	_	Orig=_
+
