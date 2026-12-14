@@ -41,9 +41,7 @@ If you use the UD v2.19 release of the MiCA treebank, please cite the archived d
 
 ```bibtex
 @dataset{mica,
-  author    = {Hua, Wenjie and Lin, Chia-Wei and Zheng, Yuxi
-               and Ji, Yue and Zhang, Longyu and Jiang, Zhengshi
-               and Zeldes, Amir},
+  author    = {Hua, Wenjie and Lin, Chia-Wei and Zheng, Yuxi and Ji, Yue and Zhang, Longyu and Jiang, Zhengshi and Zeldes, Amir},
   title     = {{UD-Tangut-MiCA}},
   year      = {2026},
   version   = {2.19},
